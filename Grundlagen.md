@@ -2,8 +2,8 @@
 
 Für die Anwendung von eLamX² werden Eingabedaten, zum Beispiel Schichtsteifigkeiten, Festigkeiten oder Lasten, benötigt. eLamX² arbeitet dabei grundsätzlich unabhängig von Einheitensystemen. Es ist durch den Anwender sicherzustellen, dass die eingegebenen Daten einem gemeinsamen, konsistenten Einheitensystem, wie beispielsweise dem SI- oder dem imperialen Einheitensystem, entstammen. In der nachfolgenden Tabelle sind einige gängige konsistente Einheitensysteme angegeben.
 
-|                 |\5. Einheitensystem nach ANSYS /UNITS-Kommando                                   |
-|_. Größe         |_. SI      |_. CGS      |_. MPA         |_. BFT        |_. BIN                   |
+|   Größe         |   SI      |   CGS      |   MPA         |   BFT        |   BIN                   |
+| --------------- | --------- | ---------- | ------------- | ------------ | ----------------------- |
 | Masse           | [kg]      |  [g]       | [tonne]       | [slug]       | ([lbf][sec]²)/[in]      |
 | Länge           | [m]       | [cm]       | [mm]          | [ft]         | [in]                    |
 | Zeit            | [s]       | [s]        | [s]           | [sec]        | [sec]                   |
