@@ -1,5 +1,3 @@
-h1. Deutsch
-
 [[Einleitung]]
 
 [[Lizenz]]
