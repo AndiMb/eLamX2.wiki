@@ -1,5 +1,7 @@
 Welcome to the eLamX2 wiki!
 
+[[Deutsch]]
+
 Develop eLamX².
 
 1. get and openJDK build, e.g. https://adoptium.net/de/download/
