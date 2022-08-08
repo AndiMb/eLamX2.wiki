@@ -17,6 +17,7 @@ Die Dateimanagementoptionen umfassen die Erstellung eines neuen, die Öffnung ei
 Mit diesen Funktionen ist es möglich, die mit eLamX² erzeugten Daten oder Bilder zu exportieren. So können sämtliche Diagramme und 3D-Ansichten als PNG-Datei gespeichert und die Zahlenwerte der Diagramme als Textdatei herausgeschrieben werden. Auf diese Weise können die Daten für andere Programme oder Schriftstücke weiter verwenden werden.
 
 [[/images/snapshot24.png]] - Bildschirmfoto
+
 [[/images/export24.png]] - Rohdatenexport
 
 ### 3 - Materialmanagement
@@ -24,8 +25,11 @@ Mit diesen Funktionen ist es möglich, die mit eLamX² erzeugten Daten oder Bild
 Über diesen Button können neue Materialien angelegt werden. Diese Materialien sind anschließend für die Definition von Laminatschichten oder mikromechanische Materialien notwendig.
 
 [[/images/addfibre24.png]] - Fasermaterial hinzufügen
+
 [[/images/addmatrix24.png]] - Matrixmaterial hinzufügen
+
 [[/images/addmicromechanicmaterial24.png]] - mikromechanischen Material hinzufügen (definiert über Matrix-, Fasermaterial und Faservolumengehalt)
+
 [[/images/addmaterial24.png]] - Material hinzufügen
 
 ### 4 - Laminatmanagement
@@ -33,6 +37,7 @@ Mit diesen Funktionen ist es möglich, die mit eLamX² erzeugten Daten oder Bild
 Über diesen Button können neue Laminate angelegt oder gelöscht werden.
 
 [[/images/addlaminate24.png]] - Laminat hinzufügen
+
 [[/images/deletelaminate24.png]] - Laminat löschen
 
 ### 5 - Allgemeine Module
@@ -40,7 +45,9 @@ Mit diesen Funktionen ist es möglich, die mit eLamX² erzeugten Daten oder Bild
 In der Menüleiste können für das erstellte Laminat die gewünschten Module angewählt werden. Diese werden durch Symbole repräsentiert. Von links nach rechts handelt es sich dabei um
 
 [[/images/puck24.png]] - Modul zur 3D-Darstellung von Versagenskriterien im Spannungsraum,
+
 [[/images/micromechanics24.png]] - Modul zum Vergleich der mikromechanischen Modelle,
+
 [[/images/optimization24.png]] - Modul zur Optimierung.
 
 Je nach Modulart wird durch Betätigung des entsprechenden Buttons ein neuer Unterpunkt im Laminat hinzugefügt (z.B. Berechnung) oder es öffnet sich ein neues Fenster (z.B. Versagenskriterien).
@@ -52,13 +59,21 @@ Je nach Modulart wird durch Betätigung des entsprechenden Buttons ein neuer Unt
 ### 7 - Module für Laminate
 
 [[/images/kcalc24.png]] - Modul Berechnung,
+
 [[/images/buckling24.png]] - Modul Stabilität,
+
 [[/images/deformation24.png]] - Modul Deformation,
+
 [[/images/vibration24.png]] - Modul Eigenfrequenzanalyse,
+
 [[/images/cutout24.png]] - Modul zur Berechnung der Spannung um Löcher,
+
 [[/images/pressurevessel24.png]] - Modul zur Berechnung von zylinderförmigen Drucktanks
+
 [[/images/springin24.png]] - Modul zur Berechnung der Spring-Ins von Winkeln,
+
 [[/images/laminatversagenskoerper24.png]] - Modul zum Erstellen eines Versagenkörpers,
+
 [[/images/polarchart24.png]] - Modul zum Erstellen eines Polardiagrammes.
 
 ### 8 - Projektexplorer
