@@ -16,7 +16,24 @@ Auf Basis der Steifigkeitsmatrizen der Einzelschichten werden auf Grundlage der 
 
 Als Belastungen auf den definierten Verbund können sowohl Membranschnittlasten und -momente, als auch Dehnungen und Krümmungen vorgegeben werden. Dabei kann pro Koordinatenrichtung jeweils entweder die Angabe der Belastung oder der Verzerrung in den Eingabefeldern unter 2a und 2b erfolgen. Zusätzlich können eine Temperaturdifferenz und die prozentuale Veränderung der relativen Feuchte in den Feldern in Fensterausschnitt 2c angegeben werden. Nach der klassischen Laminattheorie gilt für mechanische und hygrothermale Belastungen und Verzerrungen
 
-$$\begin{pmatrix}\underline{n}\\ \underline{m}\end{pmatrix}_{mech} = \begin{bmatrix}\mathbf{A} & \mathbf{B}\\ \mathbf{B} & \mathbf{D}\end{bmatrix} \begin{pmatrix}\underline{\varepsilon}\\ \underline{\kappa}\end{pmatrix} - \begin{pmatrix}\underline{n}\\ \underline{m}\end{pmatrix}_{hygrotherm}$$
+$$
+\begin{pmatrix}
+  \underline{n}\\
+  \underline{m}
+\end{pmatrix}_{mech} = 
+\begin{bmatrix}
+  \mathbf{A} & \mathbf{B}\\
+  \mathbf{B} & \mathbf{D}
+\end{bmatrix} 
+\begin{pmatrix}
+  \underline{\varepsilon}\\
+  \underline{\kappa}
+\end{pmatrix} - 
+\begin{pmatrix}
+  \underline{n}\\
+  \underline{m}
+\end{pmatrix}_{hygrotherm}
+$$
 
 Sollen keine Effekte der hygrothermalen Belastungen betrachtet werden, so sind die Felder der Temperaturdifferenz und des prozentualen Feuchteunterschieds mit den Werten Null zu füllen. Diese Betrachtung ist die Standardeinstellung im Modul Berechnung von eLamX².
 
@@ -128,7 +145,7 @@ $$
 \end{equation}
 $$
 
-ausschließlich die A-Matrix verwendet, was bei symmetrischen Laminaten zulässig ist ($B = 0$). Damit ergibt sich
+ausschließlich die A-Matrix verwendet, was bei symmetrischen Laminaten zulässig ist ( $B = 0$ ). Damit ergibt sich
 
 $$
 \begin{equation}
