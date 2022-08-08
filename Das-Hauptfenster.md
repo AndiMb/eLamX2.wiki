@@ -7,8 +7,8 @@
 Die Dateimanagementoptionen umfassen die Erstellung eines neuen, die Öffnung eines existierenden und das Speichern eines erstellten Projektes. Die Projekte werden als Dateien mit der Endung ".elamx" an einem beliebigen Ort auf dem Nutzer-PC gespeichert. In der Datei werden ausschließlich alle Eingabegrößen aber keine Ergebnisse abgespeichert. Ergebnisse können separat exportiert werden. Bei den eLamX²-Dateien handelt es sich um XML-Dateien, welche bei Bedarf mit einem beliebigen Text- bzw. XML-Editor bearbeitet werden können. Zur Ausführung von Berechnungen ist eine Speicherung des Projektes nicht notwendig.
 
 [[/images/filenew24.png]] - Neues Projekt
-!fileopen24.png! - Projekt öffnen
-!save24.png! - Projekt speichern
+[[/images/fileopen24.png]] - Projekt öffnen
+[[/images/save24.png]] - Projekt speichern
 
 ### 2 - Export
 
