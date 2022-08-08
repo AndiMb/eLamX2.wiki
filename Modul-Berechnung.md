@@ -69,6 +69,8 @@ Ebenso automatisch werden die Ingenieurskonstanten des Mehrschichtverbundes nach
 ### 4 - Ausdehnungskoeffizienten des Mehrschichtverbundes für Wärme und Feuchte
 
 In diesem Teil des Fensters erfolgt die Ausgabe der Wärmeausdehnungskoeffizienten $\alpha^T_i$ und der Quellungskoeffizienten $\beta_i$ des Gesamtverbundes entsprechend des Einheitensystems, welches für die Angabe der Werte der Einzelschicht gewählt wurde. Auch hier gilt die Definition nach !cite{Schu2004} und somit
+
+$$
 \begin{equation}
  \left(
   \begin{array}{c}
@@ -94,6 +96,7 @@ In diesem Teil des Fensters erfolgt die Ausgabe der Wärmeausdehnungskoeffizient
   \end{array}
  \right)
 \end{equation}
+$$
 
 
 ## Anmerkungen zu den Ingenieurskonstanten
@@ -101,6 +104,8 @@ In diesem Teil des Fensters erfolgt die Ausgabe der Wärmeausdehnungskoeffizient
 Die Ingenieurskonstanten lassen sich für zwei Beanspruchungsarten bestimmten. Zum einen für eine Membranbeanspruchung und zweiten unter einer Biegebeanspruchung. Bei beiden ist dies mit und ohne Querkontraktionsbehinderung möglich.
 
 Das Vorgehen wird auf Basis der Erläuterungen in !cite{Schu2004} für symmetrische Laminate erklärt. Für den Membranzustand wird aus der ABD-Matrix
+
+$$
 \begin{equation}
  \left(
   \begin{array}{c}
@@ -121,7 +126,11 @@ Das Vorgehen wird auf Basis der Erläuterungen in !cite{Schu2004} für symmetris
   \end{array}
  \right)
 \end{equation}
+$$
+
 ausschließlich die A-Matrix verwendet, was bei symmetrischen Laminaten zulässig ist ($B = 0$). Damit ergibt sich
+
+$$
 \begin{equation}
  \left(
   \begin{array}{c}
@@ -145,7 +154,11 @@ ausschließlich die A-Matrix verwendet, was bei symmetrischen Laminaten zulässi
   \end{array}
  \right)
 \end{equation}
+$$
+
 Ziel ist es nun auf eine Gleichung für die Spannung $\sigma_{x}$ zu kommen, die dem einachsigen Elastizitätsgesetz $\sigma = E \epsilon$ entspricht. Dazu wird die Gleichung durch die Gesamtdicke des Laminates geteilt. Dies entspricht einer Homogenisierung des Materials und man erhält:
+
+$$
 \begin{equation}
  \left(
   \begin{array}{c}
@@ -169,7 +182,11 @@ Ziel ist es nun auf eine Gleichung für die Spannung $\sigma_{x}$ zu kommen, die
   \end{array}
  \right) \ .
 \end{equation}
+$$
+
 Diese Gleichung entspricht einer einzelnen anisotropen Schicht über die gesamte Dicke. Um nun auf eine Gleichung entsprechend des einachsigen Elastizitätsgesetz zu kommen, gibt es zwei Wege. Zum einen werden $\epsilon_{y}$ und $\gamma_{xy}$ null gesetzt, was einer Querkontraktionsbehinderung entspricht, und man erhält folgende Gleichungen:
+
+$$
 \begin{equation}
  \left(
   \begin{array}{c}
@@ -193,10 +210,17 @@ Diese Gleichung entspricht einer einzelnen anisotropen Schicht über die gesamte
   \end{array}
  \right) \ .
 \end{equation}
+$$
+
+$$
 \begin{equation}
  \sigma_x = \frac{A_{11}}{t_{ges}}\epsilon_{x}
 \end{equation}
+$$
+
 Um einen E-Modul ohne Querkontraktionsbehinderung zu erhalten, muss die Gleichung umgeformt werden und $\sigma_{y}$ und $\tau_{xy}$ werden null gesetzt.
+
+$$
 \begin{equation}
  \left(
   \begin{array}{c}
@@ -222,10 +246,17 @@ Um einen E-Modul ohne Querkontraktionsbehinderung zu erhalten, muss die Gleichun
  \right)
  \ .
 \end{equation}
+$$
+
+$$
 \begin{equation}
  \sigma_x = \frac{1}{(A^{-1})_{11} \cdot t_{ges}}\epsilon_{x}
 \end{equation}
+$$
+
 Auf diese Weise können nun alle Ingenieurskonstanten bestimmt werden. Die Konstanten ohne Querkontrationsbehinderung ergeben sich zu:
+
+$$
 \begin{eqnarray}
  E_x      & = & \frac{1}{(A^{-1})_{11} \cdot t_{ges}} \\
  E_y      & = & \frac{1}{(A^{-1})_{22} \cdot t_{ges}} \\
@@ -233,25 +264,35 @@ Auf diese Weise können nun alle Ingenieurskonstanten bestimmt werden. Die Konst
  \nu_{xy} & = & -\frac{(A^{-1})_{12}}{(A^{-1})_{11}} \\
  \nu_{yx} & = & -\frac{(A^{-1})_{12}}{(A^{-1})_{22}}
 \end{eqnarray}
+$$
+
 Die Konstanten mit Querkontrationsbehinderung ergeben sich zu:
+
+$$
 \begin{eqnarray}
  E_x      & = & \frac{A_{11}}{t_{ges}} \\
  E_y      & = & \frac{A_{22}}{t_{ges}} \\
  G_{xy}   & = & \frac{A_{66}}{t_{ges}} \\
 \end{eqnarray}
+$$
 
 Bei Berücksichtung einer Querkontraktionsbehinderung sind Querkontraktionszahlen nicht sinnvoll und werden aus diesem Grund nicht mit angegeben.
 
 Diese homogenisierten Materialparameter sind nur für Membranlasten zulässig. Für Biegung ist ein äquivalentes Vorgehen unter Verwendung der D-Matrix notwendig, da bei Biegebeanspruchungen im Gegensatz zu Membranbeanspruchungen die Lagenposition großen Einfluss hat. Die Herleitung der Berechnungsvorschrift ist !cite{Schu2004} entnommen.
 
 Für Biegung verwendet man die Analogie zum Balken. Da die Laminatplatte einen Rechteckquerschnitt hat, wird mit dem Biegeelastizitätsgesetz eines Rechteckbalkens verglichen und es gilt:
+
+$$
 \begin{equation}
  M = -EI \cdot w'' = - E \frac{b t^3}{12} \cdot w'' \rightarrow m = -E \frac{t^3}{12} \cdot w'' \ .
 \end{equation}
+$$
 
 Zudem gilt $w'' = -\kappa$.
 
 Für die Laminatplatte werden Biegebeanspruchungen mit der D-Matrix beschrieben.
+
+$$
 \begin{equation}
  \left(
   \begin{array}{c}
@@ -275,6 +316,8 @@ Für die Laminatplatte werden Biegebeanspruchungen mit der D-Matrix beschrieben.
   \end{array}
  \right)
 \end{equation}
+$$
+
 Nun ist das Vorgehen äquivalent zur Membranbeanspruchung. Unter Voraussetzung einer Querkontraktionsbehinderung (in diesem Fall einer Querkrümmungsbehinderung) ergibt sich:
 
 $$
@@ -307,6 +350,9 @@ $$
 \begin{equation}
  m_x = D_{11} \kappa_x
 \end{equation}
+$$
+
+$$
 \begin{equation}
  E_{x,b} = \frac{12}{t_{ges}^3}D_{11}
 \end{equation}
