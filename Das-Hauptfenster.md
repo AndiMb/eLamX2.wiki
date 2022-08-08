@@ -1,6 +1,6 @@
 ## Aufbau
 
-[[/images/hauptfenster.png|width=500px|Das Hauptfenster]]
+[[/images/hauptfenster.png|Das Hauptfenster]]
 
 ### 1 - Dateimanagement
 
@@ -16,50 +16,50 @@ Die Dateimanagementoptionen umfassen die Erstellung eines neuen, die Öffnung ei
 
 Mit diesen Funktionen ist es möglich, die mit eLamX² erzeugten Daten oder Bilder zu exportieren. So können sämtliche Diagramme und 3D-Ansichten als PNG-Datei gespeichert und die Zahlenwerte der Diagramme als Textdatei herausgeschrieben werden. Auf diese Weise können die Daten für andere Programme oder Schriftstücke weiter verwenden werden.
 
-!snapshot24.png! - Bildschirmfoto
-!export24.png! - Rohdatenexport
+[[/images/snapshot24.png]] - Bildschirmfoto
+[[/images/export24.png]] - Rohdatenexport
 
 ### 3 - Materialmanagement
 
 Über diesen Button können neue Materialien angelegt werden. Diese Materialien sind anschließend für die Definition von Laminatschichten oder mikromechanische Materialien notwendig.
 
-!addfibre24.png! - Fasermaterial hinzufügen
-!addmatrix24.png! - Matrixmaterial hinzufügen
-!addmicromechanicmaterial24.png! - mikromechanischen Material hinzufügen (definiert über Matrix-, Fasermaterial und Faservolumengehalt)
-!addmaterial24.png! - Material hinzufügen
+[[/images/addfibre24.png]] - Fasermaterial hinzufügen
+[[/images/addmatrix24.png]] - Matrixmaterial hinzufügen
+[[/images/addmicromechanicmaterial24.png]] - mikromechanischen Material hinzufügen (definiert über Matrix-, Fasermaterial und Faservolumengehalt)
+[[/images/addmaterial24.png]] - Material hinzufügen
 
 ### 4 - Laminatmanagement
 
 Über diesen Button können neue Laminate angelegt oder gelöscht werden.
 
-!addlaminate24.png! - Laminat hinzufügen
-!deletelaminate24.png! - Laminat löschen
+[[/images/addlaminate24.png]] - Laminat hinzufügen
+[[/images/deletelaminate24.png]] - Laminat löschen
 
 ### 5 - Allgemeine Module
 
 In der Menüleiste können für das erstellte Laminat die gewünschten Module angewählt werden. Diese werden durch Symbole repräsentiert. Von links nach rechts handelt es sich dabei um
 
-!puck24.png! - Modul zur 3D-Darstellung von Versagenskriterien im Spannungsraum,
-!micromechanics24.png! - Modul zum Vergleich der mikromechanischen Modelle,
-!optimization24.png! - Modul zur Optimierung.
+[[/images/puck24.png]] - Modul zur 3D-Darstellung von Versagenskriterien im Spannungsraum,
+[[/images/micromechanics24.png]] - Modul zum Vergleich der mikromechanischen Modelle,
+[[/images/optimization24.png]] - Modul zur Optimierung.
 
 Je nach Modulart wird durch Betätigung des entsprechenden Buttons ein neuer Unterpunkt im Laminat hinzugefügt (z.B. Berechnung) oder es öffnet sich ein neues Fenster (z.B. Versagenskriterien).
 
 ### 6 - Module für Materialien
 
-!carpetplot24.png! - Modul zum Erzeugen von Carpet-Plots (nur bei markiertem Material auswählbar)
+[[/images/carpetplot24.png]] - Modul zum Erzeugen von Carpet-Plots (nur bei markiertem Material auswählbar)
 
 ### 7 - Module für Laminate
 
-!kcalc24.png! - Modul Berechnung,
-!buckling24.png! - Modul Stabilität,
-!deformation24.png! - Modul Deformation,
-!vibration24.png! - Modul Eigenfrequenzanalyse,
-!cutout24.png! - Modul zur Berechnung der Spannung um Löcher,
-!pressurevessel24.png! - Modul zur Berechnung von zylinderförmigen Drucktanks
-!springin24.png! - Modul zur Berechnung der Spring-Ins von Winkeln,
-!laminatversagenskoerper24.png! - Modul zum Erstellen eines Versagenkörpers,
-!polarchart24.png! - Modul zum Erstellen eines Polardiagrammes.
+[[/images/kcalc24.png]] - Modul Berechnung,
+[[/images/buckling24.png]] - Modul Stabilität,
+[[/images/deformation24.png]] - Modul Deformation,
+[[/images/vibration24.png]] - Modul Eigenfrequenzanalyse,
+[[/images/cutout24.png]] - Modul zur Berechnung der Spannung um Löcher,
+[[/images/pressurevessel24.png]] - Modul zur Berechnung von zylinderförmigen Drucktanks
+[[/images/springin24.png]] - Modul zur Berechnung der Spring-Ins von Winkeln,
+[[/images/laminatversagenskoerper24.png]] - Modul zum Erstellen eines Versagenkörpers,
+[[/images/polarchart24.png]] - Modul zum Erstellen eines Polardiagrammes.
 
 ### 8 - Projektexplorer
 
