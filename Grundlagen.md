@@ -28,5 +28,5 @@ In welcher Reihenfolge (deutsch o. angelsächsisch) ist die Querkontraktionszahl
 
 Der erste Index der Querkontraktionszahl gibt die Belastungsrichtung an, der zweite Index zeigt in welche Richtung die Querkontraktion wirkt. Somit ist <img src="https://latex.codecogs.com/png.latex?{\nu_{\parallel \perp}}" alt="{\nu_{\parallel \perp}}"> $$\nu_{\parallel \perp}$$ die größere der beiden Querkontraktionszahlen und es gilt:
 
-<!--$$E_{\parallel} \nu_{\perp \parallel} = E_{\perp} \nu_{\parallel \perp}$$-->
+$$E_{\parallel} \nu_{\perp \parallel} = E_{\perp} \nu_{\parallel \perp}$$
 <img src="https://latex.codecogs.com/png.latex?{E_{\parallel} \nu_{\perp \parallel} = E_{\perp} \nu_{\parallel \perp}}" alt="{E_{\parallel} \nu_{\perp \parallel} = E_{\perp} \nu_{\parallel \perp}}">
