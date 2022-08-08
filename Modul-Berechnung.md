@@ -17,10 +17,10 @@ Auf Basis der Steifigkeitsmatrizen der Einzelschichten werden auf Grundlage der 
 Als Belastungen auf den definierten Verbund können sowohl Membranschnittlasten und -momente, als auch Dehnungen und Krümmungen vorgegeben werden. Dabei kann pro Koordinatenrichtung jeweils entweder die Angabe der Belastung oder der Verzerrung in den Eingabefeldern unter 2a und 2b erfolgen. Zusätzlich können eine Temperaturdifferenz und die prozentuale Veränderung der relativen Feuchte in den Feldern in Fensterausschnitt 2c angegeben werden. Nach der klassischen Laminattheorie gilt für mechanische und hygrothermale Belastungen und Verzerrungen
 
 $$
-\begin{pmatrix}
+{\begin{pmatrix}
   \underline{n}\\
   \underline{m}
-\end{pmatrix}_{mech} = 
+\end{pmatrix}}_{mech} = 
 \begin{bmatrix}
   \mathbf{A} & \mathbf{B}\\
   \mathbf{B} & \mathbf{D}
