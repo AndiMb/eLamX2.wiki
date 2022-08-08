@@ -1,5 +1,3 @@
-# Das Hauptfenster
-
 ## Aufbau
 
 p=. {{thumbnail(hauptfenster.png,size=500, title=Das Hauptfenster)}}
