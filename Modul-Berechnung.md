@@ -307,6 +307,7 @@ Nun ist das Vorgehen äquivalent zur Membranbeanspruchung. Unter Voraussetzung e
 \end{equation}
 
 Somit ergeben sich alle Ingenieurskonstanten mit Querkontaktionsbehinderung zu:
+
 $$
 \begin{eqnarray}
  E_{x,b} & = & \frac{12}{t_{ges}^3}D_{11} \\
@@ -314,6 +315,7 @@ $$
  G_{x,b} & = & \frac{12}{t_{ges}^3}D_{66} \\
 \end{eqnarray}
 $$
+
 und ohne Querkontraktionsbehinderung zu:
 
 $$
