@@ -6,7 +6,7 @@ Während einer Berechnung wird das weiter unten aufgeführte lineare Gleichungss
 
 ## Aufbau
 
-p=. {{thumbnail(berechnung.png, size=500, title=Berechnungsfenster)}}
+[[/images/berechnung.png|Berechnungsfenster]]
 
 ### 1 - ABD-Matrix
 
@@ -45,7 +45,7 @@ An dieser Stelle erfolgt die Ausgabe der entstehenden hygrothermalen Schnittlast
 
 Über diesen Button können die Spannungs- und die Dehnungsverteilung innerhalb des Laminats in lokalen und globalen Koordinaten für die Koordinatenachsen der Laminatebene dargestellt werden. Die Ausgabe erfolgt lediglich qualitativ. Die angegebenen Koordinatenrichtungen beziehen sich auf die Faserwinkel, wobei der angegebene x-Wert die Größe in 0°-Richtung und der y-Wert die Größe in 90°-Richtung des Laminats widerspiegeln. Die Faserorientierungen der einzelnen Lagen sind durch die abgebildete Schraffur dargestellt. Horizontale Linien entsprechen dabei null Grad und vertikale Linien 90 Grad Faserwinkel. Liegen die Faserwinkel benachbarter Schichten sehr nah beieinander, erfolgt die Ausgabe der Schraffur in unterschiedlichen Farben.
 
-p=. {{thumbnail(spannungsverteilung.png, size=500, title=Aufruf 3D-Versagenskörper der Einzelschicht)}}
+[[/images/spannungsverteilung.png|Aufruf 3D-Versagenskörper der Einzelschicht]]
 
 ### 5 - Button Löschen
 
@@ -55,19 +55,19 @@ Die Betätigung des Buttons löscht die vorgegeben Lasten und die berechneten un
 
 Mit diesem Button kann ein Fenster geöffnet werden, in dem die berechneten Dehnungen und Krümmungen an einer quadratischen Platte visualisiert werden. Dies dient dem besseren Verständnis gerade der Koppeleffekte innerhalb der ABD-Matrix.
 
-p=. {{thumbnail(darstellung_eps_kappa.png, size=500, title=Aufruf 3D-Versagenskörper der Einzelschicht)}}
+[[/images/darstellung_eps_kappa.png|Aufruf 3D-Versagenskörper der Einzelschicht]]
 
 ### 7 - Schichtgrößen im lokalen Faserkoordinatensystem
 
 Nach einer Berechnung werden in diesem Teil des Fensters je nach Auswahl die Spannungen oder Dehnungen jeder Schicht des Verbundes berechnet. Die Auswertung erfolgt dabei jeweils an der Ober- und Unterseite der einzelnen Lage. Die Spannungen in jeder Schicht werden mit deren Festigkeiten verglichen und mittels des gewählten Versagenskriteriums ein Reservefaktor an Ober- und Unterseite der Schicht errechnet. Zusätzlich erfolgt die Angabe der zu erwartenden Versagensart hinsichtlich des gewählten Versagenskriteriums einer jeden Schicht.
 
-p=. {{thumbnail(aufruf_3d-versagenskoerper_einzelschicht.png, size=500, title=Aufruf 3D-Versagenskörper der Einzelschicht)}}
+[[/images/aufruf_3d-versagenskoerper_einzelschicht.png|Aufruf 3D-Versagenskörper der Einzelschicht]]
 
 Neben der Darstellung der Versagenskriterien über die Reservefaktoren lässt mit einem Rechtsklick auf eine Lage zusätzlich das Modul Versagenskriterien aufrufen und der Versagenskörper der einzelnen Schicht zusammen mit dem Spannungszustand im Spannungsraum darstellen (siehe Abbildung). Darin wird die aktuelle Beanspruchung der Verbundschicht als roter Punkt eingetragen. Liegt der berechnete Spannungsvektor innerhalb der ausgewählten Versagenskörper ist nur dessen Linie sichtbar. Damit wird sichtbar gemacht, welche Spannungskombination in jeder Schicht herrscht.
 
 ## Laminatinformationen/Ingenieurskonstanten
 
-p=. {{thumbnail(laminatinformationen.png, size=500, title=Aufruf 3D-Versagenskörper der Einzelschicht)}}
+[[/images/laminatinformationen.png|Aufruf 3D-Versagenskörper der Einzelschicht]]
 
 Diese Fenster kann durch einen Rechtsklick auf ein Laminat und anschließende Auswahl von Ingenieurskonstanten geöffnet werden.
 
