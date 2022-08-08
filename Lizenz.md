@@ -1,0 +1,1 @@
+eLamX² ist frei über das Internet nutzbar und unterliegt der GPL3 Lizenz.
