@@ -301,6 +301,9 @@ $$
   \end{array}
  \right)
 \end{equation}
+$$
+
+$$
 \begin{equation}
  m_x = D_{11} \kappa_x
 \end{equation}
