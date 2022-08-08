@@ -313,11 +313,11 @@ Somit ergeben sich alle Ingenieurskonstanten mit Querkontaktionsbehinderung zu:
  G_{x,b} & = & \frac{12}{t_{ges}^3}D_{66} \\
 \end{eqnarray}
 und ohne Querkontraktionsbehinderung zu:
-\begin{eqnarray}
+$$\begin{eqnarray}
  E_{x,b} & = & \frac{12}{(D^{-1})_{11} \cdot t_{ges}^3} \\
  E_{y,b} & = & \frac{12}{(D^{-1})_{22} \cdot t_{ges}^3} \\
  G_{x,b} & = & \frac{12}{(D^{-1})_{66} \cdot t_{ges}^3} \\
-\end{eqnarray}
+\end{eqnarray}$$
 
 Auch an dieser Stelle sind Querkontraktionszahlen wenig sinnvoll, da diese eher Querkrümmzahlen entsprechen.
 
