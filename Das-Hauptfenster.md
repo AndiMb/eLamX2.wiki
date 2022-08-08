@@ -1,5 +1,6 @@
 ## Aufbau
 
+[[/images/hauptfenster.png|Das Hauptfenster]]
 p=. {{thumbnail(hauptfenster.png,size=500, title=Das Hauptfenster)}}
 
 ### 1 - Dateimanagement
