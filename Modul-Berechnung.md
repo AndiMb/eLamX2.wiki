@@ -1,6 +1,6 @@
 ## Allgemein
 
-Das Modul Berechnung dient zur Kalkulation von Schnittlasten beziehungsweise Dehnungen, sowie Spannungen innerhalb des festgelegten Faserverbundlaminats nach der klassischen Laminattheorie ([^1], !cite{Schu2004}). Um die Auswirkungen des Laminataufbaus auf die Besetzung der Steifigkeitsmatrix des Verbundes, die Schnittlasten beziehungsweise Dehnungen und die Beanspruchungen der Schichten direkt betrachten zu können, erfolgt die Aktualisierung der Berechnungen automatisch. Unter anderem können dabei auch hygrothermale Effekte berücksichtigt werden !cite{Barth2009}.
+Das Modul Berechnung dient zur Kalkulation von Schnittlasten beziehungsweise Dehnungen, sowie Spannungen innerhalb des festgelegten Faserverbundlaminats nach der klassischen Laminattheorie ( [^1], !cite{Schu2004}). Um die Auswirkungen des Laminataufbaus auf die Besetzung der Steifigkeitsmatrix des Verbundes, die Schnittlasten beziehungsweise Dehnungen und die Beanspruchungen der Schichten direkt betrachten zu können, erfolgt die Aktualisierung der Berechnungen automatisch. Unter anderem können dabei auch hygrothermale Effekte berücksichtigt werden !cite{Barth2009}.
 
 Während einer Berechnung wird das weiter unten aufgeführte lineare Gleichungssystem mit Hilfe des Gauß’schen Eliminationsverfahrens gelöst. Die berechneten Unbekannten werden in die Felder der Schnittlasten und Verzerrungen eingetragen. Zudem werden die Spannungen und Dehnungen in jeder Laminatschicht berechnet. Diese können im Unterfenster Schichtgrößen im lokalen Faserkoordinatensystem betrachtet werden.
 
