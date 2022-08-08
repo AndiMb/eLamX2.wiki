@@ -276,6 +276,8 @@ Für die Laminatplatte werden Biegebeanspruchungen mit der D-Matrix beschrieben.
  \right)
 \end{equation}
 Nun ist das Vorgehen äquivalent zur Membranbeanspruchung. Unter Voraussetzung einer Querkontraktionsbehinderung (in diesem Fall einer Querkrümmungsbehinderung) ergibt sich:
+
+$$
 \begin{equation}
  \left(
   \begin{array}{c}
@@ -305,6 +307,7 @@ Nun ist das Vorgehen äquivalent zur Membranbeanspruchung. Unter Voraussetzung e
 \begin{equation}
  E_{x,b} = \frac{12}{t_{ges}^3}D_{11}
 \end{equation}
+$$
 
 Somit ergeben sich alle Ingenieurskonstanten mit Querkontaktionsbehinderung zu:
 
