@@ -55,7 +55,7 @@ Die Betätigung des Buttons löscht die vorgegeben Lasten und die berechneten un
 
 Mit diesem Button kann ein Fenster geöffnet werden, in dem die berechneten Dehnungen und Krümmungen an einer quadratischen Platte visualisiert werden. Dies dient dem besseren Verständnis gerade der Koppeleffekte innerhalb der ABD-Matrix.
 
-[[/images/darstellung_eps_kappa.png|Aufruf 3D-Versagenskörper der Einzelschicht]]
+[[/images/darstellung_eps_kappa.PNG|Aufruf 3D-Versagenskörper der Einzelschicht]]
 
 ### 7 - Schichtgrößen im lokalen Faserkoordinatensystem
 
