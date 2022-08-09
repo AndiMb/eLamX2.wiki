@@ -6,13 +6,13 @@ Aufgrund der vorausgesetzten Symmetrie des Laminats beruhen die Berechnungen im 
 
 ## Aufbau
 
-p=. {{thumbnail(stabilitaet.png,size=500, title=Modul Stabilität)}}
+[[images/stabilitaet.png|Modul Stabilität]]
 
 ### 1 - Eingabegrößen
 
 Die Eingabe der Modellgrößen erfolgt getrennt für die Platte aus dem definierten Laminat und den zusätzlich aufgebrachten Versteifungselementen.
 
-p=. {{thumbnail(stabilitaet_eingabe_allgemein.png,size=500, title=Eingabe allgemein)}} {{thumbnail(stabilitaet_eingabe_versteifung.png,size=500, title=Eingabe Versteifung)}}
+[[images/stabilitaet_eingabe_allgemein.png|Eingabe allgemein]] [[images/stabilitaet_eingabe_versteifung.png|Eingabe Versteifung]]
 
 Zunächst wird über die Angabe von Länge und Breite aus dem vorgegebenen Laminat eine ebene Rechteckplatte modelliert. Nachfolgend ist die Angabe der gewünschten Randbedingungen nötig. Standardmäßig ist die allseitig gelenkige Lagerung der Platte voreingestellt. Daneben können über die Betätigung der Dropdownauswahl weitere Randbedingungen ausgewählt werden, welche durch entsprechende Symbole verdeutlicht werden.
 
@@ -35,7 +35,7 @@ Die Betätigung des Buttons Berechnen liefert die Eigenwerte und Eigenformen des
 
 Im Falle eines unsymmetrischen Laminataufbaus wird folgenden Warnmeldung angezeigt.
 
-p=. !warnung_unsymmetrisch.png!
+[[images/warnung_unsymmetrisch.PNG]]
 
 Trotz der Warnmeldung kann auch bei unsymmetrischen Laminaten das Stabilitätsmodul von eLamX² aufgerufen werden. Die Kontrolle der Sinnhaftigkeit der Ergebnisse obliegt in diesem Fall dem Nutzer. Das grafische Nutzer Interface hat das nachfolgend dargestellte Aussehen.
 
@@ -56,41 +56,47 @@ Neben der zahlenmäßigen Ausgabe der Eigenwerte wird die resultierende Eigenfor
 
 Die Darstellung erfolgt dreidimensional entsprechend des dargestellten kartesischen Koordinatensystems. Hierbei bezeichnen x und y die Achsen der Plattenebene. Die z-Achse zeigt in Dickenrichtung des Laminats. Die Versteifungselemente werden grau angezeigt, da davon ausgegangen wird, dass es vor dem Stabilitätsversagen der Platte nicht zum Beulen der Stringersegmente kommt. Die Versteifungen sind in der grafischen Ausgabe so positioniert, wie es der Modellvorstellung entspricht. Ihr Schwerpunkt liegt in der Plattenmittelebene. Das Modell kann mit Hilfe der gedrückten Maustasten in jede Position verschoben, gedreht und gezoomt werden.
 
-!maus_links.png! - Drehen
+[[images/maus_links.png]] - Drehen
 
-!maus_mitte.png! - Zoomen
+[[images/maus_mitte.png]] - Zoomen
 
-!maus_rechts.png! - Verschieben
+[[images/maus_rechts.png]] - Verschieben
 
 ### 5 - Ansichtsoptionen
 
 Über diese Buttons kann die Ansicht der Eigenformen des Beulens der Rechteckplatte bearbeitet werden. So ist es mittels der oberen drei Buttons möglich die drei Ebenen des dreidimensionalen kartesischen Koordinatensystems anzuzeigen. Zusätzlich sind eine isometrische Darstellung und eine Anpassung der Darstellung der Beulformen an die vorhandene Fenstergröße möglich.
 
-!x-y.png! - Blick auf die x-y-Ebene
-!x-z.png! - Blick auf die x-z-Ebene
-!y-z.png! - Blick auf die y-z-Ebene
-!diag.png! - Isometrische Darstellung
-!fit.png! - Anpassung an Fenstergröße
-!force.png! - Anzeigen der wirkenden Kräfte
-!legend24.png! - Einblenden der Legende bzw. Informationsbox
+[[images/x-y.png]] - Blick auf die x-y-Ebene
+
+[[images/x-z.png]] - Blick auf die x-z-Ebene
+
+[[images/y-z.png]] - Blick auf die y-z-Ebene
+
+[[images/diag.png]] - Isometrische Darstellung
+
+[[images/fit.png]] - Anpassung an Fenstergröße
+
+[[images/force.png]] - Anzeigen der wirkenden Kräfte
+
+[[images/legend24.png]] - Einblenden der Legende bzw. Informationsbox
 
 ## Definition von Versteifungselementen
 
-p=. {{thumbnail(versteifungsassistent1.png,size=500, title=Versteifungsassistent1)}}
+[[images/versteifungsassistent1.PNG|Versteifungsassistent1]]
 
 Zur Definition von Versteifungselementen wird der Versteifungsassistent verwendet. Zunächst muss ausgewählt werden, was für einen Querschnitt die Versteifung haben soll. Hierfür stehen folgende Querschnitte zur Verfügung:
 
 !FreieEingabeVersteifung.png! - Freier Versteifungsquerschnitt durch die Definition von des Elastizitätsmoduls E, des Flächenträgheitsmoments zweiter Ordnung I, Schubmoduls G und Torsionsflächenmoment J
 
-!IVersteifung.png! - I-Querschnitt definiert durch Höhe, Breite, Elastizitätsmoduls E und Schubmoduls G
+[[images/IVersteifung.png]] - I-Querschnitt definiert durch Höhe, Breite, Elastizitätsmoduls E und Schubmoduls G
 
-!TVersteifung.png! - T-Querschnitt definiert durch Fußhöhe, Fußbreite, Steghöhe, Stegbreite, Elastizitätsmoduls E und Schubmoduls G
+[[images/TVersteifung.png]] - T-Querschnitt definiert durch Fußhöhe, Fußbreite, Steghöhe, Stegbreite, Elastizitätsmoduls E und Schubmoduls G
 
 Die weitere Modellierung der Versteifungselemente ist abhängig von jeweiligen Typ. 
 
-p=. {{thumbnail(versteifungsassistent2.png,size=500, title=Versteifungsassistent2)}}
+[[images/versteifungsassistent2.PNG|Versteifungsassistent2]]
 
-p=. {{thumbnail(versteifungsassistent3.png,size=500, title=Versteifungsassistent3)}}
+[[images/versteifungsassistent3.PNG|Versteifungsassistent3]]
 
 Generell muss die Richtung der Versteifung angegeben werden. Die Orientierung gibt dabei an, zu welcher Achse der Platte das Versteifungselement parallel verlaufen soll. Neben den mechanischen bzw. geometrischen Kennwerten der Versteifungselemente ist zusätzlich deren Position anzugeben. Diese Größe ist absolut und somit nicht mit der Größe der Platte gekoppelt. Sie beziehen sich auf das, in der 3D-Ansicht dargestellte Koordinatensystem. Werden die Abmessungen der Platte geändert, so bleibt die Position der Versteifungselemente konstant. Es sind nur Anordnungen von Versteifungselementen innerhalb der Plattengeometrie sinnvoll. Werden dennoch Stringer außerhalb der Plattengrenzen definiert, so werden diese zwar zunächst in der Tabelle der Versteifungselemente und in der 3D-Ansicht angezeigt, während der Berechnung aber nicht berücksichtigt.
 
