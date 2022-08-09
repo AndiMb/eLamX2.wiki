@@ -18,7 +18,7 @@ Die Nummerierung/Auflistung der Einzellagen und das globale Koordinatensystem h√
 
 ## Aufbau
 
-p=. {{thumbnail(laminateditor.png, size=500, title=Hauptfenster)}}
+[[laminateditor.png|Hauptfenster]]
 
 ### 1 - Laminataufbau
 
