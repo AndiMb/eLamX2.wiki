@@ -1,6 +1,6 @@
 ## Allgemein
 
-Das Modul Berechnung dient zur Kalkulation von Schnittlasten beziehungsweise Dehnungen, sowie Spannungen innerhalb des festgelegten Faserverbundlaminats nach der klassischen Laminattheorie[^Redd2003]. !cite{Schu2004}). Um die Auswirkungen des Laminataufbaus auf die Besetzung der Steifigkeitsmatrix des Verbundes, die Schnittlasten beziehungsweise Dehnungen und die Beanspruchungen der Schichten direkt betrachten zu können, erfolgt die Aktualisierung der Berechnungen automatisch. Unter anderem können dabei auch hygrothermale Effekte berücksichtigt werden !cite{Barth2009}.
+Das Modul Berechnung dient zur Kalkulation von Schnittlasten beziehungsweise Dehnungen, sowie Spannungen innerhalb des festgelegten Faserverbundlaminats nach der klassischen Laminattheorie ([^Redd2003], [^Schu2004]). Um die Auswirkungen des Laminataufbaus auf die Besetzung der Steifigkeitsmatrix des Verbundes, die Schnittlasten beziehungsweise Dehnungen und die Beanspruchungen der Schichten direkt betrachten zu können, erfolgt die Aktualisierung der Berechnungen automatisch. Unter anderem können dabei auch hygrothermale Effekte berücksichtigt werden [^Barth2009].
 
 Während einer Berechnung wird das weiter unten aufgeführte lineare Gleichungssystem mit Hilfe des Gauß’schen Eliminationsverfahrens gelöst. Die berechneten Unbekannten werden in die Felder der Schnittlasten und Verzerrungen eingetragen. Zudem werden die Spannungen und Dehnungen in jeder Laminatschicht berechnet. Diese können im Unterfenster Schichtgrößen im lokalen Faserkoordinatensystem betrachtet werden.
 
@@ -81,11 +81,11 @@ Hier wird die Inverse der Steifigkeitsmatrix des Laminats angezeigt. Es kann sei
 
 ### 3 - Ingenieurskonstanten des Mehrschichtverbundes
 
-Ebenso automatisch werden die Ingenieurskonstanten des Mehrschichtverbundes nach !cite{Schu2004} für Membran- und Biegebelastung berechnet. Dies erfolgt sowohl mit als auch ohne Betrachtung von Querkontraktionsbehinderung (QKB). Bei unsymmetrischen Laminaten, bei denen eine Kopplung zwischen Membran- und Biegeverformung besteht, haben die so ermittelten Ingenieurkonstanten wenig Sinn und sollten mit Vorsicht gebraucht werden.
+Ebenso automatisch werden die Ingenieurskonstanten des Mehrschichtverbundes nach [^Schu2004] für Membran- und Biegebelastung berechnet. Dies erfolgt sowohl mit als auch ohne Betrachtung von Querkontraktionsbehinderung (QKB). Bei unsymmetrischen Laminaten, bei denen eine Kopplung zwischen Membran- und Biegeverformung besteht, haben die so ermittelten Ingenieurkonstanten wenig Sinn und sollten mit Vorsicht gebraucht werden.
 
 ### 4 - Ausdehnungskoeffizienten des Mehrschichtverbundes für Wärme und Feuchte
 
-In diesem Teil des Fensters erfolgt die Ausgabe der Wärmeausdehnungskoeffizienten $\alpha^T_i$ und der Quellungskoeffizienten $\beta_i$ des Gesamtverbundes entsprechend des Einheitensystems, welches für die Angabe der Werte der Einzelschicht gewählt wurde. Auch hier gilt die Definition nach !cite{Schu2004} und somit
+In diesem Teil des Fensters erfolgt die Ausgabe der Wärmeausdehnungskoeffizienten $\alpha^T_i$ und der Quellungskoeffizienten $\beta_i$ des Gesamtverbundes entsprechend des Einheitensystems, welches für die Angabe der Werte der Einzelschicht gewählt wurde. Auch hier gilt die Definition nach [^Schu2004] und somit
 
 $$
 \begin{equation}
@@ -120,7 +120,7 @@ $$
 
 Die Ingenieurskonstanten lassen sich für zwei Beanspruchungsarten bestimmten. Zum einen für eine Membranbeanspruchung und zweiten unter einer Biegebeanspruchung. Bei beiden ist dies mit und ohne Querkontraktionsbehinderung möglich.
 
-Das Vorgehen wird auf Basis der Erläuterungen in !cite{Schu2004} für symmetrische Laminate erklärt. Für den Membranzustand wird aus der ABD-Matrix
+Das Vorgehen wird auf Basis der Erläuterungen in [^Schu2004] für symmetrische Laminate erklärt. Für den Membranzustand wird aus der ABD-Matrix
 
 $$
 \begin{equation}
@@ -295,7 +295,7 @@ $$
 
 Bei Berücksichtung einer Querkontraktionsbehinderung sind Querkontraktionszahlen nicht sinnvoll und werden aus diesem Grund nicht mit angegeben.
 
-Diese homogenisierten Materialparameter sind nur für Membranlasten zulässig. Für Biegung ist ein äquivalentes Vorgehen unter Verwendung der D-Matrix notwendig, da bei Biegebeanspruchungen im Gegensatz zu Membranbeanspruchungen die Lagenposition großen Einfluss hat. Die Herleitung der Berechnungsvorschrift ist !cite{Schu2004} entnommen.
+Diese homogenisierten Materialparameter sind nur für Membranlasten zulässig. Für Biegung ist ein äquivalentes Vorgehen unter Verwendung der D-Matrix notwendig, da bei Biegebeanspruchungen im Gegensatz zu Membranbeanspruchungen die Lagenposition großen Einfluss hat. Die Herleitung der Berechnungsvorschrift ist [^Schu2004] entnommen.
 
 Für Biegung verwendet man die Analogie zum Balken. Da die Laminatplatte einen Rechteckquerschnitt hat, wird mit dem Biegeelastizitätsgesetz eines Rechteckbalkens verglichen und es gilt:
 
@@ -402,3 +402,11 @@ Dieses Vorgehen gilt generell nur für symmetrische Laminate. Im Falle unsymmetr
 [^Redd2003]: J.N. Reddy.
 Mechanics of Laminated Composite Plates and Shells- Theory and Analysis.
 CRC Press, Boca Raton, 2. auflage edition, 2003.
+
+[^Schu2004]: H. Schürmann.
+Konstruieren mit Faser-Kunststoff-Verbunden.
+Springer, 2004.
+
+[^Bart2009]: M. Barth.
+Umsetzung eines Moduls zur Betrachtung von Temperatur und Feuchtigkeit in Faser-Kunststoff-Verbunden für das Programm eLamX.
+ILR –LFT G 08-27, Technische Universität Dresden, April 2009.
