@@ -1,76 +1,54 @@
+## Allgemein
+
+Der Laminateditor wird automatisch beim Anlegen eines neuen Laminats geöffnet. Möchte man den Laminateditor manuell öffnen, ist das zum einen durch einen Doppelklick auf das gewünschte Laminat möglich oder durch einen Rechtsklick auf das Laminat und die Auswahl von "Bearbeiten".
+
+Die Nummerierung/Auflistung der Einzellagen und das globale Koordinatensystem hängen generell wiefolgt zusammen:
+
+1. Lage
+2. Lage
+3. Lage
+4. Lage +z
+---------------------Referenzebene
+5. Lage -z
+6. Lage
+7. Lage
+8. Lage
+
 ## Aufbau
 
-p=. {{thumbnail(hauptfenster.png,size=500, title=Das Hauptfenster)}}
+p=. {{thumbnail(laminateditor.png, size=500, title=Hauptfenster)}}
 
-### 1 - Dateimanagement
+### 1 - Laminataufbau
 
-Die Dateimanagementoptionen umfassen die Erstellung eines neuen, die Öffnung eines existierenden und das Speichern eines erstellten Projektes. Die Projekte werden als Dateien mit der Endung ".elamx" an einem beliebigen Ort auf dem Nutzer-PC gespeichert. In der Datei werden ausschließlich alle Eingabegrößen aber keine Ergebnisse abgespeichert. Ergebnisse können separat exportiert werden. Bei den eLamX²-Dateien handelt es sich um XML-Dateien, welche bei Bedarf mit einem beliebigen Text- bzw. XML-Editor bearbeitet werden können. Zur Ausführung von Berechnungen ist eine Speicherung des Projektes nicht notwendig.
+Im Zentrum des Laminateditors wird das zusammengestellte Laminat bzw. dessen Einzellagen inklusive aller Lageninformationen (Name, Winkel, Dicke, Material, Versagenskriterium) tabellarisch angezeigt. Alle Zellen der Tabelle sind grundsätzlich editierbar, sodass Anpassungen direkt in der Zeile der entsprechenden Lage vorgenommen werden können. 
 
-!filenew24.png! - Neues Projekt
-!fileopen24.png! - Projekt öffnen
-!save24.png! - Projekt speichern
+Einzelne Lagen können über die Maus ausgewählt und anschließen im Laminataufbau verschoben werden. Dies ist auch mit mehreren Lagen (unter Zuhilfenahme der SRTG- oder SHIFT-Taste bei der Markierung der Lagen) möglich.
 
-### 2 - Export
+Weitere Bearbeitungs- oder Informationsfunktionen sind über einen Rechtsklick auf die entsprechende Lage nutzbar. Auf diese Weise  
+* kann die Steifigkeitsmatrix $\mathbf{Q}$ und die Nachgiebigkeitsmatrix $\mathbf{S}$ der Einzelschicht im lokalen und globalen Koordinatensystem angezeigt werden,
+* kann eine Auswahl an Lagen n-mal an den bisherigen Aufbau angefügt werden,
+* können die markierten Lagen gelöscht werden.
 
-Mit diesen Funktionen ist es möglich, die mit eLamX² erzeugten Daten oder Bilder zu exportieren. So können sämtliche Diagramme und 3D-Ansichten als PNG-Datei gespeichert und die Zahlenwerte der Diagramme als Textdatei herausgeschrieben werden. Auf diese Weise können die Daten für andere Programme oder Schriftstücke weiter verwenden werden.
+Wenn mehrere Schichten ausgewählt sind, können alle gemeinsam über das Eigenschaftsfenster editiert werden.
 
-!snapshot24.png! - Bildschirmfoto
-!export24.png! - Rohdatenexport
+### 2 - Eigenschaften einer Verbundschicht
 
-### 3 - Materialmanagement
+In diesem Fensterbereich werden neue Einzellagen über einen Namen, das Material, das Versagenskriterium, die Dicke und den Winkel definiert. Diese Lage kann am Ende durch Betätigung der Entertaste oder des "Hinzufügen"-Buttons hinzugefügt werden. Dabei springt der Cursor sofort wieder in das Winkelfeld, sodass eine Lage mit gleichen Eigenschaften bis auf den Winkel erstellt werden kann und nur der Winkel geändert wird. Am Ende reicht ein Enter, um die Lage zu erzeugen.
 
-Über diesen Button können neue Materialien angelegt werden. Diese Materialien sind anschließend für die Definition von Laminatschichten oder mikromechanische Materialien notwendig.
+### 3 - Symmetrieoptionen
 
-!addfibre24.png! - Fasermaterial hinzufügen
-!addmatrix24.png! - Matrixmaterial hinzufügen
-!addmicromechanicmaterial24.png! - mikromechanischen Material hinzufügen (definiert über Matrix-, Fasermaterial und Faservolumengehalt)
-!addmaterial24.png! - Material hinzufügen
+Aufgrund der ausbleibenden Kopplung zwischen Membran- und Biegeeigenschaften werden in der Praxis häufig symmetrische Laminate genutzt. Dies sind solche Verbunde, die von der Mittelebene aus gesehen in positive und negative Dickenrichtung denselben Aufbau besitzen. Um die Erstellung solcher Laminate zu erleichtern, kann über zwei Checkboxen die Erstellung eines symmetrischen Laminats mit oder ohne Mittellage ausgewählt werden. Wird die erste Option gewählt, wird das bisher erstellte Laminat an der letzten erstellten Schicht gespiegelt, wobei die Mittelebene dieser Schicht auch die Mittelebene des entstehenden symmetrischen Laminats markiert. Bei Erstellung eines symmetrischen Verbundes ohne Mittellage werden alle bisher erstellten Lagen gespiegelt. Die Symmetrieebene liegt in diesem Fall zwischen den mittleren beiden Schichten.
 
-### 4 - Laminatmanagement
+Die Eigenschaften der Einzelschichten können nur für solche Schichten bearbeitet werden, welche vor dem Spiegeln erstellt werden. Eine Abwahl der Option zur Erstellung eines symmetrischen Laminats ist ohne weiteres durch nochmaliges Klicken auf die gewünschte Option möglich.
 
-Über diesen Button können neue Laminate angelegt oder gelöscht werden.
+### 4 - Laminataufbau bearbeiten
 
-!addlaminate24.png! - Laminat hinzufügen
-!deletelaminate24.png! - Laminat löschen
+Über diese Buttons kann der eingegebene Laminataufbau modifiziert werden. Die Buttons sollen im Nachfolgenden erläutert werden.
 
-### 5 - Allgemeine Module
+!loop.png! - Stack invertieren: Die Reihenfolge der Laminatschichten wird invertiert. Bei symmetrischen Laminaten gilt dies nur für den Teil oberhalb der Symmetrieebene.
+!rotate_16.png! - Rotieren des gesamten Verbunds: Mit Hilfe des Buttons kann der gesamte Verbund um einen bestimmten Winkel (−90◦ ≤ Winkel ≤ 90◦) rotiert werden.
+!bottom.png! - Füge selektierte Lagen hinzu: Fügt alle ausgewählten Lagen in der gewünschten Anzahl nochmals am Ende des Laminats beziehungsweise an der Symmetrieebene hinzu.
 
-In der Menüleiste können für das erstellte Laminat die gewünschten Module angewählt werden. Diese werden durch Symbole repräsentiert. Von links nach rechts handelt es sich dabei um
+### 5 - Laminatinformationen
 
-!puck24.png! - Modul zur 3D-Darstellung von Versagenskriterien im Spannungsraum,
-!micromechanics24.png! - Modul zum Vergleich der mikromechanischen Modelle,
-!optimization24.png! - Modul zur Optimierung.
-
-Je nach Modulart wird durch Betätigung des entsprechenden Buttons ein neuer Unterpunkt im Laminat hinzugefügt (z.B. Berechnung) oder es öffnet sich ein neues Fenster (z.B. Versagenskriterien).
-
-### 6 - Module für Materialien
-
-!carpetplot24.png! - Modul zum Erzeugen von Carpet-Plots (nur bei markiertem Material auswählbar)
-
-### 7 - Module für Laminate
-
-!kcalc24.png! - Modul Berechnung,
-!buckling24.png! - Modul Stabilität,
-!deformation24.png! - Modul Deformation,
-!vibration24.png! - Modul Eigenfrequenzanalyse,
-!cutout24.png! - Modul zur Berechnung der Spannung um Löcher,
-!pressurevessel24.png! - Modul zur Berechnung von zylinderförmigen Drucktanks
-!springin24.png! - Modul zur Berechnung der Spring-Ins von Winkeln,
-!laminatversagenskoerper24.png! - Modul zum Erstellen eines Versagenkörpers,
-!polarchart24.png! - Modul zum Erstellen eines Polardiagrammes.
-
-### 8 - Projektexplorer
-
-In diesem Unterfenster werden alle erstellten Materialien und Laminate aufgelistet.
-
-### 9 - Eigenschaftsfenster
-
-Wenn im Projektexplorer oder in einem anderen Unterfenster ein Element z.B. ein Material ausgewählt wird, werden in diesem Fenster alle Eingabegrößen, die für dieses Element definiert sind angezeigt und lassen sich editieren.
-
-### 10 - Editorbereich
-
-In diesem Bereich des Hauptfensters werden alle weiteren Unterfenster angezeigt, wie zum Beispiel der Laminateditor.
-
-### 11 - Fortschrittsbalken
-
-In diesem Bereich wird der Fortschritt einiger aufwändigerer Berechnungen dargestellt.
+In diesem Abschnitt des Fenster werden einige Informationen des Laminats bereitgestellt.
