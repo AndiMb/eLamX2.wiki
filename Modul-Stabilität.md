@@ -1,6 +1,6 @@
 ## Allgemein
 
-Mit Hilfe des Stabilitätsmoduls von eLamX² ist es möglich aus vorgegebenen Laminaten ebene Platten zu modellieren und diese mittels der Methode des "linearized prebuckling" auf ihre Eigenwerte und Eigenformen des Beulens zu untersuchen (!cite{Redd2003}, !cite{Raed2009}, !cite{Hau2009}). Die Berechnungen liefern dabei, aufgrund der verwendeten Ansätze, lediglich für symmetrische Laminate korrekte Ergebnisse. Sie beruhen auf dem Prinzip der virtuellen Verrückungen unter Nutzung globaler Ansatzfunktionen mittels eines Ritzansatzes. Zusätzlich ist es möglich die Platte mit Versteifungselementen zu versehen. Basierend auf dem im Hauptmenü von eLamX² festgelegten Laminat wird bei Aufruf des Stabilitätsmoduls automatisch die ABD-Matrix des Verbundes berechnet. Innerhalb dieses Vorgangs wird geprüft, ob es sich bei dem übergebenen um ein symmetrisches Laminat handelt. Bei diesen ist die Koppelsteifigkeitsmatrix B mit Nullen besetzt. Ist dies nicht der Fall erfolgt eine Warnmeldung.
+Mit Hilfe des Stabilitätsmoduls von eLamX² ist es möglich aus vorgegebenen Laminaten ebene Platten zu modellieren und diese mittels der Methode des "linearized prebuckling" auf ihre Eigenwerte und Eigenformen des Beulens zu untersuchen ([^Redd2003], [^Raed2009], [^Hau2009]). Die Berechnungen liefern dabei, aufgrund der verwendeten Ansätze, lediglich für symmetrische Laminate korrekte Ergebnisse. Sie beruhen auf dem Prinzip der virtuellen Verrückungen unter Nutzung globaler Ansatzfunktionen mittels eines Ritzansatzes. Zusätzlich ist es möglich die Platte mit Versteifungselementen zu versehen. Basierend auf dem im Hauptmenü von eLamX² festgelegten Laminat wird bei Aufruf des Stabilitätsmoduls automatisch die ABD-Matrix des Verbundes berechnet. Innerhalb dieses Vorgangs wird geprüft, ob es sich bei dem übergebenen um ein symmetrisches Laminat handelt. Bei diesen ist die Koppelsteifigkeitsmatrix B mit Nullen besetzt. Ist dies nicht der Fall erfolgt eine Warnmeldung.
 
 Aufgrund der vorausgesetzten Symmetrie des Laminats beruhen die Berechnungen im Stabilitätsmodul von eLamX² ausschließlich auf der Biegesteifigkeitsmatrix $\mathbf{D}$ des Verbunds.
 
@@ -104,4 +104,14 @@ Eine nachträgliche Änderung der Position, Richtung oder der eingegebenen Daten
 
 Soll eine Versteifung ohne Torsionssteifigkeit modelliert werden, erfolgt dies, indem G, J oder beide zu Null gesetzt werden. Jedes Versteifungselement kann unterschiedliche Material- und Geometriekennwerte besitzen.
 
-!putbib{}
+[^Redd2003]: J.N. Reddy.
+Mechanics of Laminated Composite Plates and Shells- Theory and Analysis.
+CRC Press, Boca Raton, 2. auflage edition, 2003.
+
+[^Raed2009]: M. Rädel.
+Erweiterung des Moduls zur Stabilitätsbetrachtung von Faser-Kunststoff-Verbunden des Programms eLamX.
+ILR –LFT G 09-10, Technische Universität Dresden, Juni 2009.
+
+[^Hau2009]: A. Hauffe.
+Neue Methode zur schnellen Beulberechnung von geschichteten Platten.
+ILR-LFT 09-13IR, Technische Universität Dresden, July 2009.
