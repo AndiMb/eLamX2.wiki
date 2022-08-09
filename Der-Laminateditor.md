@@ -47,9 +47,11 @@ Die Eigenschaften der Einzelschichten können nur für solche Schichten bearbeit
 
 Über diese Buttons kann der eingegebene Laminataufbau modifiziert werden. Die Buttons sollen im Nachfolgenden erläutert werden.
 
-!loop.png! - Stack invertieren: Die Reihenfolge der Laminatschichten wird invertiert. Bei symmetrischen Laminaten gilt dies nur für den Teil oberhalb der Symmetrieebene.
-!rotate_16.png! - Rotieren des gesamten Verbunds: Mit Hilfe des Buttons kann der gesamte Verbund um einen bestimmten Winkel (−90◦ ≤ Winkel ≤ 90◦) rotiert werden.
-!bottom.png! - Füge selektierte Lagen hinzu: Fügt alle ausgewählten Lagen in der gewünschten Anzahl nochmals am Ende des Laminats beziehungsweise an der Symmetrieebene hinzu.
+[[images/loop.png]] - Stack invertieren: Die Reihenfolge der Laminatschichten wird invertiert. Bei symmetrischen Laminaten gilt dies nur für den Teil oberhalb der Symmetrieebene.
+
+[[images/rotate_16.png]] - Rotieren des gesamten Verbunds: Mit Hilfe des Buttons kann der gesamte Verbund um einen bestimmten Winkel (−90◦ ≤ Winkel ≤ 90◦) rotiert werden.
+
+[[images/bottom.png]] - Füge selektierte Lagen hinzu: Fügt alle ausgewählten Lagen in der gewünschten Anzahl nochmals am Ende des Laminats beziehungsweise an der Symmetrieebene hinzu.
 
 ### 5 - Laminatinformationen
 
