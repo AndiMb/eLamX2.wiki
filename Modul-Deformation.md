@@ -1,6 +1,6 @@
 ## Allgemein
 
-Das Modul Deformation dient zur Berechnung der Verformungen und der daraus resultierenden Spannungen ebener Platten infolge Belastung senkrecht zur Plattenebene (!cite{Redd2003}, !cite{Henn2009}, !cite{Hau2009}). Die Berechnungen liefern dabei, wie beim Stabilitätsmodul aufgrund der verwendeten Ansätze, lediglich für symmetrische Laminate korrekte Ergebnisse. Das mechanische Verhalten der Platte unter Nutzung derselben Ansatzfunktionen wie bei der Betrachtung des Stabilitätsverhaltens abgebildet. Es ist möglich die Platte mit Versteifungselementen zu versehen. Als wirkende Last kann in der aktuellen Version eine konstante Flächenlast auf das Gesamtgebiet der Platte oder Punktlasten auf die Platte aufgebracht werden. Diese Lasten können auch kombiniert werden.
+Das Modul Deformation dient zur Berechnung der Verformungen und der daraus resultierenden Spannungen ebener Platten infolge Belastung senkrecht zur Plattenebene ([^Redd2003], [^Henn2009], [^Hau2009]). Die Berechnungen liefern dabei, wie beim Stabilitätsmodul aufgrund der verwendeten Ansätze, lediglich für symmetrische Laminate korrekte Ergebnisse. Das mechanische Verhalten der Platte unter Nutzung derselben Ansatzfunktionen wie bei der Betrachtung des Stabilitätsverhaltens abgebildet. Es ist möglich die Platte mit Versteifungselementen zu versehen. Als wirkende Last kann in der aktuellen Version eine konstante Flächenlast auf das Gesamtgebiet der Platte oder Punktlasten auf die Platte aufgebracht werden. Diese Lasten können auch kombiniert werden.
 
 Aufgrund der vorausgesetzten Symmetrie des Laminats beruhen die Berechnungen im Deformationsmodul von eLamX² ausschließlich auf der Biegesteifigkeitsmatrix $D$ des Verbunds.
 
@@ -104,4 +104,14 @@ Eine nachträgliche Änderung der Position, Richtung oder der eingegebenen Daten
 
 Soll eine Versteifung ohne Torsionssteifigkeit modelliert werden, erfolgt dies, indem G, J oder beide zu Null gesetzt werden. Jedes Versteifungselement kann unterschiedliche Material- und Geometriekennwerte besitzen.
 
-!putbib{}
+[^Redd2003]: J.N. Reddy.
+Mechanics of Laminated Composite Plates and Shells- Theory and Analysis.
+CRC Press, Boca Raton, 2. auflage edition, 2003.
+
+[^Henn2009]: O. Hennig.
+Umsetzung eines Moduls zur Beschreibung des mechanischen Verhaltens von Compositeplatten für das Programm eLamX.
+ILR –LFT G 08-07, Technische Universität Dresden, Mai 2009.
+
+[^Hau2009]: A. Hauffe.
+Neue Methode zur schnellen Beulberechnung von geschichteten Platten.
+ILR-LFT 09-13IR, Technische Universität Dresden, July 2009.
