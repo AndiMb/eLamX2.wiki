@@ -1,6 +1,6 @@
 ## Allgemein
 
-Mit Hilfe des Eigenfrequenzanalysemoduls von eLamX² ist es möglich die Eigenfrequenzen und Eigenformen einer aus vorgegebenen Laminaten ebene Platten zu berechnen (!cite{Redd2003}, !cite{Dorl2013}, !cite{Hau2009}). Die Berechnungen liefern dabei, aufgrund der verwendeten Ansätze, lediglich für symmetrische Laminate korrekte Ergebnisse. Sie beruhen auf dem Prinzip der virtuellen Verrückungen unter Nutzung globaler Ansatzfunktionen mittels eines Ritzansatzes. Zusätzlich ist es möglich die Platte mit Versteifungselementen zu versehen. Basierend auf dem im Hauptmenü von eLamX² festgelegten Laminat wird bei Aufruf des Moduls automatisch die ABD-Matrix des Verbundes berechnet. Innerhalb dieses Vorgangs wird geprüft, ob es sich bei dem übergebenen um ein symmetrisches Laminat handelt. Bei diesen ist die Koppelsteifigkeitsmatrix $\mathbf{B}$ mit Nullen besetzt. Ist dies nicht der Fall erfolgt eine Warnmeldung.
+Mit Hilfe des Eigenfrequenzanalysemoduls von eLamX² ist es möglich die Eigenfrequenzen und Eigenformen einer aus vorgegebenen Laminaten ebene Platten zu berechnen ([^Redd2003], [^Dorl2013], [^Hau2009]). Die Berechnungen liefern dabei, aufgrund der verwendeten Ansätze, lediglich für symmetrische Laminate korrekte Ergebnisse. Sie beruhen auf dem Prinzip der virtuellen Verrückungen unter Nutzung globaler Ansatzfunktionen mittels eines Ritzansatzes. Zusätzlich ist es möglich die Platte mit Versteifungselementen zu versehen. Basierend auf dem im Hauptmenü von eLamX² festgelegten Laminat wird bei Aufruf des Moduls automatisch die ABD-Matrix des Verbundes berechnet. Innerhalb dieses Vorgangs wird geprüft, ob es sich bei dem übergebenen um ein symmetrisches Laminat handelt. Bei diesen ist die Koppelsteifigkeitsmatrix $\mathbf{B}$ mit Nullen besetzt. Ist dies nicht der Fall erfolgt eine Warnmeldung.
 
 Aufgrund der vorausgesetzten Symmetrie des Laminats beruhen die Berechnungen im Eigenfrequenzanalysemoduls von eLamX² ausschließlich auf der Biegesteifigkeitsmatrix $\mathbf{D}$ des Verbunds.
 
@@ -105,4 +105,14 @@ Eine nachträgliche Änderung der Position, Richtung oder der eingegebenen Daten
 
 Soll eine Versteifung ohne Torsionssteifigkeit modelliert werden, erfolgt dies, indem G, J oder beide zu Null gesetzt werden. Jedes Versteifungselement kann unterschiedliche Material- und Geometriekennwerte besitzen.
 
-!putbib{}
+[^Redd2003]: J.N. Reddy.
+Mechanics of Laminated Composite Plates and Shells- Theory and Analysis.
+CRC Press, Boca Raton, 2. auflage edition, 2003.
+
+[^Dorl2013]: A. Dorl.
+Entwicklung eines Moduls zur Berechnung der Eigenfrequenzen von Faserverbundplatten und-schalen für das Programm eLamX.
+ILR-LFT G 12-12, Technische Universität Dresden, April 2013.
+
+[^Hau2009]: A. Hauffe.
+Neue Methode zur schnellen Beulberechnung von geschichteten Platten.
+ILR-LFT 09-13IR, Technische Universität Dresden, July 2009.
