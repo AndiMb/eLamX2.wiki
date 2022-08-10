@@ -36,7 +36,7 @@ Die Lasten können über einen Rechtklick auf die entsprechende Last bearbeitet,
 
 Die Betätigung des Buttons Berechnen startet die Berechnung innerhalb des Deformationsmoduls. Vor der Berechnung wird automatisch die ABD-Matrix des definierten Laminats berechnet und überprüft, ob das Laminat symmetrisch bezüglich der Mittelebene ist. Ist dies nicht der Fall erfolgt eine Warnmeldung.
 
-[[images/warnung_unsymmetrisch.png]]
+[[images/warnung_unsymmetrisch.PNG]]
 
 Trotz der Warnmeldung kann auch bei unsymmetrischen Laminaten das Deformationsmodul von eLamX² aufgerufen werden. Die Kontrolle der Sinnhaftigkeit der Ergebnisse obliegt in diesem Fall dem Nutzer.
 
@@ -82,21 +82,21 @@ Das Modell kann mit Hilfe der gedrückten Maustasten in jede Position verschoben
 
 ## Definition von Versteifungselementen
 
-p=. {{thumbnail(versteifungsassistent1.png,size=500, title=Versteifungsassistent1)}}
+[[images/versteifungsassistent1.PNG|Versteifungsassistent1]]
 
 Zur Definition von Versteifungselementen wird der Versteifungsassistent verwendet. Zunächst muss ausgewählt werden, was für einen Querschnitt die Versteifung haben soll. Hierfür stehen folgende Querschnitte zur Verfügung:
 
-!FreieEingabeVersteifung.png! - Freier Versteifungsquerschnitt durch die Definition von des Elastizitätsmoduls E, des Flächenträgheitsmoments zweiter Ordnung I, Schubmoduls G und Torsionsflächenmoment J
+[[images/FreieEingabeVersteifung.png]] - Freier Versteifungsquerschnitt durch die Definition von des Elastizitätsmoduls E, des Flächenträgheitsmoments zweiter Ordnung I, Schubmoduls G und Torsionsflächenmoment J
 
-!IVersteifung.png! - I-Querschnitt definiert durch Höhe, Breite, Elastizitätsmoduls E und Schubmoduls G
+[[images/IVersteifung.png]] - I-Querschnitt definiert durch Höhe, Breite, Elastizitätsmoduls E und Schubmoduls G
 
-!TVersteifung.png! - T-Querschnitt definiert durch Fußhöhe, Fußbreite, Steghöhe, Stegbreite, Elastizitätsmoduls E und Schubmoduls G
+[[images/TVersteifung.png]] - T-Querschnitt definiert durch Fußhöhe, Fußbreite, Steghöhe, Stegbreite, Elastizitätsmoduls E und Schubmoduls G
 
 Die weitere Modellierung der Versteifungselemente ist abhängig vom jeweiligen Typ. 
 
-p=. {{thumbnail(versteifungsassistent2.png,size=500, title=Versteifungsassistent2)}}
+[[images/versteifungsassistent2.PNG|Versteifungsassistent2]]
 
-p=. {{thumbnail(versteifungsassistent3.png,size=500, title=Versteifungsassistent3)}}
+[[images/versteifungsassistent3.PNG|Versteifungsassistent3]]
 
 Generell muss die Richtung der Versteifung angegeben werden. Die Orientierung gibt dabei an, zu welcher Achse der Platte das Versteifungselement parallel verlaufen soll. Neben den mechanischen bzw. geometrischen Kennwerten der Versteifungselemente ist zusätzlich deren Position anzugeben. Diese Größe ist absolut und somit nicht mit der Größe der Platte gekoppelt. Sie beziehen sich auf das, in der 3D-Ansicht dargestellte Koordinatensystem. Werden die Abmessungen der Platte geändert, so bleibt die Position der Versteifungselemente konstant. Es sind nur Anordnungen von Versteifungselementen innerhalb der Plattengeometrie sinnvoll. Werden dennoch Stringer außerhalb der Plattengrenzen definiert, so werden diese zwar zunächst in der Tabelle der Versteifungselemente und in der 3D-Ansicht angezeigt, während der Berechnung aber nicht berücksichtigt.
 
