@@ -6,23 +6,23 @@ Aufgrund der vorausgesetzten Symmetrie des Laminats beruhen die Berechnungen im 
 
 ## Aufbau
 
-p=. {{thumbnail(deformation.png,size=500, title=Deformationsfenster)}}
+[[images/deformation.png|Deformationsfenster]]
 
 ### 1 - Eingabegrößen
 
 Die Eingabe der Modellgrößen erfolgt getrennt für die Platte aus dem definierten Laminat und den zusätzlich aufgebrachten Versteifungselementen.
 
-p=. {{thumbnail(deformation_eingabe_allgemein.png,size=500, title=Eingabe allgemein)}} {{thumbnail(deformation_eingabe_versteifung.png,size=500, title=Eingabe Versteifung)}}
+[[images/deformation_eingabe_allgemein.png|Eingabe allgemein]] [[images/deformation_eingabe_versteifung.png|Eingabe Versteifung]]
 
 Zunächst wird über die Angabe von Länge und Breite aus dem vorgegebenen Laminat eine ebene Rechteckplatte modelliert. Nachfolgend ist die Angabe der gewünschten Randbedingungen nötig. Standardmäßig ist die allseitig gelenkige Lagerung der Platte voreingestellt. Daneben können über die Betätigung der Dropdownauswahl weitere Randbedingungen ausgewählt werden, welche durch entsprechende Symbole verdeutlicht werden. Nachfolgend sind die auf die Platte wirkenden Normallasten anzugeben. Es ist eine Kombination von Lasten möglich, welche durch den Lastdialog definiert werden können.
 
 Als Belastung auf die Platte können in der aktuellen Version von eLamX² Punktlasten und konstante Flächenlasten definiert werden. 
 
-p=. {{thumbnail(deformation_eingabe_lasttyp.png,size=500, title=Eingabe Lasttyp)}}
+[[images/deformation_eingabe_lasttyp.png|Eingabe Lasttyp]]
 
 Die Lastaufbringung erfolgt ausschließlich auf die Platte. Eventuell aufgebrachte Versteifungselemente haben keinen Einfluss auf die Lastdefinition. Die Wirkrichtung der Last entspricht der Orientierung der z-Achse. Eine positive Last wirkt in positive, eine negative Last in negative z-Richtung. An dieser Stelle sei darauf hingewiesen, dass der zu Grunde liegende Berechnungsansatz auf den Annahmen der Kirchhoffschen Plattentheorie beruht. Somit wird von kleinen Durchbiegungen und entsprechenden Lasten ausgegangen. Für die Punktlast ist eine Lastposition entsprechend des Plattenkoordinatensystems anzugeben.
 
-p=. {{thumbnail(deformation_eingabe_lastdaten.png,size=500, title=Eingabe Lastdaten)}}
+[[images/deformation_eingabe_lastdaten.png|Eingabe Lastdaten]]
 
 Dieses hat seinen Ursprung in der Plattenmitte. Die Positionsangabe erfolgt absolut. Fehleingaben, beispielsweise Lastangriffspositionen außerhalb des Plattengebietes, werden zurzeit noch nicht abgefangen.
 
@@ -36,7 +36,7 @@ Die Lasten können über einen Rechtklick auf die entsprechende Last bearbeitet,
 
 Die Betätigung des Buttons Berechnen startet die Berechnung innerhalb des Deformationsmoduls. Vor der Berechnung wird automatisch die ABD-Matrix des definierten Laminats berechnet und überprüft, ob das Laminat symmetrisch bezüglich der Mittelebene ist. Ist dies nicht der Fall erfolgt eine Warnmeldung.
 
-p=. !warnung_unsymmetrisch.png!
+[[images/warnung_unsymmetrisch.png]]
 
 Trotz der Warnmeldung kann auch bei unsymmetrischen Laminaten das Deformationsmodul von eLamX² aufgerufen werden. Die Kontrolle der Sinnhaftigkeit der Ergebnisse obliegt in diesem Fall dem Nutzer.
 
@@ -56,23 +56,29 @@ Die Durchbiegung wird farblich in den Grenzen von rot bis blau dargestellt. Hier
 
 Das Modell kann mit Hilfe der gedrückten Maustasten in jede Position verschoben, gedreht und gezoomt werden.
 
-!maus_links.png! - Drehen
+[[images/maus_links.png]] - Drehen
 
-!maus_mitte.png! - Zoomen
+[[images/maus_mitte.png]] - Zoomen
 
-!maus_rechts.png! - Verschieben
+[[images/maus_rechts.png]] - Verschieben
 
 ### 5 - Ansichtsoptionen
 
 Über diese Buttons kann die Ergebnisansicht der Rechteckplatte bearbeitet werden. So ist es mittels der oberen drei Buttons möglich die drei Ebenen des dreidimensionalen kartesischen Koordinatensystems anzuzeigen. Zusätzlich sind eine isometrische Darstellung und eine Anpassung der Darstellung an die vorhandene Fenstergröße möglich.
 
-!x-y.png! - Blick auf die x-y-Ebene
-!x-z.png! - Blick auf die x-z-Ebene
-!y-z.png! - Blick auf die y-z-Ebene
-!diag.png! - Isometrische Darstellung
-!fit.png! - Anpassung an Fenstergröße
-!force.png! - Anzeigen der wirkenden Kräfte
-!legend24.png! - Einblenden der Legende bzw. Informationsbox
+[[images/x-y.png]] - Blick auf die x-y-Ebene
+
+[[images/x-z.png]] - Blick auf die x-z-Ebene
+
+[[images/y-z.png]] - Blick auf die y-z-Ebene
+
+[[images/diag.png]] - Isometrische Darstellung
+
+[[images/fit.png]] - Anpassung an Fenstergröße
+
+[[images/force.png]] - Anzeigen der wirkenden Kräfte
+
+[[images/legend24.png]] - Einblenden der Legende bzw. Informationsbox
 
 ## Definition von Versteifungselementen
 
