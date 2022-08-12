@@ -2,7 +2,7 @@
 
 ## Aufbau
 
-p=. {{thumbnail(Berechnung der Spannung um Löcher.png,size=500, title=Berechnung der Spannung um Löcher)}}
+[[images/Berechnung_der_Spannung_um_Loecher.png|Berechnung der Spannung um Löcher]]
 
 ### 1 - Eingabegrößen
 
@@ -16,11 +16,11 @@ Die Bestätigung des Buttons Berechnen bewirkt, dass die Ergebnisse dargestellt 
 
 An dieser Stelle werden die maximalen und die minimalen Werte angezeigt. Des Weiteren kann man die Schnittlast über Ausschnitt-Winkel, Ausschnitt-Geometrie oder eine genaue Ausschnitt-Geometrie bestimmen.
 
-p=. {{thumbnail(Ausschnitt-Winkel.png,size=500, title=Ausschnitt-Winkel)}}
+[[images/Ausschnitt-Winkel.png|Ausschnitt-Winkel]]
 
-p=. {{thumbnail(Ausschnitt-Geometrie1.png,size=500, title=Ausschnitt-Geometrie1)}}
+[[images/Ausschnitt-Geometrie1.png|Ausschnitt-Geometrie1]]
 
-p=. {{thumbnail(genaue Ausschnitt-G1.png,size=500, title=Genaue Ausschnitt-Geometrie1)}}
+[[images/genaue Ausschnitt-G1.png|Genaue Ausschnitt-Geometrie1]]
 
 ### 4 - grafische Ergebnisausgabe
 
