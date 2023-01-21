@@ -6,7 +6,7 @@
 
 In diesem Modul werden als Erstes die Lagendaten (z.B. Material, Versagenskriterium, und Dicke) angegeben. 
 
-[[images/lagendaten.png|Lagendaten]]
+[[images/Lagendaten.png|Lagendaten]]
 
 ### 2. Restriktionsdefinition
 
@@ -18,13 +18,13 @@ In diesem Modul werden als Erstes die Lagendaten (z.B. Material, Versagenskriter
 
 4 - In diesem Bereich werden die Eigenschaften der Restriktion definiert.
 
-[[images/restriktionsdefinition.png|Restriktionsdefinition]]
+[[images/Restriktionsdefinition.png|Restriktionsdefinition]]
 
 ### 3.Algorithmus
 
 An dieser Stelle definiert man den Optimierungsalgorithmus (Branch-And-Bound-Algorithmus, Genetischer Algorithmus, Sequential Decision Algorithmus oder Todoroki Algorithmus).
 
-[[images/algorithmus.png|Algorithmus]]
+[[images/Algorithmus.png|Algorithmus]]
 
 ### 4. Optimierung
 
