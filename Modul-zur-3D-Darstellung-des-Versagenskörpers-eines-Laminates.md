@@ -53,12 +53,21 @@ Hier erfolgt die dreidimensionale Darstellung des Versagenskörpers. Die Begrenz
 Beim Rohdatenexport wird die Oberfläche des Versagenskörpers als Viereckselement exportiert. Dabei hat die Datei folgenden Aufbau:
 
 Zeile 1 Überschrift
+
 Zeile 2 Koordinaten 1. Punkt 1. Element
+
 Zeile 3 Koordinaten 2. Punkt 1. Element
+
 Zeile 4 Koordinaten 3. Punkt 1. Element
+
 Zeile 5 Koordinaten 4. Punkt 1. Element
+
 Zeile 6 Koordinaten 1. Punkt 2. Element
+
 Zeile 7 Koordinaten 2. Punkt 2. Element
+
 Zeile 8 Koordinaten 3. Punkt 2. Element
+
 Zeile 9 Koordinaten 4. Punkt 2. Element
+
 ...
