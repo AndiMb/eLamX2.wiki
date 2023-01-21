@@ -24,7 +24,7 @@
 
 [[Modul zur Berechnung von zylinderförmigen Drucktanks]]
 
-[[Modul zur Berechnung der Spring-Ins von Winkeln]]
+[[Modul zur Berechnung des Spring-Ins von Winkeln]]
 
 [[Modul zur 3D-Darstellung von Versagenskriterien im Spannungsraum]]
 
