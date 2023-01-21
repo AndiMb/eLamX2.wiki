@@ -32,7 +32,7 @@ In dieser Tabelle ist der Laminataufbau nochmal überblicksartig aufgelistet und
 
 ### 4 - dreidimensionale Darstellung des Versagenskörpers
 
-Hier erfolgt die dreidimensionale Darstellung des Versagenskörpers. Die Begrenzungsflächen werden farblich dargestellt, wobei jede Farbe einer Lage im Laminat zugeordnet ist. Die Darstellung erfolgt im $n_x$-$n_y$-$n_{xy}$-Raum, da Spannungen über die gesamte Laminatdicke nicht definiert sind.
+Hier erfolgt die dreidimensionale Darstellung des Versagenskörpers. Die Begrenzungsflächen werden farblich dargestellt, wobei jede Farbe einer Lage im Laminat zugeordnet ist. Die Darstellung erfolgt im $n_x$ - $n_y$ - $n_{xy}$ -Raum, da Spannungen über die gesamte Laminatdicke nicht definiert sind.
 
 ### 5 - Ansichtsoptionen
 
