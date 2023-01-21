@@ -64,7 +64,7 @@ Zu Beachten ist, dass die $ABD$-Matrix des ebenen Laminats verwendet wird. Dadur
 
 ## Aufbau
 
-p=. {{thumbnail(zylinderförmigen_Drucktanks.png, size=500, title=Hauptfenster)}}
+[[images/zylinderförmigen_Drucktanks.png|Hauptfenster]]
 
 ### 1 - Eingabegrößen
 
