@@ -1,6 +1,6 @@
 ## Allgemein
 
-Mit diesem Modul können verschiedene in eLamX² implementierte mikromechanische Modelle miteinander verglichen werden !cite{Masl2010}. Die Darstellung erfolgt dabei über dem Faservolumengehalt des entstehenden Einzellagenmaterials. Dies dient der visuellen Darstellung der Modellunterschiede, sodass auch diskutiert werden kann, warum einige Modelle nur einen begrenzten Gültigkeitsbereich bezüglich des Faservolumengehalts besitzen, wie z.B. das Puck-Modell.
+Mit diesem Modul können verschiedene in eLamX² implementierte mikromechanische Modelle miteinander verglichen werden [^Masl2010]. Die Darstellung erfolgt dabei über dem Faservolumengehalt des entstehenden Einzellagenmaterials. Dies dient der visuellen Darstellung der Modellunterschiede, sodass auch diskutiert werden kann, warum einige Modelle nur einen begrenzten Gültigkeitsbereich bezüglich des Faservolumengehalts besitzen, wie z.B. das Puck-Modell.
 
 Zur Verwendung des Moduls ist die Definition von mindestens einem Fasermaterial und mindestens einem Matrixmaterial zwingend erforderlich.
 
@@ -40,7 +40,7 @@ In dieser Tabelle sind alle verfügbaren mikromechanischen Modell aufgelistet. W
 
 In diesem Diagramm erfolgt die Darstellung der Zielgröße über dem Faservolumengehalt.
 
-[1] D. Maslonka.
+[^Masl2010] D. Maslonka.
 Mikromechanische Modellierungsansätze für die Berechnung von Faser-Kunststoff-Verbunden.
 ILR –LFT G 10-06, Technische Universität Dresden, März 2010.
 
