@@ -25,7 +25,7 @@ Die Betätigung des Buttons Berechnen liefert die Winkeländerung und den neuen 
 
 Im Falle eines unsymmetrischen Laminataufbaus wird folgende Warnmeldung angezeigt.
 
-[[images/warnung_unsymmetrisch.PNG]]
+<center>[[images/warnung_unsymmetrisch.PNG]]</center>
 
 Trotz der Warnmeldung kann auch bei unsymmetrischen Laminaten das Spring-In-Modul von eLamX² aufgerufen werden. Die Kontrolle der Sinnhaftigkeit der Ergebnisse obliegt in diesem Fall dem Nutzer.
 
