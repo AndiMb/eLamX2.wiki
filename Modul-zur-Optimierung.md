@@ -1,16 +1,14 @@
-h1. Modul zur Optimierung
+## Allgemein
 
-h2. Allgemein
+## Aufbau
 
-h2. Aufbau
-
-h3. 1. Lagendaten
+### 1. Lagendaten
 
 In diesem Modul werden als Erstes die Lagendaten (z.B. Material, Versagenskriterium, und Dicke) angegeben. 
 
-{{thumbnail(lagendaten.png,size=500, title=Lagendaten)}}
+[[images/lagendaten.png|Lagendaten]]
 
-h3. 2. Restriktionsdefinition
+### 2. Restriktionsdefinition
 
 1 - Im ersten Schritt wählt man zwischen Berechnung und Plattenbeule.
 
@@ -20,15 +18,15 @@ h3. 2. Restriktionsdefinition
 
 4 - In diesem Bereich werden die Eigenschaften der Restriktion definiert.
 
-{{thumbnail(restriktionsdefinition.png,size=500, title=Restriktionsdefinition)}}
+[[images/restriktionsdefinition.png|Restriktionsdefinition]]
 
-h3. 3.Algorithmus
+### 3.Algorithmus
 
 An dieser Stelle definiert man den Optimierungsalgorithmus (Branch-And-Bound-Algorithmus, Genetischer Algorithmus, Sequential Decision Algorithmus oder Todoroki Algorithmus).
 
-{{thumbnail(algorithmus.png,size=500, title=Algorithmus)}}
+[[images/algorithmus.png|Algorithmus]]
 
-h3. 4. Optimierung
+### 4. Optimierung
 
 1 - Zusammenfassung der Eingabedaten
 
@@ -50,4 +48,4 @@ Der Button dient zum Abbruch der Optimierung.
 
 In diesem Feld werden die Ergebnisse angegeben (bestes Laminat, Reservefaktor, Lagenanzahl, Anzahl der Restriktionsauswertungen).
 
-{{thumbnail(Optimierungen.png,size=500, title=Optimierung)}}
+[[images/Optimierungen.png|Optimierung]]
