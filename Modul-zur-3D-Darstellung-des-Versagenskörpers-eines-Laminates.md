@@ -1,16 +1,14 @@
-h1. Modul zur 3D-Darstellung des Versagenskörpers eines Laminates
-
-h2. Allgemein
+## Allgemein
 
 Für die Berechnung der Versagenslasten von multidimensional belasteten Faserverbundlaminaten existieren keine geschlossen-analytischen Lösungen. Daher haben sich im Laufe der Zeit empirische und semi-empirische Modelle entwickelt, welche versuchen das Versagen solcher Verbunde zu beschreiben. Die Versagensmodelle unterscheiden sich dabei teils stark in ihren Ansätzen.
 
 Im, in eLamX² implementierten, Modul zur Darstellung der Versagenskörper von Laminaten ist es möglich die früheste Versagensform, das erste Eintreten von Zwischenfaserbrüchen, einer jeden Schicht eines selbst zusammengestellten Laminats mit beliebigen Festigkeiten und den Versagenskörper für das Auftreten von Faserbruch anzuzeigen. Zur Berechnung der Versagenskörper werden alle Anteile der Steifigkeitsmatrix $\mathbf{A}$, $\mathbf{B}$ und $\mathbf{D}$ betrachtet.
 
-h2. Aufbau
+## Aufbau
 
-p=. {{thumbnail(versagenskoerper_laminat.png,size=500, title=Versagenskörper des Laminates)}}
+[[images/versagenskoerper_laminat.png|Versagenskörper des Laminates]]
 
-h3. 1 - Auswahl des Versagenstyps
+### 1 - Auswahl des Versagenstyps
 
 An dieser Stelle kann ausgewählt werden, ob der Versagenskörper für den ersten Zwischenfaserbruch oder den ersten Faserbruch berechnet werden soll. 
 
@@ -24,29 +22,33 @@ Im Falle des Faserbruchs erfolgt die Berechnung iterativ. Es wird zunächst wie 
 
 Anschließend wird die ABD-Matrix neu berechnet und der Prozess beginnt von vorn, bis der erste Faserbruch auftritt. Zusätzlich wird die Iteration auch abgebrochen, wenn ein Nullelement auf der Hauptdiagonalen der ABD-Matrix auftritt.
 
-h3. 2 - Darstellen
+### 2 - Darstellen
 
 Beim Betätigen diese Buttons wird der Versagenskörper berechnet und anschließend dargestellt.
 
-h3. 3 - Legende
+### 3 - Legende
 
 In dieser Tabelle ist der Laminataufbau nochmal überblicksartig aufgelistet und die Farben der einzelnen Lagen sind zu erkennen. Somit können die Flächen des Versagenskörpers den einzelnen Lagen zugeordnet werden. Versagen mehrere Lagen gleichzeitig entscheiden Rundungsfehler über die farbliche Darstellung.
 
-h3. 4 - dreidimensionale Darstellung des Versagenskörpers
+### 4 - dreidimensionale Darstellung des Versagenskörpers
 
 Hier erfolgt die dreidimensionale Darstellung des Versagenskörpers. Die Begrenzungsflächen werden farblich dargestellt, wobei jede Farbe einer Lage im Laminat zugeordnet ist. Die Darstellung erfolgt im $n_x$-$n_y$-$n_{xy}$-Raum, da Spannungen über die gesamte Laminatdicke nicht definiert sind.
 
-h3. 5 - Ansichtsoptionen
+### 5 - Ansichtsoptionen
 
 Über diese Buttons kann die Ansicht des Versagenskörpers bearbeitet werden.
 
-!x-y.png! - Blick auf die x-y-Ebene
-!x-z.png! - Blick auf die x-z-Ebene
-!y-z.png! - Blick auf die y-z-Ebene
-!diag.png! - Isometrische Darstellung
-!fit.png! - Anpassung an Fenstergröße
+[[images/x-y.png]] - Blick auf die x-y-Ebene
 
-h2. Hinweise zum Rohdatenexport
+[[images/x-z.png]] - Blick auf die x-z-Ebene
+
+[[images/y-z.png]] - Blick auf die y-z-Ebene
+
+[[images/diag.png]] - Isometrische Darstellung
+
+[[images/fit.png]] - Anpassung an Fenstergröße
+
+## Hinweise zum Rohdatenexport
 
 Beim Rohdatenexport wird die Oberfläche des Versagenskörpers als Viereckselement exportiert. Dabei hat die Datei folgenden Aufbau:
 
