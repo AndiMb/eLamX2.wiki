@@ -65,7 +65,7 @@ ILR –LFT G 08-40, Technische Universität Dresden, April 2009.
 
 <a id="2">[2]</a> *H. Schürmann*.
 **Konstruieren mit Faser-Kunststoff-Verbunden**.
-Springer, 2004.
+Springer, 2004. [![DOI:10.1007/978-3-540-72190-1](https://zenodo.org/badge/DOI/10.1007/978-3-540-72190-1.svg)](https://doi.org/10.1007/978-3-540-72190-1)
 
 <a id="3">[3]</a> *A. Puck and H. Schürmann*.
 **Failure analysis of frp laminates by means of physically based phenomenological models**.
