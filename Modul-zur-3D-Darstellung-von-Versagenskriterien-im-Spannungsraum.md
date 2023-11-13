@@ -81,7 +81,7 @@ HSB 51301-01, Ausgabe A, Jahr 82.
 
 <a id="6">[6]</a> *Z. Hashin*.
 **Failure criteria for unidirectional fiber composites**.
-Journal of Applied Mechanics, 47:329-334, 1980.
+Journal of Applied Mechanics, 47:329-334, 1980. [![DOI:10.1115/1.3153664](https://zenodo.org/badge/DOI/10.1115/1.3153664.svg)](https://doi.org/10.1115/1.3153664)
 
 <a id="7">[7]</a> *R.G. Cuntze*.
 **Efficient 3d and 2d failure conditions for ud laminae and their application within the verification of the laminate design**.
@@ -89,24 +89,24 @@ Composites Science and Technology, 66:1081-1096, 2006. [![DOI:10.1016/j.compscit
 
 <a id="8">[8]</a> *R.G. Cuntze and A. Freund*.
 **The predictive capability of failure mode concept-based strength criteria for multidirectional laminates**.
-Composites Science and Technology, 64:343-377, 2004.
+Composites Science and Technology, 64:343-377, 2004. [![DOI:10.1016/S0266-3538(03)00218-5](https://zenodo.org/badge/DOI/10.1016/S0266-3538(03)00218-5.svg)](https://doi.org/10.1016/S0266-3538(03)00218-5)
 
 <a id="9">[9]</a> *S.W. Tsai and E.M. Wu*.
 **A general theory of strength for anisotropic materials**.
-Journal of Composite Materials, Vol. 5:58-80, 1970.
+Journal of Composite Materials, Vol. 5:58-80, 1970. [![DOI:10.1177/002199837100500106](https://zenodo.org/badge/DOI/10.1177/002199837100500106.svg)](https://doi.org/10.1177/002199837100500106)
 
 <a id="10">[10]</a> *C.T. Sun and J. Tao*.
 **Prediction of failure envelopes and stress /strain behaviour of composite laminates**.
-Composites Science and Technology, 58(7):1125-1136, 1998.
+Composites Science and Technology, 58(7):1125-1136, 1998. [![DOI:10.1016/S0266-3538(97)00013-4](https://zenodo.org/badge/DOI/10.1016/S0266-3538(97)00013-4.svg)](https://doi.org/10.1016/S0266-3538(97)00013-4)
 
 <a id="11">[11]</a> *A. Rotem*.
 **Prediction of laminate failure with the rotem failure criterion**.
-Composites Science and Technology, 58(7):1083-1094, 1998.
+Composites Science and Technology, 58(7):1083-1094, 1998. [![DOI:10.1016/B978-008044475-8/50012-3](https://zenodo.org/badge/DOI/10.1016/B978-008044475-8/50012-3.svg)](https://doi.org/10.1016/B978-008044475-8/50012-3)
 
 <a id="12">[12]</a> *E.C. Edge*.
 **Stress-based grant-sanders method for predicting failure of composite laminates**.
-Composites Science and Technology, 58(7):1033-1041, 1998.
+Composites Science and Technology, 58(7):1033-1041, 1998. [![DOI:10.1016/S0266-3538(96)00139-X](https://zenodo.org/badge/DOI/10.1016/S0266-3538(96)00139-X.svg)](https://doi.org/10.1016/S0266-3538(96)00139-X)
 
 <a id="13">[13]</a> *J.S. Mayes and A.C. Hansen*.
 **Composite laminate failure analysis using multicontinuum theory**.
-Composites Science and Technology, 64(3-4):379-394, 2004.
+Composites Science and Technology, 64(3-4):379-394, 2004. [![DOI:10.1016/B978-008044475-8/50019-6](https://zenodo.org/badge/DOI/10.1016/B978-008044475-8/50019-6.svg)](https://doi.org/10.1016/B978-008044475-8/50019-6)
