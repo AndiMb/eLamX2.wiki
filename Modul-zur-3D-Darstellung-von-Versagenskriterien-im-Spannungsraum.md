@@ -69,7 +69,7 @@ Springer, 2004.
 
 <a id="3">[3]</a> *A. Puck and H. Schürmann*.
 **Failure analysis of frp laminates by means of physically based phenomenological models**.
-Composite Science and Technology, 58(7):1045-1067, 1998.
+Composite Science and Technology, 58(7):1045-1067, 1998. [![DOI:10.1016/S0266-3538(96)00140-6](https://zenodo.org/badge/DOI/10.1016/S0266-3538(96)00140-6.svg)](https://doi.org/10.1016/S0266-3538(96)00140-6)
 
 <a id="4">[4]</a> *S. Roth and J. Windhövel*.
 **Zukunftstechnik- Luftfahrt ZTL, Fasertechnik, Teil B: Mechanische Eigenschaften von Faserverbunden**.
