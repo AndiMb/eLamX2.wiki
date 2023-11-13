@@ -7,13 +7,17 @@ Bei den zurzeit implementierten Festigkeitskriterien handelt es sich um:
 * Puck-Kriterium !cite{Schu2004} (basiert auf !cite{Puck1995} mit Vereinfachung bezüglich Faserbruch und einem Abschwächungsfaktor bei Interaktion von Spannungen in Faserrichtung und außerhalb der Faserrichtung)
 * ZTL-Kriterium !cite{Roth1975}, !cite{Kroe1982},
 * Hashin-Kriterium !cite{Hash1980},
-* FMC (Cuntze-Kriterium) !cite{Cuntze2006}, ehemals !cite{Cuntze2004},
+* FMC (Cuntze-Kriterium) [^Cuntze2006], ehemals [^Cuntze2004],
 * Tsai-Wu-Pauschalkriterium !cite{Tsai1971},
 * maximales Spannungskriterium,
 * Sun-Kriterium !cite{Sun1998},
 * Rotem-Kriterium !cite{Rotem1998},
 * Edge-Kriterium !cite{Edge1998},
 * Mayes-Kriterium !cite{Mayes2004}.
+
+Hinweis zum FMC-Kriterium:
+Aus der Quelle !cite{Cuntze2006} wird Gleichung 10b statt der in der Quelle bevorzugten Gleichung 11a verwendet. Beide Gleichungen sind nur für eines Reservefaktor von 1, also für die eigentliche Versagensbedingung identisch. Bei der Verwendung von Gleichung 11a lässt sich bei einer Multiplikation aller Spannungsanteile mit einem Reservefaktor, dieser nicht mehr ausklammern. Dies führt dazu, dass bei Verwendung von Gleichung 11a es nicht mehr möglich ist, im Falle eines Reservefaktors von 0,1 alle Lasten mit einem Faktor 10 zu versehen und damit einen Reservefaktor von 1 zu erreichen. Das Verhalten des Versagenskriteriums wird durch die Verwendung von Gleichung 11a nicht-linear. Es wird angenommen, dass eLamX²-Nutzende ein solches Verhalten nicht erwarten, was zu größeren Fehlern führen könnte.
+Zudem wird eine Prüfung eingeführt, dass der Zähler grundsätzlich positiv bleiben muss, um mathematisch unzulässige Operationen während der Potenzbildung mit m zu vermeiden.
 
 ## Aufbau
 
@@ -79,11 +83,11 @@ HSB 51301-01, Ausgabe A, Jahr 82.
 Failure criteria for unidirectional fiber composites.
 Journal of Applied Mechanics, 47:329-334, 1980.
 
-[7] R.G. Cuntze.
+[^Cuntze2006] R.G. Cuntze.
 Efficient 3d and 2d failure conditions for ud laminae and their application within the verification of the laminate design.
 Composites Science and Technology, 66:1081-1096, 2006.
 
-[8] R.G. Cuntze and A. Freund.
+[^Cuntze2004] R.G. Cuntze and A. Freund.
 The predictive capability of failure mode concept-based strength criteria for multidirectional laminates.
 Composites Science and Technology, 64:343-377, 2004.
 
