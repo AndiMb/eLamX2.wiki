@@ -44,19 +44,19 @@ Die Änderung dieses Verhaltens ist bisher nur über Optionen beim Starten des P
 
 ## temporäre Lösung
 
-Beim Aufruf des Programms in der Komandozeile/Eingabeaufforderung muss "-locale en" hinzugefügt werden.
+Beim Aufruf des Programms in der Komandozeile/Eingabeaufforderung muss "--locale en" hinzugefügt werden.
 
 Beispiel Windows
 
-	"C:\\$INSTALLATIONSVERZEICHNIS$\\bin\\elamx2.exe” –locale en
+	"C:\\$INSTALLATIONSVERZEICHNIS$\\bin\\elamx2.exe” --locale en
 
 Beipspiel Linux
 
-	$INSTALLATIONSVERZEICHNIS$/eLamX2 –locale en
+	$INSTALLATIONSVERZEICHNIS$/eLamX2 --locale en
 
 ## permanente Lösung
 
-Es muss "–locale en" in der Konfigurationsdatei von eLamX² hinzugefügt werden. Dies ist an folgenden Orten zu finden:
+Es muss "--locale en" in der Konfigurationsdatei von eLamX² hinzugefügt werden. Dies ist an folgenden Orten zu finden:
 
 Windows
 
@@ -66,8 +66,8 @@ Linux
 
 	$INSTALLATIONSVERZEICHNIS$/etc/elamx2.conf
 
-In der elamx2.conf wird der Eintrag default_options um "–locale en" ergänzt, sodass dieser wiefolgt aussieht:
+In der elamx2.conf wird der Eintrag default_options um "--locale en" ergänzt, sodass dieser wie folgt aussieht:
 
-	default_options="–locale en ..."
+	default_options="--locale en ..."
 
 Als weitere Alternative kann die temporäre Lösung auch als Verknüpfung in Windows realisiert werden.
