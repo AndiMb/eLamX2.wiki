@@ -6,7 +6,7 @@ Das Modul zur Berechnung von zylinderförmigen Drucktanks dient zur Abschätzung
 
 Alle Berechnung basieren auf der klassischen Laminattheorie und der Kesselformel. Zur Berechnung der Lasten werden folgende Gleichungen verwendet $$n_x = \frac{p \bar r}{2} \\ n_y = p \bar r \\ n_{xy} = 0 \ .$$
 
-Der dafür notwendige mittlere kann aus aus dem vorgegebenen Radius und der Dicke des zu betrachtenden Laminats bestimmt werden. Wenn beispielsweise der Außenradius $r_a$ vorgegeben ist berechnet sich der mittlere Radius mittels der Laminatdicke $t_{Laminat}$ durch
+Der dafür notwendige mittlere Radius kann aus dem vorgegebenen Radius und der Dicke des zu betrachtenden Laminats bestimmt werden. Wenn beispielsweise der Außenradius $r_a$ vorgegeben ist berechnet sich der mittlere Radius mittels der Laminatdicke $t_{Laminat}$ durch
 
 $$\bar r = r_a - \frac{t_{Laminat}}{2} \ .$$
 
