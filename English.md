@@ -26,7 +26,7 @@
 
 [[Module for calculating the spring-in of angles]]
 
-Module for 3D representation of failure criteria in the stress space
+[[Module for 3D representation of failure criteria in the stress space]]
 
 Module for comparing micromechanical models
 
