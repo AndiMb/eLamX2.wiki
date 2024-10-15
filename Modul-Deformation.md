@@ -30,7 +30,7 @@ Die Flächenlast wirkt konstant auf das gesamte Plattengebiet. Die anzugebende K
 
 Die Berechnungen erfolgen mit Betrachtung der Biege-Drill-Kopplung innerhalb des Laminats.
 
-Die Lasten können über einen Rechtklick auf die entsprechende Last bearbeitet, kopiert oder gelöscht werden.
+Die Lasten können über einen Rechtsklick auf die entsprechende Last bearbeitet, kopiert oder gelöscht werden.
 
 ### 2 - Button Berechnen
 
