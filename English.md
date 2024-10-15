@@ -16,7 +16,7 @@
 
 [[Stability module]]
 
-Deformation module
+[[Deformation module]]
 
 Natural frequency analysis module
 
