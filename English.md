@@ -4,7 +4,7 @@
 
 [[Disclaimer]]
 
-Installation instructions
+[[Installation instructions]]
 
 The basics
 
