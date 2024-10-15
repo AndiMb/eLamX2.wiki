@@ -10,9 +10,9 @@
 
 [[The main window]]
 
-The laminate editor
+[[The laminate editor]]
 
-Calculation module
+[[Calculation module]]
 
 Stability module
 
