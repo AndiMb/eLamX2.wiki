@@ -2,7 +2,7 @@
 
 Der Laminateditor wird automatisch beim Anlegen eines neuen Laminats geöffnet. Möchte man den Laminateditor manuell öffnen, ist das zum einen durch einen Doppelklick auf das gewünschte Laminat möglich oder durch einen Rechtsklick auf das Laminat und die Auswahl von "Bearbeiten".
 
-Die Nummerierung/Auflistung der Einzellagen und das globale Koordinatensystem hängen generell wiefolgt zusammen:
+Die Nummerierung/Auflistung der Einzellagen und das globale Koordinatensystem hängen generell wie folgt zusammen:
 
 1. Lage
 2. Lage
