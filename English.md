@@ -1,0 +1,43 @@
+[[Introduction]]
+
+License
+
+Disclaimer
+
+Installation instructions
+
+The basics
+
+The main window
+
+The laminate editor
+
+Calculation module
+
+Stability module
+
+Deformation module
+
+Natural frequency analysis module
+
+Module for calculating the stress around holes
+
+Module for calculating cylindrical pressure tanks
+
+Module for calculating the spring-in of angles
+
+Module for 3D representation of failure criteria in the stress space
+
+Module for comparing micromechanical models
+
+Module for optimization
+
+Module for generating carpet plots
+
+Module for 3D representation of the failure body of a laminate
+
+Module for exporting laminates for FEM programs
+
+Tutorial videos
+
+Translated with DeepL.com (free version)
