@@ -8,7 +8,7 @@
 
 [[Basics]]
 
-The main window
+[[The main window]]
 
 The laminate editor
 
