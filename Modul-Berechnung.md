@@ -67,7 +67,7 @@ Neben der Darstellung der Versagenskriterien über die Reservefaktoren lässt mi
 
 ## Laminatinformationen/Ingenieurskonstanten
 
-[[/images/laminatinformationen.png|Aufruf 3D-Versagenskörper der Einzelschicht]]
+[[/images/laminatinformationen.png|Aufruf Laminatinformationen]]
 
 Diese Fenster kann durch einen Rechtsklick auf ein Laminat und anschließende Auswahl von Ingenieurskonstanten geöffnet werden.
 
@@ -271,7 +271,7 @@ $$
 \end{equation}
 $$
 
-Auf diese Weise können nun alle Ingenieurskonstanten bestimmt werden. Die Konstanten ohne Querkontrationsbehinderung ergeben sich zu:
+Auf diese Weise können nun alle Ingenieurskonstanten bestimmt werden. Die Konstanten ohne Querkontraktionsbehinderung ergeben sich zu:
 
 $$
 \begin{eqnarray}
