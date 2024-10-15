@@ -30,11 +30,9 @@ Des Weiteren wird eine betriebssystemunabhängige Version als ZIP-Datei angebote
 1. Installation des Java Runtime Environments (https://www.java.com)
 2. Nach dem Download der betriebssystemunabhängigen ZIP-Datei muss diese in einen beliebigen Ordner entpackt werden.
 3. Im nun vorhandenen eLamX²-Ordner muss die ausführbare Datei im Unterordner "bin" mit Doppelklick ausgeführt werden. Dabei gilt folgende Zuordnung:
-> Windows mit Java 32bit: elamx2.exe
-> Windows mit Java 64bit: elamx264.exe
+> Windows: elamx2.exe
 > Linux: elamx2
 4. Anpassen des Pfad der JRE in der Datei $INSTALLATIONSVERZEICHNIS$/etc/elamx2.conf
-Dabei bezieht sich die Bit-Angabe tatsächlich nur auf die installierte Java-Laufzeitumgebung und nicht auf das Betriebssystem. Sollte auf einem 64bit Windows nur Java 32bit installiert sein, so ist die elamx2.exe zu verwenden. Beim Starten der elamx264.exe wird dann ein Fehler gemeldet.
 
 # Sprache von eLamX² einstellen
 
@@ -56,7 +54,7 @@ Beipspiel Linux
 
 ## permanente Lösung
 
-Es muss "--locale en" in der Konfigurationsdatei von eLamX² hinzugefügt werden. Dies ist an folgenden Orten zu finden:
+Es muss "--locale en" in der Konfigurationsdatei von eLamX² hinzugefügt werden. Diese ist an folgenden Orten zu finden:
 
 Windows
 
