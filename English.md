@@ -14,7 +14,7 @@
 
 [[Calculation module]]
 
-Stability module
+[[Stability module]]
 
 Deformation module
 
