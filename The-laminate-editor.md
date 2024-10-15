@@ -4,17 +4,17 @@ The laminate editor is opened automatically when a new laminate is created. If y
 
 The numbering/listing of the individual layers and the global coordinate system are generally related as follows:
 
-1st layer
-2nd layer
-3rd layer
-4th layer +z
+1. layer
+2. layer
+3. layer
+4. layer +z
 
----------------------Referenzebene
+---------------------Reference plane
 
-5th layer -z
-6th layer
-7th layer
-8th layer
+5. layer -z
+6. layer
+7. layer
+8. layer
 
 ## Structure
 
@@ -24,7 +24,7 @@ The numbering/listing of the individual layers and the global coordinate system 
 
 In the center of the laminate editor, the assembled laminate or its individual layers including all layer information (name, angle, thickness, material, failure criterion) is displayed in tabular form. All cells in the table can be edited so that adjustments can be made directly in the row of the corresponding layer. 
 
-Individual layers can be selected using the mouse and then moved in the laminate structure. This is also possible with several layers (using the SRTG or SHIFT key when marking the layers).
+Individual layers can be selected using the mouse and then moved in the laminate structure. This is also possible with several layers (using the CTRL or SHIFT key when marking the layers).
 
 Further editing or information functions can be used by right-clicking on the relevant layer. In this way  
 * the stiffness matrix $\mathbf{Q}$ and the compliance matrix $\mathbf{S}$ of the individual layer can be displayed in the local and global coordinate system,
