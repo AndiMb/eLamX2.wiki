@@ -1,0 +1,1 @@
+eLamX² is open to use and is subject to the GPL3 license.
