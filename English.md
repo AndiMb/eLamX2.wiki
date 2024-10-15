@@ -2,7 +2,7 @@
 
 [[License]]
 
-Disclaimer
+[[Disclaimer]]
 
 Installation instructions
 
