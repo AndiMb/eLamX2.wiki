@@ -55,47 +55,47 @@ In addition to the numerical output of the eigenvalues, the resulting eigenform 
 
 The representation is three-dimensional according to the Cartesian coordinate system shown. Here x and y denote the axes of the plate plane. The z-axis points in the thickness direction of the laminate. The stiffening elements are shown in gray, as it is assumed that the stringer segments will not buckle before the panel fails. The stiffeners are positioned in the graphical output as shown in the model. Their center of gravity is in the middle plane of the slab. The model can be moved, rotated and zoomed to any position by holding down the mouse buttons.
 
-[images/maus_links.png]] - Rotate
+[[images/maus_links.png]] - Rotate
 
-[images/maus_mitte.png]] - Zoom
+[[images/maus_mitte.png]] - Zoom
 
-[images/maus_rechts.png]] - Move
+[[images/maus_rechts.png]] - Move
 
 ### 5 - View options
 
 These buttons can be used to edit the view of the rectangular plate's inherent shapes. The top three buttons can be used to display the three planes of the three-dimensional Cartesian coordinate system. In addition, an isometric display and an adaptation of the display of the bulge shapes to the existing window size are possible.
 
-[images/x-y.png]] - View of the x-y plane
+[[images/x-y.png]] - View of the x-y plane
 
-[images/x-z.png]] - View of the x-z plane
+[[images/x-z.png]] - View of the x-z plane
 
-[images/y-z.png]] - View of the y-z plane
+[[images/y-z.png]] - View of the y-z plane
 
-[images/diag.png]] - Isometric representation
+[[images/diag.png]] - Isometric representation
 
 [[images/fit.png]] - Adaptation to window size
 
-[images/force.png]] - Display of the acting forces
+[[images/force.png]] - Display of the acting forces
 
-[images/legend24.png]] - Show the legend or information box
+[[images/legend24.png]] - Show the legend or information box
 
 ## Definition of stiffening elements
 
-[[images/versteifungsassistent1.PNG|stiffening-assistant1]]
+[[images/versteifungsassistent1.PNG|Stiffening assistant 1]]
 
 The stiffening wizard is used to define stiffening elements. You must first select the cross-section of the stiffener. The following cross-sections are available for this:
 
 !FreieEingabeVersteifung.png! - Free stiffener cross-section by defining the modulus of elasticity E, the second-order moment of inertia I, shear modulus G and torsional area moment J
 
-[images/IVersteifung.png]] - I-cross-section defined by height, width, modulus of elasticity E and shear modulus G
+[[images/IVersteifung.png]] - I-cross-section defined by height, width, modulus of elasticity E and shear modulus G
 
-[images/TVersteifung.png]] - T-cross-section defined by base height, base width, web height, web width, modulus of elasticity E and shear modulus G
+[[images/TVersteifung.png]] - T-cross-section defined by base height, base width, web height, web width, modulus of elasticity E and shear modulus G
 
 The further modeling of the stiffening elements depends on the respective type. 
 
-[[images/stiffening-assistant2.PNG|Versteifungsassistent2]]
+[[images/versteifungsassistent2.PNG|Stiffening assistant 2]]
 
-[[images/stiffening-assistant3.PNG|Versteifungsassistent3]]
+[[images/versteifungsassistent3.PNG|Stiffening assistant 3]]
 
 In general, the direction of the reinforcement must be specified. The orientation indicates the axis of the slab to which the stiffening element should run parallel. In addition to the mechanical and geometric characteristics of the stiffening elements, their position must also be specified. This value is absolute and therefore not linked to the size of the slab. They refer to the coordinate system shown in the 3D view. If the dimensions of the slab are changed, the position of the stiffening elements remains constant. Only arrangements of stiffening elements within the slab geometry make sense. If stringers are nevertheless defined outside the slab boundaries, these are initially displayed in the table of stiffening elements and in the 3D view, but are not taken into account during the calculation.
 
