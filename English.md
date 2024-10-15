@@ -6,7 +6,7 @@
 
 [[Installation instructions]]
 
-The basics
+[[Basics]]
 
 The main window
 
