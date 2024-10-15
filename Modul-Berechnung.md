@@ -283,7 +283,7 @@ $$
 \end{eqnarray}
 $$
 
-Die Konstanten mit Querkontrationsbehinderung ergeben sich zu:
+Die Konstanten mit Querkontraktionsbehinderung ergeben sich zu:
 
 $$
 \begin{eqnarray}
@@ -375,7 +375,7 @@ $$
 \end{equation}
 $$
 
-Somit ergeben sich alle Ingenieurskonstanten mit Querkontaktionsbehinderung zu:
+Somit ergeben sich alle Ingenieurskonstanten mit Querkontraktionsbehinderung zu:
 
 $$
 \begin{eqnarray}
