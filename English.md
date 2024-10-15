@@ -22,7 +22,7 @@
 
 [[Module for calculating the stress around holes]]
 
-Module for calculating cylindrical pressure tanks
+[[Module for calculating cylindrical pressure tanks]]
 
 Module for calculating the spring-in of angles
 
