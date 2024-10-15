@@ -20,7 +20,7 @@
 
 [[Natural frequency analysis module]]
 
-Module for calculating the stress around holes
+[[Module for calculating the stress around holes]]
 
 Module for calculating cylindrical pressure tanks
 
