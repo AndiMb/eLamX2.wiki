@@ -32,7 +32,7 @@ In the following table, the units of eLamX² input and output values are exempli
 | Section force                 | $n$        | [N]/[mm]                       |
 | Section moment                | $m$        | [N]                            |
 | Temperature difference        | $\Delta T$ | [K]                            |
-| Humidity                      | $\Delta c$ | [%]                            |
+| Humidity difference           | $\Delta c$ | [%]                            |
 | A-matrix entries              | $A_{ij}$   | [N]/[mm]                       |
 | B-matrix entries              | $B_{ij}$   | [N]                            |
 | D-matrix entries              | $C_{ij}$   | [N][mm]                        |
