@@ -16,7 +16,7 @@ Based on the stiffness matrices of the individual layers, the membrane stiffness
 
 Membrane internal forces and moments as well as strains and curvatures can be specified as loads on the defined composite. For each coordinate direction, either the load or the distortion can be specified in the input fields under 2a and 2b. In addition, a temperature difference and the percentage change in relative humidity can be specified in the fields in window section 2c. According to classical laminate theory, the following applies to mechanical and hygrothermal loads and distortions
 
-$$
+```math
 {\left(\begin{array}
   \underline{n} \\
   \underline{m}
@@ -33,7 +33,7 @@ $$
   \underline{n} \\
   \underline{m}
 \end{array}\right)}_{mech}
-$$
+```
 
 If no effects of hygrothermal loads are to be considered, the fields for the temperature difference and the percentage humidity difference must be filled with the values zero. This is the default setting in the eLamX² calculation module.
 
@@ -87,7 +87,7 @@ The engineering constants of the multilayer composite are also calculated automa
 
 In this part of the window, the thermal expansion coefficients $\alpha^T_i$ and the swelling coefficients $\beta_i$ of the overall composite are output according to the unit system selected for specifying the values of the individual layer. The definition according to [^Schu2004] also applies here and thus
 
-$$
+```math
  {\left(
   \begin{array}{c}
      \epsilon_x \\
@@ -111,7 +111,7 @@ $$
      \beta_{xy}
   \end{array}
  \right)
-$$
+```
 
 
 ## Notes on the engineering constants
@@ -120,7 +120,7 @@ The engineering constants can be determined for two types of stress. Firstly for
 
 The procedure is explained on the basis of the explanations in [^Schu2004] for symmetrical laminates. For the membrane state, only the A matrix is used form the ABD matrix
 
-$$
+```math
  \left(
   \begin{array}{c}
      n \\
@@ -139,11 +139,11 @@ $$
      \kappa 
   \end{array}
  \right)
-$$
+```
 
 which is permissible for symmetrical laminates ( $B = 0$ ). This results in
 
-$$
+```math
 \begin{equation}
  \left(
   \begin{array}{c}
@@ -167,11 +167,11 @@ $$
   \end{array}
  \right)
 \end{equation}
-$$
+```
 
 The aim is now to arrive at an equation for the stress $\sigma_{x}$ that corresponds to the uniaxial elasticity law $\sigma = E \epsilon$. To do this, the equation is divided by the total thickness of the laminate. This corresponds to a homogenization of the material and you get
 
-$$
+```math
 \begin{equation}
  \left(
   \begin{array}{c}
@@ -195,11 +195,11 @@ $$
   \end{array}
  \right) \ .
 \end{equation}
-$$
+```
 
 This equation corresponds to a single anisotropic layer over the entire thickness. There are two ways to arrive at an equation corresponding to the uniaxial law of elasticity. Firstly, $\epsilon_{y}$ and $\gamma_{xy}$ are set to zero, which corresponds to a transverse contraction restraint, and the following equations are obtained:
 
-$$
+```math
  \left(
   \begin{array}{c}
      \sigma_x \\
@@ -221,15 +221,15 @@ $$
      0 
   \end{array}
  \right) \ .
-$$
+```
 
-$$
+```math
  \sigma_x = \frac{A_{11}}{t_{ges}}\epsilon_{x}
-$$
+```
 
 To obtain a modulus of elasticity without transverse contraction hindrance, the equation must be transformed and $\sigma_{y}$ and $\tau_{xy}$ are set to zero.
 
-$$
+```math
  \left(
   \begin{array}{c}
      \epsilon_{x} \\
@@ -252,15 +252,15 @@ $$
      0 
   \end{array}
  \right)
-$$
+```
 
-$$
+```math
  \sigma_x = \frac{1}{(A^{-1})_{11} \cdot t_{ges}}\epsilon_{x}
-$$
+```
 
 All engineering constants can now be determined in this way. The constants without transverse contraction obstruction result in:
 
-$$
+```math
 \begin{array}
  E_x      & = & \frac{1}{(A^{-1})_{11} \cdot t_{ges}} \\
  E_y      & = & \frac{1}{(A^{-1})_{22} \cdot t_{ges}} \\
@@ -268,17 +268,17 @@ $$
  \nu_{xy} & = & -\frac{(A^{-1})_{12}}{(A^{-1})_{11}} \\
  \nu_{yx} & = & -\frac{(A^{-1})_{12}}{(A^{-1})_{22}}
 \end{array}
-$$
+```
 
 The constants with transverse contraction obstruction result in:
 
-$$
+```math
 \begin{array}
  E_x      & = & \frac{A_{11}}{t_{ges}} \\
  E_y      & = & \frac{A_{22}}{t_{ges}} \\
  G_{xy}   & = & \frac{A_{66}}{t_{ges}} \\
 \end{array}
-$$
+```
 
 If a transverse contraction hindrance is taken into account, transverse contraction numbers are not useful and are therefore not specified.
 
@@ -286,15 +286,15 @@ These homogenized material parameters are only permissible for membrane loads. A
 
 The analogy to the beam is used for bending. Since the laminate panel has a rectangular cross-section, it is compared with the bending elasticity law of a rectangular beam and the following applies:
 
-$$
+```math
  M = -EI \cdot w'' = - E \frac{b t^3}{12} \cdot w'' \rightarrow m = -E \frac{t^3}{12} \cdot w'' \ .
-$$
+```
 
 In addition, $w'' = -\kappa$ applies.
 
 For the laminate panel, bending stresses are described using the D matrix.
 
-$$
+```math
  \left(
   \begin{array}{c}
      m_x \\
@@ -316,11 +316,11 @@ $$
      \kappa_{xy} 
   \end{array}
  \right)
-$$
+```
 
 Now the procedure is equivalent to membrane stress. Assuming a transverse contraction constraint (in this case a transverse curvature constraint), the following results:
 
-$$
+```math
  \left(
   \begin{array}{c}
      m_x \\
@@ -342,35 +342,35 @@ $$
      0 
   \end{array}
  \right)
-$$
+```
 
-$$
+```math
  m_x = D_{11} \kappa_x
-$$
+```
 
-$$
+```math
  E_{x,b} = \frac{12}{t_{ges}^3}D_{11}
-$$
+```
 
 Thus all engineering constants with transverse contraction constraint result in:
 
-$$
+```math
 \begin{eqnarray}
  E_{x,b} & = & \frac{12}{t_{ges}^3}D_{11} \\
  E_{y,b} & = & \frac{12}{t_{ges}^3}D_{22} \\
  G_{x,b} & = & \frac{12}{t_{ges}^3}D_{66} \\
 \end{eqnarray}
-$$
+```
 
 and without transverse contraction obstruction:
 
-$$
+```math
 \begin{eqnarray}
  E_{x,b} & = & \frac{12}{(D^{-1})_{11} \cdot t_{ges}^3} \\
  E_{y,b} & = & \frac{12}{(D^{-1})_{22} \cdot t_{ges}^3} \\
  G_{x,b} & = & \frac{12}{(D^{-1})_{66} \cdot t_{ges}^3} \\
 \end{eqnarray}
-$$
+```
 
 Here too, transverse contraction coefficients are of little use, as these correspond more to transverse curvature coefficients.
 
