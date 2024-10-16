@@ -20,9 +20,9 @@ Des Weiteren wird eine betriebssystemunabhängige Version als ZIP-Datei angebote
 
 1. Download des Installers (endet auf: .sh)
 2. Öffnen eines Terminals
-3. In das Downloadverzeichnis wechseln @cd $DOWNLOAD_FOLDER@
-4. Installer ausführbar machen @chmod +x elamx2-linux.sh@
-5. Starten der Installation @./elamx2-linux.sh@
+3. In das Downloadverzeichnis wechseln `cd $DOWNLOAD_FOLDER`
+4. Installer ausführbar machen `chmod +x elamx2-linux.sh`
+5. Starten der Installation `./elamx2-linux.sh`
 6. Folgen der Anweisungen.
 
 ## ZIP-Datei
