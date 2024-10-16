@@ -47,7 +47,7 @@ The properties of the individual layers can only be edited for those layers that
 
 The laminate structure entered can be modified using these buttons. The buttons are explained below.
 
-[images/loop.png]] - Invert stack: The order of the laminate layers is inverted. For symmetrical laminates, this only applies to the part above the symmetry plane.
+[[images/loop.png]] - Invert stack: The order of the laminate layers is inverted. For symmetrical laminates, this only applies to the part above the symmetry plane.
 
 [[images/rotate_16.png]] - Rotate the entire laminate: The button can be used to rotate the entire laminate by a specific angle (-90° ≤ angle ≤ 90°).
 
