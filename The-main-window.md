@@ -4,7 +4,7 @@
 
 ### 1 - File management
 
-The file management options include creating a new project, opening an existing project and saving a created project. The projects are saved as files with the extension “.elamx” at any location on the user PC. Only all input variables are saved in the file, but no results. Results can be exported separately. The eLamX² files are XML files that can be edited with any text or XML editor if required. It is not necessary to save the project in order to carry out calculations.
+The file management options include creating a new project, opening an existing project and saving a created project. The projects are saved as files with the extension “.elamx” at any location on the user's machine. Only all input variables are saved in the file, but no results. Results can be exported separately. The eLamX² files are XML files that can be edited with any text or XML editor if required. It is not necessary to save the project in order to carry out calculations.
 
 [[/images/filenew24.png]] - New project
 
@@ -44,7 +44,7 @@ This button can be used to create or delete new laminates.
 
 The desired modules for the created laminate can be selected in the menu bar. These are represented by symbols. From left to right, these are
 
-[/images/puck24.png]] - Module for 3D representation of failure criteria in the stress space,
+[[/images/puck24.png]] - Module for 3D representation of failure criteria in the stress space,
 
 [[/images/micromechanics24.png]] - Module for comparing micromechanical models,
 
