@@ -28,7 +28,7 @@
 
 [[Module for 3D representation of failure criteria in the stress space]]
 
-Module for comparing micromechanical models
+[[Module for comparing micromechanical models]]
 
 Module for optimization
 
