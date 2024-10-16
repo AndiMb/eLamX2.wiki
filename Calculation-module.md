@@ -1,6 +1,6 @@
 ## General
 
-The Calculation module is used to calculate cutting loads and strains as well as stresses within the specified fiber composite laminate according to the classical laminate theory ([^Redd2003], [^Schu2004]). In order to be able to directly consider the effects of the laminate structure on the occupation of the stiffness matrix of the composite, the cutting loads or strains and the stresses on the layers, the calculations are updated automatically. Among other things, hygrothermal effects can also be taken into account [^Barth2009].
+The Calculation module is used to calculate cutting loads and strains as well as stresses within the specified fiber composite laminate according to the [[Classical Laminate Theory]] ([^Redd2003], [^Schu2004]). In order to be able to directly consider the effects of the laminate structure on the occupation of the stiffness matrix of the composite, the cutting loads or strains and the stresses on the layers, the calculations are updated automatically. Among other things, hygrothermal effects can also be taken into account [^Barth2009].
 
 During a calculation, the system of linear equations listed below is solved using the Gaussian elimination method. The calculated unknowns are entered in the fields of the internal loads and distortions. In addition, the stresses and strains in each laminate layer are calculated. These can be viewed in the layer variables subwindow in the local fiber coordinate system.
 
