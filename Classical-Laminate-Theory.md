@@ -124,4 +124,4 @@ m_{xy,hygrotherm}
 \sum_{i=1}^{N} \left(\mathbf{Q}_{glob,i} \cdot \vec{r}_{i} \cdot t_{i} \cdot \left(z_{m,i} + z_{offset}\right) \right) \ .
 ```
 
-Using the correlation of section forces/moments and strains by the $\mathbf{ABD}$ matrix, the equation system is solve for unknown foces/moments or strains. In order to solve the equation system, eLamX² uses an LU factorization.
+Using the correlation of section forces/moments and strains by the $\mathbf{ABD}$ matrix, the equation system is solve for unknown foces/moments or strains. In order to solve the equation system, eLamX² uses a LU factorization.
