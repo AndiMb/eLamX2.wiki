@@ -39,5 +39,3 @@ Module for 3D representation of the failure body of a laminate
 Module for exporting laminates for FEM programs
 
 Tutorial videos
-
-Translated with DeepL.com (free version)
