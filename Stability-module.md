@@ -1,6 +1,6 @@
 ## General
 
-With the help of the stability module of eLamX² it is possible to model plane plates from given laminates and to examine them for their eigenvalues and eigenmodes of buckling by means of the “linearized prebuckling” method ([^Redd2003], [^Raed2009], [^Hau2009]). Due to the approaches used, the calculations only provide correct results for symmetrical laminates. They are based on the principle of virtual displacements using global attachment functions by means of a scoring approach. It is also possible to add stiffening elements to the panel. Based on the laminate defined in the main menu of eLamX², the ABD matrix of the composite is automatically calculated when the stability module is called up. During this process, the system checks whether the transferred laminate is a symmetrical laminate. In this case, the coupling stiffness matrix B is filled with zeros. If this is not the case, a warning message is issued.
+With the help of the stability module of eLamX² it is possible to model plane plates from given laminates and to examine them for their eigenvalues and eigenmodes of buckling by means of the “linearized prebuckling” method ([[1]](#1), [[2]](#2), [[3]](#3)). Due to the approaches used, the calculations only provide correct results for symmetrical laminates. They are based on the principle of virtual displacements using global attachment functions by means of a scoring approach. It is also possible to add stiffening elements to the panel. Based on the laminate defined in the main menu of eLamX², the ABD matrix of the composite is automatically calculated when the stability module is called up. During this process, the system checks whether the transferred laminate is a symmetrical laminate. In this case, the coupling stiffness matrix B is filled with zeros. If this is not the case, a warning message is issued.
 
 Due to the assumed symmetry of the laminate, the calculations in the stability module of eLamX² are based exclusively on the bending stiffness matrix $\mathbf{D}$ of the composite.
 
@@ -103,14 +103,14 @@ It is possible to subsequently change the position, direction or the entered dat
 
 If a stiffener without torsional stiffness is to be modeled, this is done by setting G, J or both to zero. Each stiffening element can have different material and geometry parameters.
 
-[^Redd2003]: J.N. Reddy.
-Mechanics of Laminated Composite Plates and Shells- Theory and Analysis.
+<a id="1">[1]</a> *J.N. Reddy*.
+**Mechanics of Laminated Composite Plates and Shells- Theory and Analysis**.
 CRC Press, Boca Raton, 2. auflage edition, 2003.
 
-[^Raed2009]: M. Rädel.
-Erweiterung des Moduls zur Stabilitätsbetrachtung von Faser-Kunststoff-Verbunden des Programms eLamX.
+<a id="2">[2]</a> *M. Rädel*.
+**Erweiterung des Moduls zur Stabilitätsbetrachtung von Faser-Kunststoff-Verbunden des Programms eLamX**.
 ILR –LFT G 09-10, Technische Universität Dresden, Juni 2009.
 
-[^Hau2009]: A. Hauffe.
-Neue Methode zur schnellen Beulberechnung von geschichteten Platten.
+<a id="3">[3]</a> *A. Hauffe*.
+**Neue Methode zur schnellen Beulberechnung von geschichteten Platten**.
 ILR-LFT 09-13IR, Technische Universität Dresden, July 2009.
