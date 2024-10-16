@@ -102,7 +102,7 @@ Hereby, the hygrothermal forces and moments are calculated as explained in the f
 \end{array}\right] \cdot \Delta c \ .
 ```
 
-On this basis, the hygrothermal forces are calculated using the global layer stiffness matrices $\mathbf{Q}_{glob,i}$ and the layer thickness $t_{i}$
+On this basis, the hygrothermal forces are calculated using the global layer stiffness matrices $`\mathbf{Q}_{glob,i}`$ and the layer thickness $t_{i}$
 
 ```math
 \left[\begin{array}
