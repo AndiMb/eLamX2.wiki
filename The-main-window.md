@@ -1,6 +1,6 @@
 ## Structure
 
-[[/images/mainwindow.png|The main window]]
+[[/images/hauptfenster.png|The main window]]
 
 ### 1 - File management
 
