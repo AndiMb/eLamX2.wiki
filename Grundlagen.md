@@ -18,6 +18,25 @@ Für die Anwendung von eLamX² werden Eingabedaten, zum Beispiel Schichtsteifigk
 
 Die in den Tooltips angegebenen Einheiten entsprechenden dem MPA-System. Ergebnisse von Berechnungen werden in der jeweils abgeleiteten Einheit des verwendeten Einheitensystems angegeben.
 
+### Einheiten der Eingangs- und Ausgangswerte im MPA-System
+
+In der folgenden Tabelle sind die Einheiten der Ein- und Ausgabewerte von eLamX² beispielhaft für das MPA-System dargestellt.
+
+|   Größe                            |   Symbol   |   Einheit nach MPA System      |
+| ---------------------------------- | ---------- | ------------------------------ |
+| Elastizitätsmodul                  | $E$        | [MPA]                          |
+| Schubmodul                         | $G$        | [MPA]                          |
+| Querkontraktionszahl               | $\nu$      | [-]                            |
+| Wärmeausdehnungskoeffizient        | $\alpha$   | 1/[K]                          |
+| Quellausdehnungskoeffizient   $\beta$    | [-]                            |
+| Section force                 | $n$        | [N]/[mm]                       |
+| Section moment                | $m$        | [N]                            |
+| Temperature difference        | $\Delta T$ | [K]                            |
+| Humidity                      | $\Delta c$ | [%]                            |
+| A-matrix entries              | $A_{ij}$   | [N]/[mm]                       |
+| B-matrix entries              | $B_{ij}$   | [N]                            |
+| D-matrix entries              | $C_{ij}$   | [N][mm]                        |
+
 ## Koordinatensysteme
 
 Die richtungsabhängigen Eigenschaften von Faserverbundwerkstoffen machen die Definition von Koordinatensystemen nötig. Innerhalb von eLamX² werden zwei Koordinatensysteme verwendet. Die Eigenschaften der einzelnen unidirektionalen Schicht werden mit den Indizes &#8741; und &#10178; gekennzeichnet und bilden das lokale Koordinatensystem. Die Symbole spiegeln die Eigenschaften längs und quer zur Faserrichtung der Einzelschicht wieder. Alle Größen, die sich auf den Gesamtverbund beziehen, erhalten die Richtungsindizes _x_ und _y_. Dabei steht _x_ für die 0°- und _y_ die 90°-Grad Richtung des globalen Koordinatensystems des Mehrschichtverbundes.
