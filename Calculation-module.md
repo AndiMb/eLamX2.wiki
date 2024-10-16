@@ -1,6 +1,6 @@
 ## General
 
-The Calculation module is used to calculate cutting loads and strains as well as stresses within the specified fiber composite laminate according to the [[Classical Laminate Theory]] ([^Redd2003], [^Schu2004]). In order to be able to directly consider the effects of the laminate structure on the occupation of the stiffness matrix of the composite, the cutting loads or strains and the stresses on the layers, the calculations are updated automatically. Among other things, hygrothermal effects can also be taken into account [^Barth2009].
+The Calculation module is used to calculate cutting loads and strains as well as stresses within the specified fiber composite laminate according to the [[Classical Laminate Theory]] ([[1]](#1), [[2]](#2)). In order to be able to directly consider the effects of the laminate structure on the occupation of the stiffness matrix of the composite, the cutting loads or strains and the stresses on the layers, the calculations are updated automatically. Among other things, hygrothermal effects can also be taken into account [^Barth2009].
 
 During a calculation, the system of linear equations listed below is solved using the Gaussian elimination method. The calculated unknowns are entered in the fields of the internal loads and distortions. In addition, the stresses and strains in each laminate layer are calculated. These can be viewed in the layer variables subwindow in the local fiber coordinate system.
 
@@ -81,11 +81,11 @@ The inverse of the stiffness matrix of the laminate is displayed here. It may be
 
 ### 3 - Engineering constants of the multilayer composite
 
-The engineering constants of the multilayer composite are also calculated automatically according to [^Schu2004] for membrane and bending loads. This is done both with and without consideration of transverse contraction restraint (QKB). In the case of asymmetrical laminates, where there is a coupling between membrane and bending deformation, the engineering constants determined in this way are of little use and should be used with caution.
+The engineering constants of the multilayer composite are also calculated automatically according to [[2]](#2) for membrane and bending loads. This is done both with and without consideration of transverse contraction restraint (QKB). In the case of asymmetrical laminates, where there is a coupling between membrane and bending deformation, the engineering constants determined in this way are of little use and should be used with caution.
 
 ### 4 - Expansion coefficients of the multilayer composite for heat and moisture
 
-In this part of the window, the thermal expansion coefficients $\alpha^T_i$ and the swelling coefficients $\beta_i$ of the overall composite are output according to the unit system selected for specifying the values of the individual layer. The definition according to [^Schu2004] also applies here and thus
+In this part of the window, the thermal expansion coefficients $\alpha^T_i$ and the swelling coefficients $\beta_i$ of the overall composite are output according to the unit system selected for specifying the values of the individual layer. The definition according to [[2]](#2) also applies here and thus
 
 ```math
  {\left(
@@ -118,7 +118,7 @@ In this part of the window, the thermal expansion coefficients $\alpha^T_i$ and 
 
 The engineering constants can be determined for two types of stress. Firstly for a membrane stress and secondly under a bending stress. For both, this is possible with and without transverse contraction restraint.
 
-The procedure is explained on the basis of the explanations in [^Schu2004] for symmetrical laminates. For the membrane state, only the A matrix is used form the ABD matrix
+The procedure is explained on the basis of the explanations in [[2]](#2) for symmetrical laminates. For the membrane state, only the A matrix is used form the ABD matrix
 
 ```math
  \left(
@@ -282,7 +282,7 @@ The constants with transverse contraction obstruction result in:
 
 If a transverse contraction hindrance is taken into account, transverse contraction numbers are not useful and are therefore not specified.
 
-These homogenized material parameters are only permissible for membrane loads. An equivalent procedure using the D-matrix is necessary for bending, as the layer position has a major influence on bending stresses, in contrast to membrane stresses. The derivation of the calculation rule is taken from [^Schu2004].
+These homogenized material parameters are only permissible for membrane loads. An equivalent procedure using the D-matrix is necessary for bending, as the layer position has a major influence on bending stresses, in contrast to membrane stresses. The derivation of the calculation rule is taken from [[2]](#2).
 
 The analogy to the beam is used for bending. Since the laminate panel has a rectangular cross-section, it is compared with the bending elasticity law of a rectangular beam and the following applies:
 
@@ -376,14 +376,14 @@ Here too, transverse contraction coefficients are of little use, as these corres
 
 This procedure generally only applies to symmetrical laminates. In the case of asymmetrical laminates, the inverse of the entire ABD matrix must be formed and then the corresponding terms used.
 
-[^Redd2003]: J.N. Reddy.
-Mechanics of Laminated Composite Plates and Shells- Theory and Analysis.
+<a id="1">[1]</a> *J.N. Reddy*.
+**Mechanics of Laminated Composite Plates and Shells- Theory and Analysis**.
 CRC Press, Boca Raton, 2. auflage edition, 2003.
 
-[^Schu2004]: H. Schürmann.
-Konstruieren mit Faser-Kunststoff-Verbunden.
-Springer, 2004.
+<a id="2">[2]</a> *H. Schürmann*.
+**Konstruieren mit Faser-Kunststoff-Verbunden**.
+Springer, 2003.
 
-[^Bart2009]: M. Barth.
-Umsetzung eines Moduls zur Betrachtung von Temperatur und Feuchtigkeit in Faser-Kunststoff-Verbunden für das Programm eLamX.
+<a id="3">[3]</a> *M. Barth*.
+**Umsetzung eines Moduls zur Betrachtung von Temperatur und Feuchtigkeit in Faser-Kunststoff-Verbunden für das Programm eLamX**.
 ILR –LFT G 08-27, Technische Universität Dresden, April 2009.
