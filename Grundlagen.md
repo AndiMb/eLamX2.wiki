@@ -22,20 +22,20 @@ Die in den Tooltips angegebenen Einheiten entsprechenden dem MPA-System. Ergebni
 
 In der folgenden Tabelle sind die Einheiten der Ein- und Ausgabewerte von eLamX² beispielhaft für das MPA-System dargestellt.
 
-|   Größe                            |   Symbol   |   Einheit nach MPA System      |
-| ---------------------------------- | ---------- | ------------------------------ |
-| Elastizitätsmodul                  | $E$        | [MPA]                          |
-| Schubmodul                         | $G$        | [MPA]                          |
-| Querkontraktionszahl               | $\nu$      | [-]                            |
-| Wärmeausdehnungskoeffizient        | $\alpha$   | 1/[K]                          |
-| Quellausdehnungskoeffizient   $\beta$    | [-]                            |
-| Section force                 | $n$        | [N]/[mm]                       |
-| Section moment                | $m$        | [N]                            |
-| Temperature difference        | $\Delta T$ | [K]                            |
-| Humidity                      | $\Delta c$ | [%]                            |
-| A-matrix entries              | $A_{ij}$   | [N]/[mm]                       |
-| B-matrix entries              | $B_{ij}$   | [N]                            |
-| D-matrix entries              | $C_{ij}$   | [N][mm]                        |
+|   Größe                     |   Symbol   |   Einheit nach MPA System      |
+| --------------------------- | ---------- | ------------------------------ |
+| Elastizitätsmodul           | $E$        | [MPA]                          |
+| Schubmodul                  | $G$        | [MPA]                          |
+| Querkontraktionszahl        | $\nu$      | [-]                            |
+| Wärmeausdehnungskoeffizient | $\alpha$   | 1/[K]                          |
+| Quelldehnungskoeffizient    | $\beta$    | [-]                            |
+| Schnittkraft                | $n$        | [N]/[mm]                       |
+| Schnittmoment               | $m$        | [N]                            |
+| Temperaturdifferenz         | $\Delta T$ | [K]                            |
+| Feuchtigkeitsänderung       | $\Delta c$ | [%]                            |
+| A Matrix Einträge           | $A_{ij}$   | [N]/[mm]                       |
+| B Matrix Einträge           | $B_{ij}$   | [N]                            |
+| D Matrix Einträge           | $C_{ij}$   | [N][mm]                        |
 
 ## Koordinatensysteme
 
