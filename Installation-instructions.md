@@ -18,9 +18,9 @@ An operating system-independent version is also available as a ZIP file. Also in
 
 1. Download the installer (ends with: .sh)
 2. Open a terminal
-3. Change to the download directory @cd $DOWNLOAD_FOLDER@
-4. Make the installer executable @chmod +x elamx2-linux.sh@
-5. Start the installation @./elamx2-linux.sh@
+3. Change to the download directory `cd $DOWNLOAD_FOLDER`
+4. Make the installer executable `chmod +x elamx2-linux.sh`
+5. Start the installation `./elamx2-linux.sh`
 6. Follow the instructions.
 
 ## ZIP file
