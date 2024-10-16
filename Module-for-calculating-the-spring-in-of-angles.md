@@ -4,8 +4,8 @@ The Spring-In module can be used to estimate the angular change during the curin
 
 The following models are currently implemented in eLamX²:
 
-* simple Radford model (equation (1) from [^radford2000])
-* extended Radford model (equation (3) from [^radford2000])
+* simple Radford model (equation (1) from [[1]](#1))
+* extended Radford model (equation (3) from [[1]](#1))
 
 ## Structure
 
@@ -37,6 +37,6 @@ The numerical values of the angle change and the new angle are output at this po
 
 The new deformed geometry and the initial geometry are displayed in this area. The display shows the real deformation.
 
-[^radford2000] D. W. Radford and T. S. Rennick.
-Separating sources of manufacturing distortion in laminated composites.
-Journal of Reinforced Plastics and Composites, 19(8):621-641, may 2000.
+<a id="1">[1]</a> *D. W. Radford and T. S. Rennick*.
+**Separating sources of manufacturing distortion in laminated composites**.
+Journal of Reinforced Plastics and Composites, 19(8):621-641, 2000. [![DOI:10.1177/073168440001900802](https://zenodo.org/badge/DOI/10.1177/073168440001900802.svg)](https://doi.org/10.1177/073168440001900802)
