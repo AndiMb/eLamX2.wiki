@@ -30,12 +30,12 @@
 
 [[Module for comparing micromechanical models]]
 
-Module for optimization
+[[Module for optimization]]
 
-Module for generating carpet plots
+[[Module for generating carpet plots]]
 
-Module for 3D representation of the failure body of a laminate
+[[Module for 3D representation of the failure body of a laminate]]
 
-Module for exporting laminates for FEM programs
+[[Module for exporting laminates for FEM programs]]
 
-Tutorial videos
+[[Tutorial videos]]
