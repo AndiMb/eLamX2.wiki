@@ -59,10 +59,28 @@ n_{xy} \\
 m_x \\
 m_y \\
 m_{xy}
+\end{array}\right] +
+
+\left[\begin{array}
+\ n_{x,hygrotherm} \\
+n_{y,hygrotherm} \\
+n_{xy,hygrotherm} \\
+m_{x,hygrotherm} \\
+m_{y,hygrotherm} \\
+m_{xy,hygrotherm}
 \end{array}\right] =
+
 \left[\begin{array}
 \mathbf{A} & \mathbf{B} \\
 \mathbf{B} & \mathbf{D}
 \end{array}\right] \cdot
 
+\left[\begin{array}
+\ \varepsilon_{x} \\
+\varepsilon_{y} \\
+\gamma_{xy} \\
+\kappa_{x} \\
+\kappa_{y} \\
+\kappa_{xy}
+\end{array}\right]
 ```
