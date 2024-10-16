@@ -18,6 +18,25 @@ Input data, for example layer stiffnesses, strengths or loads, are required for 
 
 The units specified in the tooltips correspond to the MPA system. Results of calculations are given in the unit derived from the unit system used.
 
+### Units of input and output values in MPA system
+
+In the following table, the units of eLamX² input and output values are exemplified for the MPA system.
+
+|   Quantity                    |   Symbol   |   Unit according to MPA system |
+| ----------------------------- | ---------- | ------------------------------ |
+| Elastic modulus               | $E$        | [MPA]                          |
+| Shear modulus                 | $G$        | [MPA]                          |
+| Posson's ratio                | $\nu$      | [-]                            |
+| Thermal expansion coefficient | $\alpha$   | 1/[K]                          |
+| Hygral expansion coefficient  | $\beta$    | [-]                            |
+| Section force                 | $n$        | [N]/[mm]                       |
+| Section moment                | $m$        | [N]                            |
+| Temperature difference        | $\Delta T$ | [K]                            |
+| Humidity                      | $\Delta c$ | [%]                            |
+| A-matrix entries              | $A_{ij}$   | [N]/[mm]                       |
+| B-matrix entries              | $B_{ij}$   | [N]                            |
+| D-matrix entries              | $C_{ij}$   | [N][mm]                        |
+
 ## Coordinate systems
 
 The direction-dependent properties of fiber composites make it necessary to define coordinate systems. Two coordinate systems are used within eLamX². The properties of the individual unidirectional layer are marked with the indices &#8741; and &#10178; and form the local coordinate system. The symbols reflect the properties along and across the fiber direction of the individual layer. All variables relating to the overall composite are given the directional indices _x_ and _y_. Here _x_ stands for the 0° direction and _y_ for the 90° direction of the global coordinate system of the multilayer composite.
