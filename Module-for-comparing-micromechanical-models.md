@@ -1,0 +1,70 @@
+## General
+
+This module can be used to compare different micromechanical models implemented in eLamX² [^Masl2010]. The representation is based on the fiber volume content of the resulting single layer material. This serves as a visual representation of the model differences, so that it can also be discussed why some models only have a limited range of validity with regard to the fiber volume content, such as the puck model.
+
+To use the module, the definition of at least one fiber material and at least one matrix material is mandatory.
+
+The following micromechanical models are currently implemented in eLamX²:
+
+* Abolin'sh [^Abolin196513],
+* Chamis [^chamis198421],
+* HalpinTsai [^tsai198071], [^mallick199379],
+* Hopkins&Chamis [^gibson200778],
+* Mixture rule,
+* Puck [^moser199223].
+
+## Structure
+
+[[images/mikromechanik.png|Micromechanics module]]
+
+### 1 - Selection of the fiber and matrix material
+
+In order to compare the models with each other, a matrix and a fiber material must be selected, which are then offset against each other using different fiber volume contents. 
+
+This is done using the two combo boxes.
+
+### 2 - Target value selection
+
+The representation is always carried out for a stiffness property of the single layer material. The following properties are available for selection:
+
+* Young's modulus in fiber direction $E_{\parallel}$,
+* E-modulus transverse to the fiber direction $E_{\perp}$,
+* Transverse contraction number $\nu_{\parallel \perp}$,
+* shear modulus $G_{\parallel \perp}$.
+
+### 3 - Selection of the micromechanical model
+
+This table lists all available micromechanical models. At this point, you can use the checkbox to select which models should ultimately be displayed. In order to be able to quickly assign the models to the graphs, the legend is located under the graph and the colors are also displayed in the table.
+
+### 4 - Representation
+
+In this diagram, the target variable is displayed above the fiber volume content.
+
+[^Masl2010] D. Maslonka.
+Mikromechanische Modellierungsansätze für die Berechnung von Faser-Kunststoff-Verbunden.
+ILR –LFT G 10-06, Technische Universität Dresden, März 2010.
+
+[^Abolin196513] D.S. Abolin'sh.
+Compliance tensor for an elastic material reinforced in one direction.
+Polymer Mechanics, 1(4):28-32, 1965.
+
+[^chamis198421] C.C. Chamis.
+Simplified composite micromechanics equations for strength, fracture toughness and environmental effects.
+SAMPE Quart., 15:41–55, 1984.
+
+[^tsai198071] Stephen Tsai.
+Introduction to composite materials.
+Technomic Pub, Westport, Conn, 1980.
+
+[^mallick199379] P. K. Mallick.
+Fiber-reinforced composites materials, manufacturing, and design.
+M. Dekker, New York, N.Y, 1993.
+
+[^gibson200778] Ronald Gibson.
+Principles of composite material mechanics.
+CRC Press, Boca Raton, FL, 2007.
+[BibTeX] [more]
+
+[^moser199223] Kurt Moser.
+Faser-Kunststoff-Verbund : Entwurfs- und Berechnungsgrundlagen.
+VDI-Verl, Düsseldorf, 1992.
