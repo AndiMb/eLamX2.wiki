@@ -48,4 +48,4 @@ The button is used to cancel the optimization.
 
 This field shows the results (best laminate, reserve factor, number of layers, number of restriction evaluations).
 
-[images/Optimierungen.png|Optimization]]
+[[images/Optimierungen.png|Optimization]]
