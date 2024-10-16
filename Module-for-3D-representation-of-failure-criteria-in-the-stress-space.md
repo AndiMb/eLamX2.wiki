@@ -37,27 +37,27 @@ In addition to the actual strengths, there are additional parameters for some fa
 
 This window shows a three-dimensional representation of the resulting failure bodies for the various criteria. These can be moved, rotated and zoomed to any position by holding down the mouse buttons.
 
-[images/maus_links.png]] - Rotate
+[[images/maus_links.png]] - Rotate
 
-[images/maus_mitte.png]] - Zoom
+[[images/maus_mitte.png]] - Zoom
 
-[images/maus_rechts.png]] - Move
+[[images/maus_rechts.png]] - Move
 
 ### 4 - View options
 
 These buttons can be used to edit the view of the failure bodies. The top three buttons can be used to display the three planes of the three-dimensional stress space. In addition, an isometric representation and an adaptation of the failure bodies to the existing window size are possible. As an additional option, the failure bodies can be displayed with or without meshing.
 
-[images/x-y.png]] - View of the x-y plane
+[[images/x-y.png]] - View of the x-y plane
 
-[images/x-z.png]] - View of the x-z plane
+[[images/x-z.png]] - View of the x-z plane
 
-[images/y-z.png]] - View of the y-z plane
+[[images/y-z.png]] - View of the y-z plane
 
-[images/diag.png]] - Isometric representation
+[[images/diag.png]] - Isometric representation
 
 [[images/fit.png]] - Adaptation to window size
 
-[images/net.png]] - Switching the display of the net on and off
+[[images/net.png]] - Switching the display of the net on and off
 
 <a id="1">[1]</a> *I. Kappes*.
 **Implementierung von Festigkeitsmodellen für Faser-Kunststoff-Verbunde in eLamX**.
