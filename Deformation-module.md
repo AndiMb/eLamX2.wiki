@@ -14,19 +14,19 @@ The model sizes are entered separately for the panel made of the defined laminat
 
 [[images/deformation_eingabe_allgemein.png|Input general]] [[images/deformation_eingabe_versteifung.png|Input stiffener]]
 
-First, a flat rectangular panel is modeled from the specified laminate by specifying the length and width. The desired boundary conditions must then be specified. The default setting is for the panel to be hinged on all sides. In addition, further boundary conditions can be selected by clicking on the drop-down menu, which are indicated by corresponding symbols. The normal loads acting on the slab must be specified below. A combination of loads is possible, which can be defined in the load dialog.
+First, a flat rectangular panel is modeled from the specified laminate by specifying the length and width. The desired boundary conditions must then be specified. The default setting is for the panel to be hinged on all sides. In addition, further boundary conditions can be selected by clicking on the drop-down menu, which are indicated by corresponding symbols. The normal loads acting on the plate must be specified below. A combination of loads is possible, which can be defined in the load dialog.
 
-In the current version of eLamX², point loads and constant surface loads can be defined as loads on the slab. 
+In the current version of eLamX², point loads and constant surface loads can be defined as loads on the plate. 
 
 [[images/deformation_eingabe_lasttyp.png|Input load type]]
 
-The load is applied exclusively to the slab. Any stiffening elements applied have no influence on the load definition. The effective direction of the load corresponds to the orientation of the z-axis. A positive load acts in the positive z-direction, a negative load in the negative z-direction. It should be noted at this point that the underlying calculation approach is based on the assumptions of Kirchhoff's plate theory. Small deflections and corresponding loads are therefore assumed. A load position corresponding to the plate coordinate system must be specified for the point load.
+The load is applied exclusively to the plate. Any stiffening elements applied have no influence on the load definition. The effective direction of the load corresponds to the orientation of the z-axis. A positive load acts in the positive z-direction, a negative load in the negative z-direction. It should be noted at this point that the underlying calculation approach is based on the assumptions of Kirchhoff's plate theory. Small deflections and corresponding loads are therefore assumed. A load position corresponding to the plate coordinate system must be specified for the point load.
 
 [[images/deformation_eingabe_lastdaten.png|Input load data]]
 
-This has its origin in the center of the slab. The position specification is absolute. Incorrect entries, for example load application positions outside the slab area, are not yet intercepted.
+This has its origin in the center of the plate. The position specification is absolute. Incorrect entries, for example load application positions outside the plate area, are not yet intercepted.
 
-The surface load acts constantly on the entire panel area. The force to be specified corresponds to the force per unit area. As in the stability module, the scoring method is used to calculate the deformation of the slab by using global approach functions. Increasing the number of terms to be specified for the approach functions increases the accuracy, but also the calculation time. To ensure sufficient calculation accuracy, the number of terms should not be set too low. The number of terms used should be selected so that it is greater than the larger value of the aspect ratio length/width or width/length.
+The surface load acts constantly on the entire panel area. The force to be specified corresponds to the force per unit area. As in the stability module, the scoring method is used to calculate the deformation of the plate by using global approach functions. Increasing the number of terms to be specified for the approach functions increases the accuracy, but also the calculation time. To ensure sufficient calculation accuracy, the number of terms should not be set too low. The number of terms used should be selected so that it is greater than the larger value of the aspect ratio length/width or width/length.
 
 The calculations are performed with consideration of the bending-drilling coupling within the laminate.
 
@@ -42,7 +42,7 @@ Despite the warning message, the deformation module of eLamX² can also be calle
 
 ### 3 - Result output
 
-The minimum and maximum deflection of the slab are given as standard as the result of the calculations with the eLamX² deformation module. Using the selection list shown
+The minimum and maximum deflection of the plate are given as standard as the result of the calculations with the eLamX² deformation module. Using the selection list shown
 further results will be made available for display in future versions of eLamX².
 
 It is also possible to specify a scaling factor for the deflection in the graphical output. By default, this value is one. This corresponds to the normalization to the
@@ -98,7 +98,7 @@ The further modeling of the stiffening elements depends on the respective type.
 
 [[images/versteifungsassistent3.PNG|Stiffening assistant 3]]
 
-In general, the direction of the reinforcement must be specified. The orientation indicates the axis of the slab to which the stiffening element should run parallel. In addition to the mechanical and geometric characteristics of the stiffening elements, their position must also be specified. This value is absolute and therefore not linked to the size of the slab. They refer to the coordinate system shown in the 3D view. If the dimensions of the slab are changed, the position of the stiffening elements remains constant. Only arrangements of stiffening elements within the slab geometry make sense. If stringers are nevertheless defined outside the slab boundaries, these are initially displayed in the table of stiffening elements and in the 3D view, but are not taken into account during the calculation.
+In general, the direction of the reinforcement must be specified. The orientation indicates the axis of the plate to which the stiffening element should run parallel. In addition to the mechanical and geometric characteristics of the stiffening elements, their position must also be specified. This value is absolute and therefore not linked to the size of the plate. They refer to the coordinate system shown in the 3D view. If the dimensions of the plate are changed, the position of the stiffening elements remains constant. Only arrangements of stiffening elements within the plate geometry make sense. If stringers are nevertheless defined outside the plate boundaries, these are initially displayed in the table of stiffening elements and in the 3D view, but are not taken into account during the calculation.
 
 It is possible to subsequently change the position, direction or the entered data within the table display or the properties window in the main window. Right-click on the stiffener to edit, copy or delete it.
 

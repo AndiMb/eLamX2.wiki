@@ -27,7 +27,7 @@ In principle, any combination of boundary conditions can be calculated with the 
 
 To ensure closed-form analytical solutions, many calculation methods and the literature assume orthotropic or quasiorthotropic material behavior. In these methods, the influence of the bending-drilling coupling through the terms $D_{16}$ and $D_{26}$ of the bending stiffness matrix $\mathbf{D}$ is therefore not taken into account. In order to make the results of eLamX² comparable with those of the relevant literature, a checkbox provides the option of neglecting the aforementioned components in eLamX². This also makes it possible to estimate the influence of the anisotropic properties of a laminate and to make a statement about the usefulness of neglecting the terms mentioned.
 
-The slab can be provided with stiffening elements. These are modeled as one-dimensional isotropic Bernoulli beams and therefore take bending and torsional stiffness into account. The supporting influence of any stringer flanges is not taken into account. According to the model concept used, the centers of gravity of the stringer cross-sections are located in the center or symmetry plane of the slab. 
+The plate can be provided with stiffening elements. These are modeled as one-dimensional isotropic Bernoulli beams and therefore take bending and torsional stiffness into account. The supporting influence of any stringer flanges is not taken into account. According to the model concept used, the centers of gravity of the stringer cross-sections are located in the center or symmetry plane of the plate. 
 
 ### 2 - Calculate button
 
@@ -49,7 +49,7 @@ The results of the calculations with the natural frequency analysis module of eL
 
 In addition to the specification of the lowest natural frequency, a sorted output of all calculated natural frequencies of the plate is provided. The graphical output of the corresponding eigenmode is controlled via the combo box shown.
 
-It is also possible to specify the scaling of the resulting deflection of the mode shapes in their graphical output. By default, this value is one. This corresponds to the normalization of the deflection to the maximum value occurring in the slab.
+It is also possible to specify the scaling of the resulting deflection of the mode shapes in their graphical output. By default, this value is one. This corresponds to the normalization of the deflection to the maximum value occurring in the plate.
 
 It is also possible to animate the mode shape and display the vibration behavior visually.
 
@@ -99,7 +99,7 @@ The further modeling of the stiffening elements depends on the respective type.
 
 [[images/versteifungsassistent3.PNG|Stiffening assistant 3]]
 
-In general, the direction of the reinforcement must be specified. The orientation indicates the axis of the slab to which the stiffening element should run parallel. In addition to the mechanical and geometric characteristics of the stiffening elements, their position must also be specified. This value is absolute and therefore not linked to the size of the slab. They refer to the coordinate system shown in the 3D view. If the dimensions of the slab are changed, the position of the stiffening elements remains constant. Only arrangements of stiffening elements within the slab geometry make sense. If stringers are nevertheless defined outside the slab boundaries, these are initially displayed in the table of stiffening elements and in the 3D view, but are not taken into account during the calculation.
+In general, the direction of the reinforcement must be specified. The orientation indicates the axis of the plate to which the stiffening element should run parallel. In addition to the mechanical and geometric characteristics of the stiffening elements, their position must also be specified. This value is absolute and therefore not linked to the size of the plate. They refer to the coordinate system shown in the 3D view. If the dimensions of the plate are changed, the position of the stiffening elements remains constant. Only arrangements of stiffening elements within the plate geometry make sense. If stringers are nevertheless defined outside the plate boundaries, these are initially displayed in the table of stiffening elements and in the 3D view, but are not taken into account during the calculation.
 
 It is possible to subsequently change the position, direction or the entered data within the table display or the properties window in the main window. Right-click on the stiffener to edit, copy or delete it.
 

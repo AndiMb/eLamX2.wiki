@@ -23,11 +23,11 @@ First, a flat rectangular panel is modeled from the specified laminate by specif
 * SC - articulated support on one side and fixed clamping on one side
 * SF - articulated support on one side and free support on one side
 
-In principle, any combination of boundary conditions can be calculated with the stability module of eLamX². Furthermore, the membrane section loads on the slab must be specified in the form of biaxial compression and shear. As agreed, positive loads in the stability module of eLamX² are defined as tensile loads and negative applied loads as compressive loads. The critical buckling load is defined by the sign of the calculated eigenvalue. The number of terms to be specified refers to the scoring approach used. To ensure sufficient calculation accuracy, it should not be set too low, but it has a significant influence on the calculation time for higher values. The number of calculated eigenvalues and eigenmodes is also linked to the set number of terms. The number of terms used should be selected so that it is greater than the larger value of the aspect ratio length/width or width/length.
+In principle, any combination of boundary conditions can be calculated with the stability module of eLamX². Furthermore, the membrane section loads on the plate must be specified in the form of biaxial compression and shear. As agreed, positive loads in the stability module of eLamX² are defined as tensile loads and negative applied loads as compressive loads. The critical buckling load is defined by the sign of the calculated eigenvalue. The number of terms to be specified refers to the scoring approach used. To ensure sufficient calculation accuracy, it should not be set too low, but it has a significant influence on the calculation time for higher values. The number of calculated eigenvalues and eigenmodes is also linked to the set number of terms. The number of terms used should be selected so that it is greater than the larger value of the aspect ratio length/width or width/length.
 
 To ensure closed-form analytical solutions, orthotropic or quasiorthotropic material behavior is assumed in many calculation methods and literature. In these methods, the influence of the bending-drilling coupling through the terms $D_{16}$ and $D_{26}$ of the bending stiffness matrix $\mathbf{D}$ is therefore not taken into account. In order to make the results of eLamX² comparable with those of the relevant literature, a checkbox provides the option of neglecting the aforementioned components in eLamX². This also makes it possible to estimate the influence of the anisotropic properties of a laminate and to make a statement about the usefulness of neglecting the terms mentioned.
 
-To increase the buckling loads of the slab, it can be provided with stiffening elements. These are modeled as one-dimensional isotropic Bernoulli beams and therefore take bending and torsional stiffness into account. The supporting influence of any stringer flanges is not taken into account. According to the model concept used, the centers of gravity of the stringer cross-sections are located in the center or symmetry plane of the slab. It is assumed that local buckling of the stringer segments does not occur before the stability failure of the slab.
+To increase the buckling loads of the plate, it can be provided with stiffening elements. These are modeled as one-dimensional isotropic Bernoulli beams and therefore take bending and torsional stiffness into account. The supporting influence of any stringer flanges is not taken into account. According to the model concept used, the centers of gravity of the stringer cross-sections are located in the center or symmetry plane of the plate. It is assumed that local buckling of the stringer segments does not occur before the stability failure of the plate.
 
 ### 2 - Calculate button
 
@@ -41,19 +41,19 @@ Despite the warning message, the stability module of eLamX² can also be called 
 
 ### 3 - Result output
 
-The results of the calculations with the stability module of eLamX² are eigenvalues and eigenvectors. First, the critical load vector of the buckling of the slab under consideration is output. The critical buckling loads are the product of the applied loads and the smallest positive eigenvalue of the linearized buckling problem.
+The results of the calculations with the stability module of eLamX² are eigenvalues and eigenvectors. First, the critical load vector of the buckling of the plate under consideration is output. The critical buckling loads are the product of the applied loads and the smallest positive eigenvalue of the linearized buckling problem.
 
 If none of the calculated buckling values is positive, the smallest value is the critical eigenvalue. This behavior occurs, for example, when the plate is loaded with pure axial tension.
 
 In addition to the critical buckling loads, the output of all calculated eigenvalues of the stability problem is sorted by amount. The graphical output of the corresponding eigenmode of buckling is controlled via the combo box shown.
 
-It is also possible to specify the scaling of the resulting deflection of the mode shapes in their graphical output. By default, this value is one. This corresponds to the normalization of the deflection to the maximum value occurring in the slab.
+It is also possible to specify the scaling of the resulting deflection of the mode shapes in their graphical output. By default, this value is one. This corresponds to the normalization of the deflection to the maximum value occurring in the plate.
 
 ### 4 - Graphical eigenform output
 
 In addition to the numerical output of the eigenvalues, the resulting eigenform for the selected eigenvalue is displayed graphically.
 
-The representation is three-dimensional according to the Cartesian coordinate system shown. Here x and y denote the axes of the plate plane. The z-axis points in the thickness direction of the laminate. The stiffening elements are shown in gray, as it is assumed that the stringer segments will not buckle before the panel fails. The stiffeners are positioned in the graphical output as shown in the model. Their center of gravity is in the middle plane of the slab. The model can be moved, rotated and zoomed to any position by holding down the mouse buttons.
+The representation is three-dimensional according to the Cartesian coordinate system shown. Here x and y denote the axes of the plate plane. The z-axis points in the thickness direction of the laminate. The stiffening elements are shown in gray, as it is assumed that the stringer segments will not buckle before the panel fails. The stiffeners are positioned in the graphical output as shown in the model. Their center of gravity is in the middle plane of the plate. The model can be moved, rotated and zoomed to any position by holding down the mouse buttons.
 
 [[images/maus_links.png]] - Rotate
 
@@ -97,7 +97,7 @@ The further modeling of the stiffening elements depends on the respective type.
 
 [[images/versteifungsassistent3.PNG|Stiffening assistant 3]]
 
-In general, the direction of the reinforcement must be specified. The orientation indicates the axis of the slab to which the stiffening element should run parallel. In addition to the mechanical and geometric characteristics of the stiffening elements, their position must also be specified. This value is absolute and therefore not linked to the size of the slab. They refer to the coordinate system shown in the 3D view. If the dimensions of the slab are changed, the position of the stiffening elements remains constant. Only arrangements of stiffening elements within the slab geometry make sense. If stringers are nevertheless defined outside the slab boundaries, these are initially displayed in the table of stiffening elements and in the 3D view, but are not taken into account during the calculation.
+In general, the direction of the reinforcement must be specified. The orientation indicates the axis of the plate to which the stiffening element should run parallel. In addition to the mechanical and geometric characteristics of the stiffening elements, their position must also be specified. This value is absolute and therefore not linked to the size of the plate. They refer to the coordinate system shown in the 3D view. If the dimensions of the plate are changed, the position of the stiffening elements remains constant. Only arrangements of stiffening elements within the plate geometry make sense. If stringers are nevertheless defined outside the plate boundaries, these are initially displayed in the table of stiffening elements and in the 3D view, but are not taken into account during the calculation.
 
 It is possible to subsequently change the position, direction or the entered data within the table display or the properties window in the main window. Right-click on the stiffener to edit, copy or delete it.
 
