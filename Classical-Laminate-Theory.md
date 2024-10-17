@@ -47,7 +47,9 @@ In the next step, the laminate stiffness matrices $\mathbf{A}$, $\mathbf{B}$ and
 ```math
 \mathbf{B} = \sum_{i=1}^{N} \left[\mathbf{Q}_{glob,i} \cdot t_{i} \cdot \left(\frac{t_{i}^2}{12} + \left(z_{m,i} + z_{offset}\right)^2 \right) \right] \ ,
 ```
-where $z_{m,i}$ defines the through-thickness coordinate $z$ of the midplane of layer $i$ and zoffset is an offset of the laminate in z-direction specified in the laminate editor ($z_{offset} = 0$ by default). Depending on the sorting of the laminate in the laminate editor of eLamX² (see [[laminate editor|The laminate editor]]), layer $i = 1$ is either on the top or bottom of the laminate, as detailed in Figure 4.
+where $z_{m,i}$ defines the through-thickness coordinate $z$ of the midplane of layer $i$ and zoffset is an offset of the laminate in z-direction specified in the laminate editor ($z_{offset} = 0$ by default). Depending on the sorting of the laminate in the laminate editor of eLamX² (see [[laminate editor|The laminate editor]]), layer $i = 1$ is either on the top or bottom of the laminate, as detailed in the figure below.
+
+[[/images/layer_sorting.png|Illustration of z-axis orientation depending on settings in laminate editor]]
 
 Finally, the $\mathbf{A}$, $\mathbf{B}$ and $\mathbf{D}$ matrix define the relation between section forces/moments and strains/curvatures of the laminate:
 
