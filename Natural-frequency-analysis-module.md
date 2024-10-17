@@ -89,9 +89,9 @@ The stiffening wizard is used to define stiffening elements. You must first sele
 
 [[images/FreieEingabeVersteifung.png]] - Free stiffener cross-section by defining the modulus of elasticity E, the second-order moment of inertia I, shear modulus G and torsional area moment J
 
-[images/IVersteifung.png]] - I-cross-section defined by height, width, modulus of elasticity E and shear modulus G
+[[images/IVersteifung.png]] - I-cross-section defined by height, width, modulus of elasticity E and shear modulus G
 
-[images/TVersteifung.png]] - T-cross-section defined by base height, base width, web height, web width, modulus of elasticity E and shear modulus G
+[[images/TVersteifung.png]] - T-cross-section defined by base height, base width, web height, web width, modulus of elasticity E and shear modulus G
 
 The further modeling of the stiffening elements depends on the respective type.
 
