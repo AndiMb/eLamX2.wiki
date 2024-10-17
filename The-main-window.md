@@ -1,6 +1,6 @@
 ## Structure
 
-[[/images/hauptfenster.png|The main window]]
+[[/images/main_window.png|The main window]]
 
 ### 1 - File management
 
@@ -60,11 +60,13 @@ Depending on the module type, pressing the corresponding button adds a new sub-i
 
 [[/images/kcalc24.png]] - Module calculation,
 
+[[/images/LastPlyFailureAnalysis24.png]] - Last ply failure analysis module,
+
 [[/images/buckling24.png]] - Stability module,
 
 [[/images/deformation24.png]] - Deformation module,
 
-Vibration module, [[/images/vibration24.png]] - Natural frequency analysis module,
+[[/images/vibration24.png]] - Natural frequency analysis module,
 
 [[/images/cutout24.png]] - Module for calculating the stress around holes,
 
