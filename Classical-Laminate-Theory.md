@@ -51,7 +51,7 @@ where $z_{m,i}$ defines the through-thickness coordinate $z$ of the midplane of 
 
 [[/images/layer_sorting.png|Illustration of z-axis orientation depending on settings in laminate editor]]
 
-Finally, the $\mathbf{A}$, $\mathbf{B}$ and $\mathbf{D}$ matrix define the relation between section forces/moments and strains/curvatures of the laminate:
+Finally, the $\mathbf{A}$, $\mathbf{B}$ and $\mathbf{D}$ matrix define the relation between section forces/moments and strains/curvatures of the laminate
 
 ```math
 \left[\begin{array}
@@ -73,7 +73,7 @@ m_{xy,hygrotherm}
 \end{array}\right] =
 
 \left[\begin{array}
-\mathbf{A} & \mathbf{B} \\
+\ \mathbf{A} & \mathbf{B} \\
 \mathbf{B} & \mathbf{D}
 \end{array}\right] \cdot
 
@@ -87,7 +87,11 @@ m_{xy,hygrotherm}
 \end{array}\right]
 ```
 
-Hereby, the hygrothermal forces and moments are calculated as explained in the following. First, the vector of the thermal and hygral expansion coefficients are determined for each layer $i$ on basis of the layer's parallel thermal and hygral expansion coefficient $\alpha_{\parallel,i}$ and $\beta_{\parallel,i}$, as well as the vertical thermal and hygral expansion coefficient $\alpha_{\perp,i}$ and $\beta_{\perp,i}$:
+with the section forces and moments defined positive as in the following figure.
+
+[[/images/section_forces_and_moments.png|Definition of section forces and moments]]
+
+The hygrothermal forces and moments are calculated as explained in the following. First, the vector of the thermal and hygral expansion coefficients are determined for each layer $i$ on basis of the layer's parallel thermal and hygral expansion coefficient $\alpha_{\parallel,i}$ and $\beta_{\parallel,i}$, as well as the vertical thermal and hygral expansion coefficient $\alpha_{\perp,i}$ and $\beta_{\perp,i}$:
 
 ```math
 \vec{r}_{i} =
@@ -123,7 +127,7 @@ as well as the hygrothermal moments
 m_{y,hygrotherm} \\
 m_{xy,hygrotherm}
 \end{array}\right] =
-\sum_{i=1}^{N} \left(\mathbf{Q}_{glob,i} \cdot \vec{r}_{i} \cdot t_{i} \cdot \left(z_{m,i} + z_{offset}\right) \right) \ .
+\sum_{i=1}^{N} \left[\mathbf{Q}_{glob,i} \cdot \vec{r}_{i} \cdot t_{i} \cdot \left(z_{m,i} + z_{offset}\right) \right] \ .
 ```
 
 Using the correlation of section forces/moments and strains by the $\mathbf{ABD}$ matrix, the equation system is solve for unknown foces/moments or strains. In order to solve the equation system, eLamX² uses a LU factorization.
