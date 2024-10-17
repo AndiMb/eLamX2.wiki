@@ -18,19 +18,19 @@ Membrane internal forces and moments as well as strains and curvatures can be sp
 
 ```math
 {\left(\begin{array}
-  \underline{n} \\
+  \ \underline{n} \\
   \underline{m}
 \end{array}\right)}_{mech} = 
 \left[\begin{array}
-  \mathbf{A} & \mathbf{B} \\
+  \ \mathbf{A} & \mathbf{B} \\
   \mathbf{B} & \mathbf{D}
 \end{array}\right]
 \left(\begin{array}
-  \underline{\varepsilon} \\
+  \ \underline{\varepsilon} \\
   \underline{\kappa}
 \end{array}\right) - 
 {\left(\begin{array}
-  \underline{n} \\
+  \ \underline{n} \\
   \underline{m}
 \end{array}\right)}_{mech}
 ```
@@ -151,8 +151,8 @@ The procedure is explained on the basis of the explanations in [[2]](#2) for sym
  \right) =
  \left[
   \begin{array}{cc}
-     A & B \\
-     B & D 
+     \ \mathbf{A} & \mathbf{B} \\
+     \mathbf{B} & \mathbf{D} 
   \end{array}
  \right]
  \left(
