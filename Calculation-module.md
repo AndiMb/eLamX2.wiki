@@ -10,7 +10,7 @@ During a calculation, the system of linear equations listed below is solved usin
 
 ### 1 - ABD matrix
 
-Based on the stiffness matrices of the individual layers, the membrane stiffness matrix $\mathbf{A}$, coupling stiffness matrix $\mathbf{B}$ and bending stiffness matrix $\mathbf{D}$ of the composite are automatically calculated and displayed separately in color within the ABD matrix on the basis of the classical laminate theory when the Calculation module is called up.
+Based on the stiffness matrices of the individual layers, the membrane stiffness matrix $`\mathbf{A}`$, coupling stiffness matrix $`\mathbf{B}`$ and bending stiffness matrix $`\mathbf{D}`$ of the composite are automatically calculated and displayed separately in color within the $`\mathbf{ABD}`$ matrix on the basis of the classical laminate theory when the Calculation module is called up.
 
 ### 2 - Cutting loads, distortions and hygrothermal loads
 
@@ -43,7 +43,7 @@ At this point, the hygrothermal cutting loads resulting from the specified tempe
 
 ### 4 - Stress and strain distribution button
 
-This button can be used to display the stress and strain distribution within the laminate in local and global coordinates for the coordinate axes of the laminate plane. The output is only qualitative. The specified coordinate directions refer to the fiber angles, whereby the specified x-value reflects the size in the 0° direction and the y-value the size in the 90° direction of the laminate. The fiber orientations of the individual layers are represented by the hatching shown. Horizontal lines correspond to zero degrees and vertical lines to 90 degree fiber angles. If the grain angles of adjacent layers are very close to each other, the hatching is displayed in different colors.
+This button can be used to display the stress and strain distribution within the laminate in local and global coordinates for the coordinate axes of the laminate plane. The output is only qualitative. The specified coordinate directions refer to the fiber angles, whereby the specified x-value reflects the size in the 0° direction and the y-value the size in the 90° direction of the laminate. The fiber orientations of the individual layers are represented by the hatching shown. Horizontal lines correspond to zero degrees and vertical lines to 90° fiber angles. If the grain angles of adjacent layers are very close to each other, the hatching is displayed in different colors.
 
 [[/images/stressdistribution.png|Call 3D failure body of single layer]]
 
@@ -53,7 +53,7 @@ Pressing the button deletes the specified loads and the calculated unknown inter
 
 ### 6 - Display of strains and curvatures using a square plate
 
-This button can be used to open a window in which the calculated strains and curvatures are visualized on a square plate. This provides a better understanding of the coupling effects within the ABD matrix.
+This button can be used to open a window in which the calculated strains and curvatures are visualized on a square plate. This provides a better understanding of the coupling effects within the $`\mathbf{ABD}`$ matrix.
 
 [[/images/darstellung_eps_kappa.PNG|Call 3D failure body of the single layer]]
 
@@ -73,7 +73,7 @@ This window can be opened by right-clicking on a laminate and then selecting Eng
 
 ### 1 - ABD matrix
 
-Based on the stiffness matrices of the individual layers, the membrane stiffness matrix $\mathbf{A}$, coupling stiffness matrix $\mathbf{B}$ and bending stiffness matrix $\mathbf{D}$ of the composite are calculated automatically when the Calculation module is called up and displayed separately in color within the ABD matrix. This matrix is displayed in the form of a table so that all values can be copied out.
+Based on the stiffness matrices of the individual layers, the membrane stiffness matrix $`\mathbf{A}`$, coupling stiffness matrix $`\mathbf{B}`$ and bending stiffness matrix $`\mathbf{D}`$ of the composite are calculated automatically when the Calculation module is called up and displayed separately in color within the $`\mathbf{ABD}`$ matrix. This matrix is displayed in the form of a table so that all values can be copied out.
 
 ### 2 - Compliance matrix of the composite
 
@@ -140,7 +140,7 @@ and the anisotropy parameters
 
 The engineering constants can be determined for two types of stress. Firstly for a membrane stress and secondly under a bending stress. For both, this is possible with and without transverse contraction restraint.
 
-The procedure is explained on the basis of the explanations in [[2]](#2) for symmetrical laminates. For the membrane state, only the A matrix is used form the ABD matrix
+The procedure is explained on the basis of the explanations in [[2]](#2) for symmetrical laminates. For the membrane state, only the $`\mathbf{A}`$ matrix is used form the $`\mathbf{ABD}`$ matrix
 
 ```math
  \left(
@@ -163,7 +163,7 @@ The procedure is explained on the basis of the explanations in [[2]](#2) for sym
  \right)
 ```
 
-which is permissible for symmetrical laminates ( $B = 0$ ). This results in
+which is permissible for symmetrical laminates ($`\mathbf{B} = 0`$). This results in
 
 ```math
 \begin{equation}
@@ -304,7 +304,7 @@ The constants with transverse contraction obstruction result in:
 
 If a transverse contraction hindrance is taken into account, transverse contraction numbers are not useful and are therefore not specified.
 
-These homogenized material parameters are only permissible for membrane loads. An equivalent procedure using the D-matrix is necessary for bending, as the layer position has a major influence on bending stresses, in contrast to membrane stresses. The derivation of the calculation rule is taken from [[2]](#2).
+These homogenized material parameters are only permissible for membrane loads. An equivalent procedure using the $`\mathbf{D}`$-matrix is necessary for bending, as the layer position has a major influence on bending stresses, in contrast to membrane stresses. The derivation of the calculation rule is taken from [[2]](#2).
 
 The analogy to the beam is used for bending. Since the laminate panel has a rectangular cross-section, it is compared with the bending elasticity law of a rectangular beam and the following applies:
 
@@ -314,7 +314,7 @@ The analogy to the beam is used for bending. Since the laminate panel has a rect
 
 In addition, $w'' = -\kappa$ applies.
 
-For the laminate panel, bending stresses are described using the D matrix.
+For the laminate panel, bending stresses are described using the $`\mathbf{D}`$ matrix.
 
 ```math
  \left(
@@ -396,7 +396,7 @@ and without transverse contraction obstruction:
 
 Here too, transverse contraction coefficients are of little use, as these correspond more to transverse curvature coefficients.
 
-This procedure generally only applies to symmetrical laminates. In the case of asymmetrical laminates, the inverse of the entire ABD matrix must be formed and then the corresponding terms used.
+This procedure generally only applies to symmetrical laminates. In the case of asymmetrical laminates, the inverse of the entire $`\mathbf{ABD}`$ matrix must be formed and then the corresponding terms used.
 
 <a id="1">[1]</a> *J.N. Reddy*.
 **Mechanics of Laminated Composite Plates and Shells- Theory and Analysis**.
