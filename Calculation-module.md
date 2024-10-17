@@ -6,7 +6,7 @@ During a calculation, the system of linear equations listed below is solved usin
 
 ## Structure
 
-[[/images/berechnung.png|Calculation window]]
+[[/images/calculation.png|Calculation window]]
 
 ### 1 - ABD matrix
 
@@ -45,7 +45,7 @@ At this point, the hygrothermal cutting loads resulting from the specified tempe
 
 This button can be used to display the stress and strain distribution within the laminate in local and global coordinates for the coordinate axes of the laminate plane. The output is only qualitative. The specified coordinate directions refer to the fiber angles, whereby the specified x-value reflects the size in the 0° direction and the y-value the size in the 90° direction of the laminate. The fiber orientations of the individual layers are represented by the hatching shown. Horizontal lines correspond to zero degrees and vertical lines to 90 degree fiber angles. If the grain angles of adjacent layers are very close to each other, the hatching is displayed in different colors.
 
-[[/images/spannungsverteilung.png|Call 3D failure body of single layer]]
+[[/images/stressdistribution.png|Call 3D failure body of single layer]]
 
 ### 5 - Delete button
 
@@ -63,11 +63,11 @@ After a calculation, the stresses or strains of each layer of the composite are 
 
 [[/images/aufruf_3d-versagenskoerper_einzelschicht.png|Call 3D-failure body of single layer]]
 
-In addition to displaying the failure criteria via the reserve factors, right-clicking on a layer also opens the Failure criteria module and displays the failure body of the individual layer together with the stress state in the stress space (see figure). The current stress of the composite layer is entered as a red dot. If the calculated stress vector lies within the selected failure body, only its line is visible. This shows which stress combination prevails in each layer.
+<!-- In addition to displaying the failure criteria via the reserve factors, right-clicking on a layer also opens the Failure criteria module and displays the failure body of the individual layer together with the stress state in the stress space (see figure). The current stress of the composite layer is entered as a red dot. If the calculated stress vector lies within the selected failure body, only its line is visible. This shows which stress combination prevails in each layer. -->
 
 ## Laminate information/engineering constants
 
-[[/images/laminatinformationen.png|Call laminate information]]
+[[/images/laminate_information.png|Call laminate information]]
 
 This window can be opened by right-clicking on a laminate and then selecting Engineering constants.
 
@@ -113,6 +113,28 @@ In this part of the window, the thermal expansion coefficients $\alpha^T_i$ and 
  \right)
 ```
 
+### 5 - Non-dimensional parameters
+
+This part of the window displays the non-dimensional parameters based on the $`\mathbf{D}`$ matrix, which are Seydel's orthotropy parameter
+
+```math
+\beta_{D} = \frac{D_{12} + 2 \cdot D_{66}}{\sqrt{D_{11} \cdot D_{22}}} \ ,
+```
+
+the transverse contraction parameter
+
+```math
+\nu_{D} = \frac{D_{12}}{\sqrt{D_{11} \cdot D_{22}}} \ ,
+```
+and the anisotropy parameters
+
+```math
+\gamma_{D} = \frac{D_{16}}{\sqrt[4]{D_{11}^{3} \cdot D_{22}}} \ ,
+```
+
+```math
+\delta_{D} = \frac{D_{26}}{\sqrt[4]{D_{11} \cdot D_{22}^{3}}} \ .
+```
 
 ## Notes on the engineering constants
 
@@ -154,9 +176,9 @@ which is permissible for symmetrical laminates ( $B = 0$ ). This results in
  \right) =
  \left[
   \begin{array}{ccc}
-     A_{11} & A_{12} & A_{13} \\
-     A_{21} & A_{22} & A_{23} \\
-     A_{31} & A_{32} & A_{33}
+     A_{11} & A_{12} & A_{16} \\
+     A_{21} & A_{22} & A_{26} \\
+     A_{61} & A_{62} & A_{66}
   \end{array}
  \right]
  \left(
@@ -182,9 +204,9 @@ The aim is now to arrive at an equation for the stress $\sigma_{x}$ that corresp
  \right) = \frac{1}{t_{ges}}
  \left[
   \begin{array}{ccc}
-     A_{11} & A_{12} & A_{13} \\
-     A_{21} & A_{22} & A_{23} \\
-     A_{31} & A_{32} & A_{33}
+     A_{11} & A_{12} & A_{16} \\
+     A_{21} & A_{22} & A_{26} \\
+     A_{61} & A_{62} & A_{66}
   \end{array}
  \right]
  \left(
@@ -209,9 +231,9 @@ This equation corresponds to a single anisotropic layer over the entire thicknes
  \right) = \frac{1}{t_{ges}}
  \left[
   \begin{array}{ccc}
-     A_{11} & A_{12} & A_{13} \\
-     A_{21} & A_{22} & A_{23} \\
-     A_{31} & A_{32} & A_{33}
+     A_{11} & A_{12} & A_{16} \\
+     A_{21} & A_{22} & A_{26} \\
+     A_{61} & A_{62} & A_{66}
   \end{array}
  \right]
  \left(
@@ -240,9 +262,9 @@ To obtain a modulus of elasticity without transverse contraction hindrance, the 
   = t_{ges}
  \left[
   \begin{array}{ccc}
-     A_{11} & A_{12} & A_{13} \\
-     A_{21} & A_{22} & A_{23} \\
-     A_{31} & A_{32} & A_{33}
+     A_{11} & A_{12} & A_{16} \\
+     A_{21} & A_{22} & A_{26} \\
+     A_{61} & A_{62} & A_{66}
   \end{array}
  \right]^{-1}
 \left(
@@ -304,9 +326,9 @@ For the laminate panel, bending stresses are described using the D matrix.
  \right) =
  \left[
   \begin{array}{ccc}
-     D_{11} & D_{12} & D_{13} \\
-     D_{21} & D_{22} & D_{23} \\
-     D_{31} & D_{32} & D_{33}
+     D_{11} & D_{12} & D_{16} \\
+     D_{21} & D_{22} & D_{26} \\
+     D_{61} & D_{62} & D_{66}
   \end{array}
  \right]
  \left(
@@ -330,9 +352,9 @@ Now the procedure is equivalent to membrane stress. Assuming a transverse contra
  \right) =
  \left[
   \begin{array}{ccc}
-     D_{11} & D_{12} & D_{13} \\
-     D_{21} & D_{22} & D_{23} \\
-     D_{31} & D_{32} & D_{33}
+     D_{11} & D_{12} & D_{16} \\
+     D_{21} & D_{22} & D_{26} \\
+     D_{61} & D_{62} & D_{66}
   \end{array}
  \right]
  \left(
