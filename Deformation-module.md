@@ -36,7 +36,7 @@ The loads can be edited, copied or deleted by right-clicking on the correspondin
 
 Pressing the Calculate button starts the calculation within the deformation module. Before the calculation, the ABD matrix of the defined laminate is automatically calculated and checked to see whether the laminate is symmetrical with respect to the center plane. If this is not the case, a warning message is displayed.
 
-[[images/warnung_unsymmetrisch.PNG]]
+[[images/warning_asymmetrical.png]]
 
 Despite the warning message, the deformation module of eLamX² can also be called up for asymmetrical laminates. In this case, the user is responsible for checking the meaningfulness of the results.
 

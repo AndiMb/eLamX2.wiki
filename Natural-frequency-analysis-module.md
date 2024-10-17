@@ -35,13 +35,13 @@ Pressing the Calculate button provides the natural frequencies and mode shapes o
 
 In the case of an asymmetrical laminate structure, the following warning message is displayed.
 
-[[images/warnung_unsymmetrisch.PNG]]
+[[images/warning_asymmetrical.png]]
 
 Despite the warning message, the stability module of eLamX² can also be called up for asymmetrical laminates. In this case, the user is responsible for checking the meaningfulness of the results. The graphical user interface has the appearance shown below.
 
 In addition, a warning is displayed if the density of one of the materials used is not greater than 0.0.
 
-[images/warnung_fehlende_dichte.png]]
+[[images/warning_missing_density.png]]
 
 ### 3 - Result output
 

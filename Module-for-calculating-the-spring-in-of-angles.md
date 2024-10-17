@@ -25,7 +25,7 @@ Pressing the Calculate button provides the angle change and the new angle.
 
 If the laminate structure is asymmetrical, the following warning message is displayed.
 
-[[images/warnung_unsymmetrisch.PNG]]
+[[images/warning_asymmetrical.png]]
 
 Despite the warning message, the Spring-In module of eLamX² can also be called up for asymmetrical laminates. In this case, the user is responsible for checking the meaningfulness of the results.
 
