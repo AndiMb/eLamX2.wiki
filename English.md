@@ -8,6 +8,8 @@
 
 [[Basics]]
 
+[[Theory]]
+
 [[The main window]]
 
 [[The laminate editor]]
