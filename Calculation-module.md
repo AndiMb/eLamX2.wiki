@@ -284,7 +284,7 @@ All engineering constants can now be determined in this way. The constants witho
 
 ```math
 \begin{array}
- E_x      & = & \frac{1}{(A^{-1})_{11} \cdot t_{ges}} \\
+ \ E_x      & = & \frac{1}{(A^{-1})_{11} \cdot t_{ges}} \\
  E_y      & = & \frac{1}{(A^{-1})_{22} \cdot t_{ges}} \\
  G_{xy}   & = & \frac{1}{(A^{-1})_{66} \cdot t_{ges}} \\
  \nu_{xy} & = & -\frac{(A^{-1})_{12}}{(A^{-1})_{11}} \\
@@ -296,7 +296,7 @@ The constants with transverse contraction obstruction result in:
 
 ```math
 \begin{array}
- E_x      & = & \frac{A_{11}}{t_{ges}} \\
+ \ E_x      & = & \frac{A_{11}}{t_{ges}} \\
  E_y      & = & \frac{A_{22}}{t_{ges}} \\
  G_{xy}   & = & \frac{A_{66}}{t_{ges}} \\
 \end{array}
