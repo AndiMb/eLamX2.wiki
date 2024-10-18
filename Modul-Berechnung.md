@@ -87,7 +87,7 @@ Ebenso automatisch werden die Ingenieurskonstanten des Mehrschichtverbundes nach
 
 In diesem Teil des Fensters erfolgt die Ausgabe der Wärmeausdehnungskoeffizienten $\alpha^T_i$ und der Quellungskoeffizienten $\beta_i$ des Gesamtverbundes entsprechend des Einheitensystems, welches für die Angabe der Werte der Einzelschicht gewählt wurde. Auch hier gilt die Definition nach [^Schu2004] und somit
 
-$$
+```math
 \begin{equation}
  \left(
   \begin{array}{c}
@@ -113,7 +113,7 @@ $$
   \end{array}
  \right)
 \end{equation}
-$$
+```
 
 
 ## Anmerkungen zu den Ingenieurskonstanten
@@ -265,15 +265,15 @@ $$
 \end{equation}
 $$
 
-$$
+```math
 \begin{equation}
  \sigma_x = \frac{1}{(A^{-1})_{11} \cdot t_{ges}}\epsilon_{x}
 \end{equation}
-$$
+```
 
 Auf diese Weise können nun alle Ingenieurskonstanten bestimmt werden. Die Konstanten ohne Querkontraktionsbehinderung ergeben sich zu:
 
-$$
+```math
 \begin{eqnarray}
  E_x      & = & \frac{1}{(A^{-1})_{11} \cdot t_{ges}} \\
  E_y      & = & \frac{1}{(A^{-1})_{22} \cdot t_{ges}} \\
@@ -281,17 +281,17 @@ $$
  \nu_{xy} & = & -\frac{(A^{-1})_{12}}{(A^{-1})_{11}} \\
  \nu_{yx} & = & -\frac{(A^{-1})_{12}}{(A^{-1})_{22}}
 \end{eqnarray}
-$$
+```
 
 Die Konstanten mit Querkontraktionsbehinderung ergeben sich zu:
 
-$$
+```math
 \begin{eqnarray}
  E_x      & = & \frac{A_{11}}{t_{ges}} \\
  E_y      & = & \frac{A_{22}}{t_{ges}} \\
  G_{xy}   & = & \frac{A_{66}}{t_{ges}} \\
 \end{eqnarray}
-$$
+```
 
 Bei Berücksichtung einer Querkontraktionsbehinderung sind Querkontraktionszahlen nicht sinnvoll und werden aus diesem Grund nicht mit angegeben.
 
@@ -387,13 +387,13 @@ $$
 
 und ohne Querkontraktionsbehinderung zu:
 
-$$
+```math
 \begin{eqnarray}
  E_{x,b} & = & \frac{12}{(D^{-1})_{11} \cdot t_{ges}^3} \\
  E_{y,b} & = & \frac{12}{(D^{-1})_{22} \cdot t_{ges}^3} \\
  G_{x,b} & = & \frac{12}{(D^{-1})_{66} \cdot t_{ges}^3} \\
 \end{eqnarray}
-$$
+```
 
 Auch an dieser Stelle sind Querkontraktionszahlen wenig sinnvoll, da diese eher Querkrümmzahlen entsprechen.
 
