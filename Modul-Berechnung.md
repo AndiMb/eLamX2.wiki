@@ -203,7 +203,7 @@ $$
 
 Diese Gleichung entspricht einer einzelnen anisotropen Schicht über die gesamte Dicke. Um nun auf eine Gleichung entsprechend des einachsigen Elastizitätsgesetz zu kommen, gibt es zwei Wege. Zum einen werden $\epsilon_{y}$ und $\gamma_{xy}$ null gesetzt, was einer Querkontraktionsbehinderung entspricht, und man erhält folgende Gleichungen:
 
-$$
+```math
 \begin{equation}
  \left(
   \begin{array}{c}
@@ -227,7 +227,7 @@ $$
   \end{array}
  \right) \ .
 \end{equation}
-$$
+```
 
 $$
 \begin{equation}
