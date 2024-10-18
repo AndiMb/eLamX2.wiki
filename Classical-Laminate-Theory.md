@@ -54,17 +54,18 @@ where $z_{m,i}$ defines the through-thickness coordinate $z$ of the midplane of 
 Finally, the $\mathbf{A}$, $\mathbf{B}$ and $\mathbf{D}$ matrix define the relation between section forces/moments and strains/curvatures of the laminate
 
 ```math
-\left[\begin{array}
-\ n_x \\
-n_y \\
-n_{xy} \\
-m_x \\
-m_y \\
-m_{xy}
-\end{array}\right] +
+\left[\begin{array}{c}
+  n_x \\
+  n_y \\
+  n_{xy} \\
+  m_x \\
+  m_y \\
+  m_{xy}
+\end{array}
+\right] +
 
-\left[\begin{array}
-\ n_{x,hygrotherm} \\
+\left[\begin{array}{c}
+n_{x,hygrotherm} \\
 n_{y,hygrotherm} \\
 n_{xy,hygrotherm} \\
 m_{x,hygrotherm} \\
@@ -72,13 +73,13 @@ m_{y,hygrotherm} \\
 m_{xy,hygrotherm}
 \end{array}\right] =
 
-\left[\begin{array}
-\ \mathbf{A} & \mathbf{B} \\
+\left[\begin{array}{cc}
+\mathbf{A} & \mathbf{B} \\
 \mathbf{B} & \mathbf{D}
 \end{array}\right] \cdot
 
-\left[\begin{array}
-\ \varepsilon_{x} \\
+\left[\begin{array}{c}
+\varepsilon_{x} \\
 \varepsilon_{y} \\
 \gamma_{xy} \\
 \kappa_{x} \\
