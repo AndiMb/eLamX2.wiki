@@ -16,7 +16,7 @@ On this basis, the local layer stiffness matrix $\mathbf{Q}_{loc,i}$ is calculat
 
 ```math
 \mathbf{Q}_{loc,i} = \frac{1}{1 - \nu_{\parallel \perp,i} \cdot \nu_{\perp \parallel,i}} \cdot \left[\begin{array}
-E_{\parallel,i} & E_{\parallel,i} \cdot \nu_{\perp \parallel,i} & 0 \\
+\ E_{\parallel,i} & E_{\parallel,i} \cdot \nu_{\perp \parallel,i} & 0 \\
 E_{\parallel,i} \cdot \nu_{\perp \parallel,i} & E_{\perp,i} & 0 \\
 0 & 0 & G_{\parallel \perp,i}
 \end{array}\right] \ .
