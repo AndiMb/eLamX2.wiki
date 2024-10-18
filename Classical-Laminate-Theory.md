@@ -31,8 +31,8 @@ Next, the local layer stiffness matrices are transformed to the global layer sti
 using the transformation matrix
 
 ```math
-\mathbf{T} = \left[\begin{array}
-\ \cos \left(\varphi_i\right)^2 & \sin \left(\varphi_i\right)^2 & -2 \cdot \sin \left(\varphi_i\right) \cdot \cos \left(\varphi_i\right) \\
+\mathbf{T} = \left[\begin{array}{ccc}
+  \cos \left(\varphi_i\right)^2 & \sin \left(\varphi_i\right)^2 & -2 \cdot \sin \left(\varphi_i\right) \cdot \cos \left(\varphi_i\right) \\
   \sin \left(\varphi_i\right)^2 & \cos \left(\varphi_i\right)^2 &  2 \cdot \sin \left(\varphi_i\right) \cdot \cos \left(\varphi_i\right) \\
   \sin \left(\varphi_i\right) \cdot \cos \left(\varphi_i\right) & -\sin \left(\varphi_i\right) \cdot \cos \left(\varphi_i\right) & \cos 
   \left(\varphi_i\right)^2 - \sin \left(\varphi_i\right)^2
