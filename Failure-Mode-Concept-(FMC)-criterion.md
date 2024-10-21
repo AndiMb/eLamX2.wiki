@@ -46,7 +46,7 @@ F_{\perp\parallel,i} =
 \end{cases} \ .
 ```
 
-Then, the failure mode is determined as follows:
+Then, the failure mode for layer $i$ is determined as follows:
 
 * if $`F_{\parallel,i} > F_{\perp,i}`$ and $`F_{\parallel,i} > F_{\perp\parallel,i}`$ with $`\sigma_{1,i} \geq 0`$: _fiber failure tension_,
 * if $`F_{\parallel,i} > F_{\perp,i}`$ and $`F_{\parallel,i} > F_{\perp\parallel,i}`$ with $`\sigma_{1,i} < 0`$: _fiber failure compression_,
@@ -59,7 +59,6 @@ The total reserve factor for layer $i$ is finally determined as:
 
 ```math
 F_{i} = \frac{1}{\sqrt[m]{F_{\parallel,i} + F_{\perp,i} + F_{\perp\parallel,i}}} \ .
-\end{cases} \ .
 ```
 
 ## Output values
