@@ -48,12 +48,12 @@ F_{\perp\parallel,i} =
 
 Then, the failure mode is determined as follows:
 
-* if $`F_{\parallel,i} > F_{\perp,i}`$ and $`F_{\parallel,i} > F_{\perp\parallel,i}`$ with $`\sigma_{1,i} \geq 0`$: fiber failure tension,
-* if $`F_{\parallel,i} > F_{\perp,i}`$ and $`F_{\parallel,i} > F_{\perp\parallel,i}`$ with $`\sigma_{1,i} < 0`$: fiber failure compression,
-* if $`F_{\parallel,i} > F_{\perp,i}`$ and $`F_{\parallel,i} \leq F_{\perp\parallel,i}`$: matrix failure shear,
-* if $`F_{\parallel,i} \leq F_{\perp,i}`$ and $`F_{\perp,i} > F_{\perp\parallel,i}`$ with $`\sigma_{2,i} \geq 0`$: matrix failure tension,
-* if $`F_{\parallel,i} \leq F_{\perp,i}`$ and $`F_{\perp,i} > F_{\perp\parallel,i}`$ with $`\sigma_{2,i} < 0`$: matrix failure compression,
-* if $`F_{\parallel,i} \leq F_{\perp,i}`$ and $`F_{\perp,i} \leq F_{\perp\parallel,i}`$: matrix failure shear.
+* if $`F_{\parallel,i} > F_{\perp,i}`$ and $`F_{\parallel,i} > F_{\perp\parallel,i}`$ with $`\sigma_{1,i} \geq 0`$: _fiber failure tension_,
+* if $`F_{\parallel,i} > F_{\perp,i}`$ and $`F_{\parallel,i} > F_{\perp\parallel,i}`$ with $`\sigma_{1,i} < 0`$: _fiber failure compression_,
+* if $`F_{\parallel,i} > F_{\perp,i}`$ and $`F_{\parallel,i} \leq F_{\perp\parallel,i}`$: _matrix failure shear_,
+* if $`F_{\parallel,i} \leq F_{\perp,i}`$ and $`F_{\perp,i} > F_{\perp\parallel,i}`$ with $`\sigma_{2,i} \geq 0`$: _matrix failure tension_,
+* if $`F_{\parallel,i} \leq F_{\perp,i}`$ and $`F_{\perp,i} > F_{\perp\parallel,i}`$ with $`\sigma_{2,i} < 0`$: _matrix failure compression_,
+* if $`F_{\parallel,i} \leq F_{\perp,i}`$ and $`F_{\perp,i} \leq F_{\perp\parallel,i}`$: _matrix failure shear_.
 
 The total reserve factor for layer $i$ is finally determined as:
 
