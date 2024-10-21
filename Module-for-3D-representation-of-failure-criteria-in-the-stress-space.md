@@ -7,7 +7,7 @@ The strength criteria currently implemented are:
 * Puck criterion [[2]](#2) (based on [[3]](#3) with simplification regarding fiber breakage and a weakening factor for interaction of stresses in the fiber direction and outside the fiber direction)
 * ZTL criterion [[4]](#4), [[5]](#5),
 * Hashin criterion [[6]](#6),
-* FMC (Cuntze criterion) [[7]](#7), formerly [[8]](#8),
+* [[FMC (Cuntze criterion)|Failure Mode Concept (FMC) criterion]] [[7]](#7), formerly [[8]](#8),
 * Tsai-Wu lumped criterion [[9]](#9),
 * maximum tension criterion,
 * Sun criterion [[10]](#10),
