@@ -1,8 +1,8 @@
 ## General
 
-The laminate editor is opened automatically when a new laminate is created. If you want to open the laminate editor manually, you can do this by double-clicking on the desired laminate or by right-clicking on the laminate and selecting “Edit”.
+The laminate editor is opened automatically when a new laminate is created. If you want to open the laminate editor manually, you can do this by double-clicking on the desired laminate or by right-clicking on the laminate and selecting _Edit_.
 
-by default, the numbering/listing of the individual layers and the global coordinate system are related as follows:
+By default, the numbering/listing of the individual layers and the global coordinate system are related as follows:
 
 1. layer
 2. layer
@@ -15,6 +15,8 @@ by default, the numbering/listing of the individual layers and the global coordi
 6. layer
 7. layer
 8. layer
+
+As detailed in section [4 - Orientation of z-axis](#4---orientation-of-z-axis), the numbering can be inverted in order to ensure layer 1 being at the most negative z-coordinate.
 
 ## Structure
 
