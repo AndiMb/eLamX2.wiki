@@ -47,7 +47,7 @@ k_{16} = 2 D_{16} \left( \frac{\mathbf{d} X_{i}}{\mathbf{d}x} \frac{\mathbf{d} Y
 k_{26} = 2 D_{26} \left( \frac{\mathbf{d} X_{i}}{\mathbf{d}x} \frac{\mathbf{d} Y_{j}}{\mathbf{d}y} X_{k} \frac{\mathbf{d}^2 Y_{l}}{\mathbf{d}y^2}Y_{l} +  X_{i} \frac{\mathbf{d}^2 Y_{j}}{\mathbf{d}y^2} \frac{\mathbf{d} X_{k}}{\mathbf{d}x} \frac{\mathbf{d} Y_{l}}{\mathbf{d}y} \right) \ ,
 ```
 
-where $`X_{i} \left(x\right)`$ and $`Y_{j} \left(y\right)`$ are arbitrary functions suited for the specific problem. These result form the Ritz method for describing the vertical displacement $`w \left(x,y\right)`$, where $x$ and $y$ are the spatial coordinates in the plane of the plate [[1]](#1)
+where $`X_{i} \left(x\right)`$ and $`Y_{j} \left(y\right)`$ are arbitrary functions suited for the specific problem. These result from the Ritz method for describing the vertical displacement $`w \left(x,y\right)`$, where $x$ and $y$ are the spatial coordinates in the plane of the plate [[1]](#1)
 
 ```math
 w\left(x,y\right) \approx w_{nm}\left(x,y\right) = \sum_{i=1}^{m} \sum_{j=1}^{n} c_{ij} \varphi_{ij} \left(x,y\right) \ ,
