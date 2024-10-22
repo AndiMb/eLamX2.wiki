@@ -51,7 +51,7 @@ In order to allow an an intuitive editing of the laminate in the tabular-based l
 
 Setting the invert z-axis option as the default mode in eLamX² can be realized in the format tab of the option window (see figure below - 4c) by activating the checkbox _Set first layer at most negative z coordinate (according to HSB) as default_. For navigating to this window, select _Tools_ - _Options_ in the tool bar, then select tab _Format_.
 
-[[images/laminate_editor_invert_z-axis.plaminate_editor_invert_z-axis.png|Set first layer at most negative z-coordinate as default for laminate editor]]
+[[images/format_settings_invert_z-axis_default.png|Set first layer at most negative z-coordinate as default for laminate editor]]
 
 ### 5 - Edit laminate structure
 
