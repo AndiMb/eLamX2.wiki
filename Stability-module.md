@@ -13,7 +13,7 @@ Due to the assumed symmetry of the laminate, the calculations in the stability m
 
 The model sizes are entered separately for the panel made of the defined laminate and the additionally applied stiffening elements.
 
-[[images/stabilitaet_eingabe_allgemein.png|Eingabe allgemein]] [[images/stabilitaet_eingabe_versteifung.png|Eingabe Versteifung]]
+[[images/stability_input_general.png|Eingabe allgemein]] [[images/stability_input_stiffener.png|Eingabe Versteifung]]
 
 First, a flat rectangular panel is modeled from the specified laminate by specifying the length and width. The desired boundary conditions must then be specified. The default setting is for the panel to be hinged on all sides. In addition, further boundary conditions can be selected by clicking on the drop-down menu, which are indicated by corresponding symbols.
 
@@ -30,7 +30,7 @@ To increase the buckling loads of the plate, it can be provided with stiffening 
 
 #### D matrix options
 
-The dropbox _D matrix options_ allows to set various options regarding the bending stiffness matrix $\mathbf{D}$ of the composite used in the numerical stability analysis. Currently, three options are implemented.
+The dropbox _D matrix options_ allows to set various options regarding the bending stiffness matrix $\mathbf{D}$ of the composite used in the numerical stability analysis. Currently, three options are implemented. The actual matrix used can be shown by pressing the button _Show matrix_.
 
 ##### Original
 
@@ -40,21 +40,21 @@ With the option _Original_, the original bending stiffness matrix $\mathbf{D}$ i
 
 To ensure closed-form analytical solutions, orthotropic or quasiorthotropic material behavior is assumed in many calculation methods and literature. In these methods, the influence of the bending-drilling coupling through the terms $D_{16}$ and $D_{26}$ of the bending stiffness matrix $\mathbf{D}$ is therefore not taken into account. In order to make the results of eLamX² comparable with those of the relevant literature, this option allows to neglect the aforementioned components in eLamX². This also makes it possible to estimate the influence of the anisotropic properties of a laminate and to make a statement about the usefulness of neglecting the terms mentioned. With this option, a warning message will occur in case of a asymmetrical laminate.
 
-##### $\tilde{D}$ approximation
+##### $\widetilde{D}$ approximation
 
-With this option, the bending stiffness matrix $\mathbf{D}$ will be replaced by the approximation $\tilde{\mathbf{D}}$:
+With this option, the bending stiffness matrix $\mathbf{D}$ will be replaced by the approximation $\widetilde{\mathbf{D}}$:
 
 ```math
-\tilde{\mathbf{D}} = \mathbf{D} - \mathbf{B} \mathbf{A}^{-1} \mathbf{B} \ .
+\widetilde{\mathbf{D}} = \mathbf{D} - \mathbf{B} \mathbf{A}^{-1} \mathbf{B} \ .
 ```
 
-This option allows to treat asymmetrical laminates with an approximate solution. For symmetric laminates, the option has no effect compared to the _Original_ option, as $`\tilde{\mathbf{D}} = \mathbf{D}`$ due to $`\mathbf{B} = 0`$.
+This option allows to treat asymmetrical laminates with an approximate solution. For symmetric laminates, the option has no effect compared to the _Original_ option, as $`\widetilde{\mathbf{D}} = \mathbf{D}`$ due to $`\mathbf{B} = 0`$.
 
 ### 2 - Calculate button
 
 Pressing the Calculate button returns the eigenvalues and eigenmodes of the model.
 
-In the case of an asymmetrical laminate structure, the following warning message is displayed, unless the option for using the $\tilde{D}$ approximation has been chosen.
+In the case of an asymmetrical laminate structure, the following warning message is displayed, unless the option for using the $\widetilde{D}$ approximation has been chosen.
 
 [[images/warning_asymmetrical.png]]
 
@@ -75,7 +75,7 @@ It is also possible to specify the scaling of the resulting deflection of the mo
 In the info section, the effective aspect ratio
 
 ```math
-\bar{\alpha} = \frac{l}{w} \cdot \sqrt[4]{\frac{D_{22}}{D_{11}}}
+\widebar{\alpha} = \frac{l}{w} \cdot \sqrt[4]{\frac{D_{22}}{D_{11}}}
 ```
 
 with the length $`l`$ and width $`w`$ of the plate.
