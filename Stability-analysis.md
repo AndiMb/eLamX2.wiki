@@ -69,21 +69,6 @@ The geometric stiffness matrix is formed as
 
 with the initial loading defined by the section forces $`n_{x}^{0}`$, $`n_{y}^{0}`$, $`n_{xy}^{0}`$.
 
-By solving the Eigenvalue problem defined at the beginning, the Eigenvalue $`\lambda`$ and the Eigenvector $`\mathbf{c}`$ are obtained. Hereby, $`\lambda`$ defines the factor between the initial loading and the cricital loading:
-
-```math
-\left[ \begin{array}{c}
-n_{x}^{crit} \\
-n_{y}^{crit} \\
-n_{xy}^{crit}
-\end{array}\right] = 
-\lambda \left[ \begin{array}{c}
-n_{x}^{0} \\
-n_{y}^{0} \\
-n_{xy}^{0}
-\end{array}\right] \ .
-```
-
 ## Trial functions
 
 For solving the Eigenvalue problem described in section [Basics](#basics), suitable trial functions have to be chosen, depending on the boundary conditions. Basis are the trial functions
@@ -275,6 +260,31 @@ c_{2_{i}} = c_{4_{i}} = c_{5_{i}} = 0
 \lambda_{i} a = 2.365, 3.926, 7.068, \ldots
 \end{array}
 ```
+
+## Solving
+
+With the [basic formulation](#basics) and the [trial functions](#trial-functions), the solution can be obtained by solving the Eigenvalue problem
+
+```math
+\left(\mathbf{K} - \lambda\mathbf{K}^{G}\right) \mathbf{c} = \mathbf{0} \ .
+```
+
+By that, the Eigenvalue $`\lambda`$ and the Eigenvector $`\mathbf{c}`$ are obtained. Hereby, $`\lambda`$ defines the factor between the initial loading and the cricital loading:
+
+```math
+\left[ \begin{array}{c}
+n_{x}^{crit} \\
+n_{y}^{crit} \\
+n_{xy}^{crit}
+\end{array}\right] = 
+\lambda \left[ \begin{array}{c}
+n_{x}^{0} \\
+n_{y}^{0} \\
+n_{xy}^{0}
+\end{array}\right] \ .
+```
+
+Accuracy of the solution can be adjusted by setting the number of trail functions in $`x`$- and $`y`$-direction $`m`$ and $`n`$, respectively. Due to the limited machine precision, numerical instabilities have been encountered for for specific boundary conditions. Due to the hyperbolicus function, stiffness matrices may result which have differing values only on the very last digits. As they are subtracted during the solution process, artificial zeros may result. Therefore, in the present implementation of eLamX², the maximum number of trial functions in $`x`$- and $`y`$-direction is limited to 20.
 
 <a id="1">[1]</a> *J.N. Reddy*.
 **Mechanics of Laminated Composite Plates and Shells- Theory and Analysis**.
