@@ -1,0 +1,71 @@
+eLamX² allows the calculation of eigenvalues and eigenmodes of buckling for plane plates of given laminates by means of the “linearized prebuckling” method ([[1]](#1), [[2]](#2), [[3]](#3)).
+
+The theory implemented in eLamX² is outlined in the following article.
+
+Basis is the weak form according to the principle of the minimum virtual energy of a rectangular composite plate with symmetric layup [[1]](#1). For the stability analysis, the basic equation is formed by the Eigenvalue problem
+
+```math
+\left(\mathbf{K} - \lambda\mathbf{K}_{G}\right) \mathbf{c} = \mathbf{0} \ ,
+```
+
+with $`\mathbf{K} \in \mathbb{R}^{m \cdot n \times m \cdot n}`$ being the elastic and $`\mathbf{K}_{G} \in \mathbb{R}^{m \cdot n \times m \cdot n}`$ the geometric stiffness matrix, the Eigenvalue $`\lambda`$ and the Eigenvector $`\mathbf{c}`$.
+
+Entries of the elastic stiffness matrix are defined as
+
+```math
+\begin{array}{c}
+\ \mathbf{K}_{\left(ij\right)\left(kl\right)} = & \int_{0}^{a} \int_{0}^{b} \left\lbrace k_{11} + k_{12} + k_{22} + k_{66} + k_{16} + k_{26} \right\rbrace \mathbf{d}y \mathbf{d} x \\
+& + \int_{0}^{a} \left( E I_{yy} \frac{\mathrm{d}^2 X_{i}}{\mathrm{d} x^2}  Y_{j} \frac{\mathrm{d}^2 X_{k}}{\mathrm{d} x^2} Y_{l} + G I_{t} \frac{\mathrm{d} X_{i}}{\mathrm{d} x} \frac{\mathrm{d} Y_{j}}{\mathrm{d} y} \frac{\mathrm{d} X_{k}}{\mathrm{d} x} \frac{\mathrm{d} Y_{l}}{\mathrm{d} y} \right) \mathbf{d} x
+\end{array} \ ,
+```
+
+with
+
+```math
+k_{11} = D_{11} \frac{\mathrm{d}^2 X_{i}}{\mathrm{d} x^2} Y_{j} \frac{\mathrm{d}^2 X_{k}}{\mathrm{d} x^2} Y_{l} \ ,
+```
+
+```math
+k_{12} = D_{12} \left(X_{i} \frac{\mathrm{d}^2 Y_{j}}{\mathrm{d} y^2} \frac{\mathrm{d}^2 X_{k}}{\mathrm{d} x^2} Y_{l} + \frac{\mathrm{d}^2 X_{i}}{\mathrm{d} x^2} Y_{j} X_{k} \frac{\mathrm{d}^2 Y_{l}}{\mathrm{d} y^2} \right) \ ,
+```
+
+```math
+k_{22} = D_{22} X_{i} \frac{\mathrm{d}^2 Y_{j}}{\mathrm{d} y^2} X_{k} \frac{\mathrm{d}^2 Y_{l}}{\mathrm{d} y^2} \ ,
+```
+
+```math
+k_{66} = 4 D_{66} \frac{\mathbf{d} X_{i}}{\mathbf{d}x} \frac{\mathbf{d} Y_{j}}{\mathbf{d}y} \frac{\mathbf{d} X_{k}}{\mathbf{d}x} \frac{\mathbf{d} Y_{l}}{\mathbf{d}y} \ ,
+```
+
+```math
+k_{16} = 2 D_{16} \left( \frac{\mathbf{d} X_{i}}{\mathbf{d}x} \frac{\mathbf{d} Y_{j}}{\mathbf{d}y} \frac{\mathbf{d}^2 X_{k}}{\mathbf{d}x^2}Y_{l} + \frac{\mathbf{d}^2 X_{i}}{\mathbf{d}x^2} Y_{j} \frac{\mathbf{d} X_{k}}{\mathbf{d}x} \frac{\mathbf{d} Y_{l}}{\mathbf{d}y} \right) \ ,
+```
+
+```math
+k_{26} = 2 D_{26} \left( \frac{\mathbf{d} X_{i}}{\mathbf{d}x} \frac{\mathbf{d} Y_{j}}{\mathbf{d}y} X_{k} \frac{\mathbf{d}^2 Y_{l}}{\mathbf{d}y^2}Y_{l} +  X_{i} \frac{\mathbf{d}^2 Y_{j}}{\mathbf{d}y^2} \frac{\mathbf{d} X_{k}}{\mathbf{d}x} \frac{\mathbf{d} Y_{l}}{\mathbf{d}y} \right) \ ,
+```
+
+where $`X_{i} \left(x\right)`$ and $`Y_{j} \left(y\right)`$ are arbitrary functions suited for the specific problem. These result form the Ritz method for describing the vertical displacement $`w \left(x,y\right)`$, where $x$ and $y$ are the spatial coordinates in the plane of the plate [[1]](#1)
+
+```math
+w\left(x,y\right) \approx w_{nm}\left(x,y\right) = \sum_{i=1}^{m} \sum_{j=1}^{n} c_{ij} \varphi_{ij} \left(x,y\right) \ ,
+```
+
+where
+
+```math
+\varphi_{ij} \left(x,y\right) \coloneqq X_{i} \left(x\right) Y_{j}\left(y\right) \ .
+```
+
+
+<a id="1">[1]</a> *J.N. Reddy*.
+**Mechanics of Laminated Composite Plates and Shells- Theory and Analysis**.
+CRC Press, Boca Raton, 2. auflage edition, 2003.
+
+<a id="2">[2]</a> *M. Rädel*.
+**Erweiterung des Moduls zur Stabilitätsbetrachtung von Faser-Kunststoff-Verbunden des Programms eLamX**.
+ILR –LFT G 09-10, Technische Universität Dresden, Juni 2009.
+
+<a id="3">[3]</a> *A. Hauffe*.
+**Neue Methode zur schnellen Beulberechnung von geschichteten Platten**.
+ILR-LFT 09-13IR, Technische Universität Dresden, July 2009.
