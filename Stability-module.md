@@ -36,7 +36,7 @@ The dropbox _D matrix options_ allows to set various options regarding the bendi
 
 With the option _Original_, the original bending stiffness matrix $\mathbf{D}$ is used without further modifications. In this case, a warning message will occur in case of a asymmetrical laminate.
 
-##### neglect D~16~, D~26~
+##### neglect $D_{16}$, $D_{26}$
 
 To ensure closed-form analytical solutions, orthotropic or quasiorthotropic material behavior is assumed in many calculation methods and literature. In these methods, the influence of the bending-drilling coupling through the terms $D_{16}$ and $D_{26}$ of the bending stiffness matrix $\mathbf{D}$ is therefore not taken into account. In order to make the results of eLamX² comparable with those of the relevant literature, this option allows to neglect the aforementioned components in eLamX². This also makes it possible to estimate the influence of the anisotropic properties of a laminate and to make a statement about the usefulness of neglecting the terms mentioned. With this option, a warning message will occur in case of a asymmetrical laminate.
 
@@ -75,7 +75,7 @@ It is also possible to specify the scaling of the resulting deflection of the mo
 In the info section, the effective aspect ratio
 
 ```math
-\bar{\alpha} = \frac{l}{w} \cdot \sqrt[4]{\frac{D_{22}}{D_{11}}
+\bar{\alpha} = \frac{l}{w} \cdot \sqrt[4]{\frac{D_{22}}{D_{11}}}
 ```
 
 with the length $`l`$ and width $`w`$ of the plate.
