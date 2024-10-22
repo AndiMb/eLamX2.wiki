@@ -36,7 +36,7 @@ As detailed in section [4 - Orientation of z-axis](#4---orientation-of-z-axis), 
 
 ### 1 - Laminate structure
 
-In the center of the laminate editor, the assembled laminate or its individual layers including all layer information (z-postition of midplane, name, angle, thickness, material, failure criterion) is displayed in tabular form. Despite the $z$-postition of midplane, which is calculated automatically based on layer thickness and offset, all cells in the table can be edited so that adjustments can be made directly in the row of the corresponding layer. 
+In the center of the laminate editor, the assembled laminate or its individual layers including all layer information (z-postition of midplane, name, angle, thickness, material, failure criterion) is displayed in tabular form. Despite the z-postition of midplane, which is calculated automatically based on layer thickness and offset, all cells in the table can be edited so that adjustments can be made directly in the row of the corresponding layer. 
 
 Individual layers can be selected using the mouse and then moved in the laminate structure. This is also possible with several layers (using the CTRL or SHIFT key when marking the layers).
 
