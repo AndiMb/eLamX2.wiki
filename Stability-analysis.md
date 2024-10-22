@@ -86,7 +86,7 @@ n_{xy}^{0}
 
 ## Trial functions
 
-For solving the Eignevalue problem described in section [Basics](#basics), suitable trial functions have to be chosen, depending on the boundary conditions. In eLamX², the following trial functions are used for the different boundary condition combinations.
+For solving the Eigenvalue problem described in section [Basics](#basics), suitable trial functions have to be chosen, depending on the boundary conditions. In eLamX², the following trial functions are used for the different boundary condition combinations.
 
 ### SS (simply supported - simply supported)
 
