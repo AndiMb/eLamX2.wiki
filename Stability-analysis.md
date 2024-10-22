@@ -2,6 +2,8 @@ eLamX² allows the calculation of eigenvalues and eigenmodes of buckling for pla
 
 The theory implemented in eLamX² is outlined in the following article.
 
+## Basics
+
 Basis is the weak form according to the principle of the minimum virtual energy of a rectangular composite plate with symmetric layup [[1]](#1). For the stability analysis, the basic equation is formed by the Eigenvalue problem
 
 ```math
@@ -81,6 +83,40 @@ n_{y}^{0} \\
 n_{xy}^{0}
 \end{array}\right] \ .
 ```
+
+## Trial functions
+
+For solving the Eignevalue problem described in section [Basics](#bascis), suitable trial functions have to be chosen, depending on the boundary conditions. In eLamX², the following trial functions are used for the different boundary condition combinations.
+
+### SS (simply supported - simply supported)
+
+#### Boundary conditions
+
+```math
+\begin{array}{c}
+X_{i} \left(0,a\right) = 0 \\
+\frac{\partial^2 X_{i}}{\partial x^2} \left(0,a\right) = 0
+\end{array}
+```
+
+#### Coefficients
+
+```math
+\begin{array}{c}
+c_{1_{i}} \neq 0 \\
+c_{2_{i}} = c_{3_{i}} = c_{4_{i}} = c_{5_{i}} = 0
+\end{array}
+```
+
+#### Characteristic equation
+
+```math
+\begin{array}{c}
+\sin\left(\lambda_{i} a \right) = 0 \\
+\lambda_{i} a = i \pi
+\end{array}
+```
+
 
 
 
