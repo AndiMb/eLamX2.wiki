@@ -5,7 +5,7 @@ The theory implemented in eLamX² is outlined in the following article.
 Basis is the weak form according to the principle of the minimum virtual energy of a rectangular composite plate with symmetric layup [[1]](#1). For the stability analysis, the basic equation is formed by the Eigenvalue problem
 
 ```math
-\left(\mathbf{K} - \lambda\mathbf{K}_{G}\right) \mathbf{c} = \mathbf{0} \ ,
+\left(\mathbf{K} - \lambda\mathbf{K}^{G}\right) \mathbf{c} = \mathbf{0} \ ,
 ```
 
 with $`\mathbf{K} \in \mathbb{R}^{m \cdot n \times m \cdot n}`$ being the elastic and $`\mathbf{K}_{G} \in \mathbb{R}^{m \cdot n \times m \cdot n}`$ the geometric stiffness matrix, the Eigenvalue $`\lambda`$ and the Eigenvector $`\mathbf{c}`$.
@@ -57,6 +57,13 @@ where
 \varphi_{ij} \left(x,y\right) \coloneqq X_{i} \left(x\right) Y_{j}\left(y\right) \ .
 ```
 
+The geometric stiffness matrix is formed as
+
+```math
+\ \mathbf{K}^{G}_{\left(ij\right)\left(kl\right)} = \int_{0}^{a} \int_{0}^{b} \left[ n_{x}^{0} \frac{\mathbf{d} X_{i}}{\mathbf{d}x} Y_{j} \frac{\mathbf{d} X_{k}}{\mathbf{d}x} Y_{l} + n_{xy}^{0} \left( X_{i} \frac{\mathbf{d} Y_{i}}{\mathbf{d}y} \frac{\mathbf{d} X_{k}}{\mathbf{d}x} Y_{l} + \frac{\mathbf{d} X_{i}}{\mathbf{d}x} Y_{j} X_{k} \frac{\mathbf{d} Y_{l}}{\mathbf{d}y} \right) + n_{y}^{0} X_{i} \frac{\mathbf{d} Y_{j}}{\mathbf{d}y} X_{k} \frac{\mathbf{d} Y_{l}}{\mathbf{d}y} \right] \mathbf{d}y \mathbf{d}x \ ,
+```
+
+with the initial loading defined by the section forces $`n_{x}^{0}`$, $`n_{y}^{0}`$, $`n_{xy}^{0}`$.
 
 <a id="1">[1]</a> *J.N. Reddy*.
 **Mechanics of Laminated Composite Plates and Shells- Theory and Analysis**.
