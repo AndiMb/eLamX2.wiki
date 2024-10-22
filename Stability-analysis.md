@@ -86,7 +86,16 @@ n_{xy}^{0}
 
 ## Trial functions
 
-For solving the Eigenvalue problem described in section [Basics](#basics), suitable trial functions have to be chosen, depending on the boundary conditions. In eLamX², the following trial functions are used for the different boundary condition combinations.
+For solving the Eigenvalue problem described in section [Basics](#basics), suitable trial functions have to be chosen, depending on the boundary conditions. Basis are the trial functions
+
+```math
+\begin{array}{rl}
+X_{i} \left(x\right) &= c_{1x_{i}} \sin \left(\lambda_{i}x\right) +  c_{2x_{i}} \cos \left(\lambda_{i}x\right) +  c_{3x_{i}} \sinh \left(\lambda_{i}x\right) +  c_{4x_{i}} \cosh \left(\lambda_{i}x\right) +  c_{5x_{i}} \\
+Y_{j} \left(y\right) &= c_{1y_{j}} \sin \left(\lambda_{j}y\right) +  c_{2y_{j}} \cos \left(\lambda_{j}y\right) +  c_{3y_{j}} \sinh \left(\lambda_{j}y\right) +  c_{4y_{j}} \cosh \left(\lambda_{j}y\right) +  c_{5y_{j}}
+\end{array}
+```
+
+Depending on the boundary combinations, the respective boundary conditions, coefficients and characteristic equations are given below.
 
 ### SS (simply supported - simply supported)
 
