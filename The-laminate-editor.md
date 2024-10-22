@@ -16,7 +16,19 @@ By default, the numbering/listing of the individual layers and the global coordi
 7. layer
 8. layer
 
-As detailed in section [4 - Orientation of z-axis](#4---orientation-of-z-axis), the numbering can be inverted in order to ensure layer 1 being at the most negative z-coordinate.
+As detailed in section [4 - Orientation of z-axis](#4---orientation-of-z-axis), the numbering can be inverted in order to ensure layer 1 being at the most negative z-coordinate:
+
+1. layer
+2. layer
+3. layer
+4. layer -z
+
+---------------------Reference plane
+
+5. layer +z
+6. layer
+7. layer
+8. layer
 
 ## Structure
 
