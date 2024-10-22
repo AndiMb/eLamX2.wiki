@@ -14,7 +14,7 @@ Entries of the elastic stiffness matrix are defined as
 
 ```math
 \begin{array}{c}
-\ \mathbf{K}_{\left(ij\right)\left(kl\right)} = & \int_{0}^{a} \int_{0}^{b} \left\lbrace k_{11} + k_{12} + k_{22} + k_{66} + k_{16} + k_{26} \right\rbrace \mathbf{d}y \mathbf{d} x \\
+\mathbf{K}_{\left(ij\right)\left(kl\right)} = & \int_{0}^{a} \int_{0}^{b} \left\lbrace k_{11} + k_{12} + k_{22} + k_{66} + k_{16} + k_{26} \right\rbrace \mathbf{d}y \mathbf{d} x \\
 & + \int_{0}^{a} \left( E I_{yy} \frac{\mathrm{d}^2 X_{i}}{\mathrm{d} x^2}  Y_{j} \frac{\mathrm{d}^2 X_{k}}{\mathrm{d} x^2} Y_{l} + G I_{t} \frac{\mathrm{d} X_{i}}{\mathrm{d} x} \frac{\mathrm{d} Y_{j}}{\mathrm{d} y} \frac{\mathrm{d} X_{k}}{\mathrm{d} x} \frac{\mathrm{d} Y_{l}}{\mathrm{d} y} \right) \mathbf{d} x
 \end{array} \ ,
 ```
@@ -57,6 +57,8 @@ where
 \varphi_{ij} \left(x,y\right) \coloneqq X_{i} \left(x\right) Y_{j}\left(y\right) \ .
 ```
 
+An additional stiffener is taken into account by the beam properties $`E`$ (elastic modulus), $`G`$ (shear modulus), $`I_{yy}`$ (bending moment of inertia) and $`I_{t}`$ (torsional moment of inertia).
+
 The geometric stiffness matrix is formed as
 
 ```math
@@ -64,6 +66,23 @@ The geometric stiffness matrix is formed as
 ```
 
 with the initial loading defined by the section forces $`n_{x}^{0}`$, $`n_{y}^{0}`$, $`n_{xy}^{0}`$.
+
+By solving the Eigenvalue problem defined at the beginning, the Eigenvalue $`\lambda`$ and the Eigenvector $`\mathbf{c}`$ are obtained. Hereby, $`\lambda`$ defines the factor between the initial loading and the cricital loading:
+
+```math
+\left[ \begin{array}{c}
+n_{x}^{crit} \\
+n_{y}^{crit} \\
+n_{xy}^{crit}
+\end{array}\right] = 
+\lambda \left[ \begin{array}{c}
+n_{x}^{0} \\
+n_{y}^{0} \\
+n_{xy}^{0}
+\end{array}\right] \ .
+```
+
+
 
 <a id="1">[1]</a> *J.N. Reddy*.
 **Mechanics of Laminated Composite Plates and Shells- Theory and Analysis**.
