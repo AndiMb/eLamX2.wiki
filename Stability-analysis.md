@@ -86,7 +86,7 @@ n_{xy}^{0}
 
 ## Trial functions
 
-For solving the Eignevalue problem described in section [Basics](#bascis), suitable trial functions have to be chosen, depending on the boundary conditions. In eLamX², the following trial functions are used for the different boundary condition combinations.
+For solving the Eignevalue problem described in section [Basics](#basics), suitable trial functions have to be chosen, depending on the boundary conditions. In eLamX², the following trial functions are used for the different boundary condition combinations.
 
 ### SS (simply supported - simply supported)
 
@@ -117,8 +117,155 @@ c_{2_{i}} = c_{3_{i}} = c_{4_{i}} = c_{5_{i}} = 0
 \end{array}
 ```
 
+### CC (clamped - clamped)
 
+#### Boundary conditions
 
+```math
+\begin{array}{c}
+X_{i} \left(0,a\right) = 0 \\
+\frac{\partial X_{i}}{\partial x} \left(0,a\right) = 0
+\end{array}
+```
+
+#### Coefficients
+
+```math
+\begin{array}{c}
+c_{1_{i}} = -c_{3_{i}} = \frac{1}{\sin\left(\lambda_{i} a\right) - \sinh\left(\lambda_{i} a\right)} \\
+c_{2_{i}} = -c_{4_{i}} = \frac{1}{\cosh\left(\lambda_{i} a\right) - \cos\left(\lambda_{i} a\right)} \\
+c_{5_{i}} = 0
+\end{array}
+```
+
+#### Characteristic equation
+
+```math
+\begin{array}{c}
+\cos\left(\lambda_{i} a \right) \cosh\left(\lambda_{i} a\right) = 1 \\
+\lambda_{i} a = 4.730, 7.853, 10.996, \ldots
+\end{array}
+```
+
+### CF (clamped - free)
+
+#### Boundary conditions
+
+```math
+\begin{array}{c}
+X_{i}\left(0\right) = \frac{\partial X_{i}}{\partial x} \left(0\right) = 0 \\
+\frac{\partial^2 X_{i}}{\partial x^2} \left(a\right) = \frac{\partial^3 X_{i}}{\partial x^3} \left(a\right) = 0
+\end{array}
+```
+
+#### Coefficients
+
+```math
+\begin{array}{c}
+c_{1_{i}} = -c_{3_{i}} = \frac{1}{\sin\left(\lambda_{i} a\right) + \sinh\left(\lambda_{i} a\right)} \\
+c_{2_{i}} = -c_{4_{i}} = \frac{1}{\cosh\left(\lambda_{i} a\right) + \cos\left(\lambda_{i} a\right)} \\
+c_{5_{i}} = 0
+\end{array}
+```
+
+#### Characteristic equation
+
+```math
+\begin{array}{c}
+\cos\left(\lambda_{i} a \right) \cosh\left(\lambda_{i} a\right) = -1 \\
+\lambda_{i} a = 1.875, 4.694, 7.855, \ldots
+\end{array}
+```
+
+### FF (free - free)
+
+#### Boundary conditions
+
+```math
+\begin{array}{c}
+\frac{\partial^2 X_{i}}{\partial x^2} \left(0,a\right) = 0 \\
+\frac{\partial^3 X_{i}}{\partial x^3} \left(0,a\right) = 0
+\end{array}
+```
+
+#### Coefficients
+
+```math
+\begin{array}{c}
+c_{1_{i}} = c_{3_{i}} = \frac{1}{\sin\left(\lambda_{i} a\right) - \sinh\left(\lambda_{i} a\right)} \\
+c_{2_{i}} = c_{4_{i}} = \frac{1}{\cosh\left(\lambda_{i} a\right) + \cos\left(\lambda_{i} a\right)} \\
+c_{5_{i}} = 1
+\end{array}
+```
+
+#### Characteristic equation
+
+```math
+\begin{array}{c}
+\cos\left(\lambda_{i} a \right) \cosh\left(\lambda_{i} a\right) = 1 \\
+\lambda_{i} a = 4.730, 7.853, 10.966, \ldots
+\end{array}
+```
+
+### SC (simply supported - clamped)
+
+#### Boundary conditions
+
+```math
+\begin{array}{c}
+X_{i}\left(0\right) = \frac{\partial^2 X_{i}}{\partial x^2} \left(0\right) = 0 \\
+X_{i}\left(a\right) = \frac{\partial X_{i}}{\partial x} \left(a\right) = 0
+\end{array}
+```
+
+#### Coefficients
+
+```math
+\begin{array}{c}
+c_{1_{i}} = \frac{1}{\sin\left(\lambda_{i} a\right)} \\
+c_{3_{i}} = \frac{1}{\sinh\left(\lambda_{i} a\right)} \\
+c_{2_{i}} = c_{4_{i}} = c_{5_{i}} = 0
+\end{array}
+```
+
+#### Characteristic equation
+
+```math
+\begin{array}{c}
+\tan\left(\lambda_{i} a \right) - \tanh\left(\lambda_{i} a\right) = 0 \\
+\lambda_{i} a = 3.926, 7.068, 10.21, \ldots
+\end{array}
+```
+
+### SF (simply supported - free)
+
+#### Boundary conditions
+
+```math
+\begin{array}{c}
+X_{i}\left(0\right) = \frac{\partial^2 X_{i}}{\partial x^2} \left(0\right) = 0 \\
+\frac{\partial^2 X_{i}}{\partial x^2} \left(a\right) = \frac{\partial^3 X_{i}}{\partial x^3} \left(a\right) = 0
+\end{array}
+```
+
+#### Coefficients
+
+```math
+\begin{array}{c}
+c_{1_{i}} = \frac{1}{\sin\left(\lambda_{i} a\right)} \\
+c_{3_{i}} = \frac{1}{\sinh\left(\lambda_{i} a\right)} \\
+c_{2_{i}} = c_{4_{i}} = c_{5_{i}} = 0
+\end{array}
+```
+
+#### Characteristic equation
+
+```math
+\begin{array}{c}
+\tan\left(\lambda_{i} a \right) - \tanh\left(\lambda_{i} a\right) = 0 \\
+\lambda_{i} a = 2.365, 3.926, 7.068, \ldots
+\end{array}
+```
 
 <a id="1">[1]</a> *J.N. Reddy*.
 **Mechanics of Laminated Composite Plates and Shells- Theory and Analysis**.
