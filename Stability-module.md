@@ -75,7 +75,7 @@ It is also possible to specify the scaling of the resulting deflection of the mo
 In the info section, the effective aspect ratio
 
 ```math
-\widebar{\alpha} = \frac{l}{w} \cdot \sqrt[4]{\frac{D_{22}}{D_{11}}}
+\bar{\alpha} = \frac{l}{w} \cdot \sqrt[4]{\frac{D_{22}}{D_{11}}}
 ```
 
 with the length $`l`$ and width $`w`$ of the plate.
