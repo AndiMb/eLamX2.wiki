@@ -189,7 +189,7 @@ The definition of a material starts with
 
 where `MAT_NAME` must be replaced by the name of the material. As `MAT_NAME` is later used as the identifier of the name, it has to be unique in each input file.
 
-It is followed by the elements defining the material properties. In the following explanation `????` shall be replaced by the respective value, as exemplified above.
+It is followed by the elements defining the material properties. In the following explanation `????` shall be replaced by the respective value (floating point number), as exemplified above.
 
 * `<Epar>????</Epar>`: Stiffness of the layer in fiber direction
 
@@ -361,7 +361,39 @@ Furthermore, the layer thickness can be defined. In this case, the value overrid
 
 ###### Load case definition
 
+Load cases allow to apply the same loading conditions to multiple analysis modules. A load case is specified by
 
+```xml
+            <loadcase name="LOAD_CASE_NAME">
+        ...
+            </loadcase>
+```
+
+where `LOAD_CASE_NAME` has to be a unique name of the load case as it is used as an identifier in the analysis module definitons.
+
+Mandatory elements of each layer are (refers to [load definition](Classical Laminate Theory#constitutive-equation)):
+
+* `<n_x>????</n_x>`: Section force $`n_{x}`$
+
+* `<n_y>????</n_y>`: Section force $`n_{y}`$
+
+* `<N_XY>????</N_XY>`: Section force $`n_{xy}`$
+
+* `<m_x>????</m_x>`: Section moment $`m_{x}`$
+
+* `<m_y>????</m_y>`: Section moment $`m_{y}`$
+
+* `<m_xy>????</m_xy>`: Section moment $`m_{xy}`$
+
+* `<deltat>????</deltat>`: Temperature difference $`\Delta T`$
+
+* `<deltah>????</deltah>`: Relative moisture difference $\Delta c`$
+
+As an optional entry an ultimate load factor can be defined by
+
+    <ul_factor>????</ul_factor>
+
+which is used in the last ply failure analysis.
 
 ###### Calculation definition
 
