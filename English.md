@@ -40,4 +40,6 @@
 
 [[Module for exporting laminates for FEM programs]]
 
+[[Batch mode]]
+
 [[Tutorial videos]]
