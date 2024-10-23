@@ -17,7 +17,7 @@ As input values, the following laminate properties have to be set:
 The failure criterion is evaluated for each laminate layer $i$ individually. Basis are the layer stress in longitudinal direction $\sigma_{1,i}$ and transverse direction $\sigma_{2,i}$, as well as the shear stress $\tau_{i}$. These are obtained by the [[Classical Laminate Theory]]:
 
 ```math
-\vec_{\sigma}_{loc,i} =
+\vec{\sigma}_{loc,i} =
 \left[\begin{array}{c}
 \sigma_{1,i} \\
 \sigma_{2,i} \\
