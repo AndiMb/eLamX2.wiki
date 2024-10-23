@@ -371,7 +371,7 @@ Load cases allow to apply the same loading conditions to multiple analysis modul
 
 where `LOAD_CASE_NAME` has to be a unique name of the load case as it is used as an identifier in the analysis module definitons.
 
-Mandatory elements of each layer are (refers to [load definition](Classical Laminate Theory#constitutive-equation)):
+Mandatory elements of each layer are (refers to [load definition](Classical-Laminate-Theory#constitutive-equation)):
 
 * `<n_x>????</n_x>`: Section force $`n_{x}`$
 
