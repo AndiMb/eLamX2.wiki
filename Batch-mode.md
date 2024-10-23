@@ -181,7 +181,7 @@ The definition of a material starts with
         <material name="MAT_NAME" >
 ```
 
-where `MAT_NAME` must be replaced by the name of the material. As `MAT_NAME` is later used as the identifier of the name, it must be unique in each input file.
+where `MAT_NAME` must be replaced by the name of the material. As `MAT_NAME` is later used as the identifier of the name, it has to be unique in each input file.
 
 ##### Laminates block
 
@@ -195,4 +195,14 @@ where `MAT_NAME` must be replaced by the name of the material. As `MAT_NAME` is 
 
 ## Running multiple instances in parallel
 
-Multiple instances of eLamX² can be run parallel in batch mode when a user directory is uniquely specified for each instance. This can be done by thhe argument `
+Multiple instances of eLamX² can be run parallel in batch mode when an application data directory is uniquely specified for each instance. This can be done by adding the option `--userdir`. With `$ELAMX_APP_DATA_1` and `$ELAMX_APP_DATA_2` defining to unique application data directories, two instances could be run for example as:
+
+*First instance*
+
+    $ELAMX_EXEC -J-Dnetbeans.logger.console=false --userdir $ELAMX_APP_DATA_1 --nosplash --nogui -J-Djava.awt.headless=true -i"INPUT.elamx" -o"OUTPUT.txt"
+
+*Second instance*
+
+    $ELAMX_EXEC -J-Dnetbeans.logger.console=false --userdir $ELAMX_APP_DATA_2 --nosplash --nogui -J-Djava.awt.headless=true -i"INPUT.elamx" -o"OUTPUT.txt"
+
+The application data directories do not need to exist before. In this case, eLamX² is running with default settings which should not make any difference in batch mode.
