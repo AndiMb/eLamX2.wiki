@@ -267,9 +267,9 @@ Material properties which are not specified in the _buckling_ block are copied f
 
 *Additional values*:
 
-* $`\mu_{\perp\parallel}`$: <FMC.muesp>????</FMC.muesp>
+* $`\mu_{\perp\parallel}`$: `<FMC.muesp>????</FMC.muesp>`
 
-* $`m`$: <FMC.m>????</FMC.m>
+* $`m`$: `<FMC.m>????</FMC.m>`
 
 ###### Puck
 
@@ -279,13 +279,13 @@ Material properties which are not specified in the _buckling_ block are copied f
 
 *Additional values*:
 
-* $`\lambda_{min}`$: <Puck.lambda_min>????</Puck.lambda_min>
+* $`\lambda_{min}`$: `<Puck.lambda_min>????</Puck.lambda_min>`
 
-* $`a_{0}`$: <Puck.a0>????</Puck.a0>
+* $`a_{0}`$: `<Puck.a0>????</Puck.a0>`
 
-* $`p_{\perp\parallel c}`$: <Puck.pspd>????</Puck.pspd>
+* $`p_{\perp\parallel c}`$: `<Puck.pspd>????</Puck.pspd>`
 
-* $`p_{\perp\parallel t}`$: <Puck.pspz>????</Puck.pspz>
+* $`p_{\perp\parallel t}`$: `<Puck.pspz>????</Puck.pspz>`
 
 ###### TsaiWu
 
@@ -295,7 +295,7 @@ Material properties which are not specified in the _buckling_ block are copied f
 
 *Additional values*:
 
-* $`F_{12}^{\star}`$: <Tsai_Wu.f12star>????</Tsai_Wu.f12star>
+* $`F_{12}^{\star}`$: `<Tsai_Wu.f12star>????</Tsai_Wu.f12star>`
 
 ## Output
 
