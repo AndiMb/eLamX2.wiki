@@ -377,7 +377,7 @@ Mandatory elements of each layer are (refers to [load definition](Classical Lami
 
 * `<n_y>????</n_y>`: Section force $`n_{y}`$
 
-* `<N_XY>????</N_XY>`: Section force $`n_{xy}`$
+* `<n_xy>????</n_xy>`: Section force $`n_{xy}`$
 
 * `<m_x>????</m_x>`: Section moment $`m_{x}`$
 
