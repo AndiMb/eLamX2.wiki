@@ -158,9 +158,9 @@ Mandatory and optional elements are explained by the following example:
             <RNorTen>180.0</RNorTen>
             <RNorCom>240.0</RNorCom>
             <RShear>150.0</RShear>
+            <criterion>de.elamx.laminate.addFailureCriteria.FMC</criterion>
             <FMC.muesp>0.15</FMC.muesp>
             <FMC.m>3.1</FMC.m>
-            <criterion>de.elamx.laminate.addFailureCriteria.FMC</criterion>
             <thickness>0.125</thickness>
             <buckling>
                 <Epar>106160.0</Epar>
@@ -173,8 +173,6 @@ Mandatory and optional elements are explained by the following example:
         </material>
 ```
 
-###### Mandatory elements
-
 The definition of a material starts with
 
 ```xml
@@ -182,6 +180,34 @@ The definition of a material starts with
 ```
 
 where `MAT_NAME` must be replaced by the name of the material. As `MAT_NAME` is later used as the identifier of the name, it has to be unique in each input file.
+
+It is followed by the elements defining the material properties. In the following explanation `????` shall be replaced by the respective value.
+
+* `<Epar>????</Epar>`: Stiffness of the layer in fiber direction
+
+* `<Enor>????</Enor>`: Stiffness of the layer orthogonal to the fiber direction
+
+* `<nue12>????</nue12>`: Poisson's ratio
+
+* `<G>????</G>`: Shear modulus of the layer
+
+* `<G13>????</G13>`: Shear modulus 13 of the layer _currently not used_
+
+* `<G23>????</G23>`: Shear modulus 23 of the layer _currently not used_
+
+* `<rho>????</rho>`: Density of the material
+
+* `<RParTen>????</RParTen>`: Longitudinal tensile strength
+
+* `<RParCom>????</RParCom>`: Longitudinal compressive strength
+
+* `<RNorTen>????</RNorTen>`: Transverse tensile strength
+
+* `<RNorCom>????</RNorCom>`: Transverse compressive strength
+
+* `<RShear>????</RShear>`: Shear strength
+
+* `<nue12>????</nue12>`: Poisson's ratio
 
 ##### Laminates block
 
@@ -195,7 +221,7 @@ where `MAT_NAME` must be replaced by the name of the material. As `MAT_NAME` is 
 
 ## Running multiple instances in parallel
 
-Multiple instances of eLamX² can be run parallel in batch mode when an application data directory is uniquely specified for each instance. This can be done by adding the option `--userdir`. With `$ELAMX_APP_DATA_1` and `$ELAMX_APP_DATA_2` defining to unique application data directories, two instances could be run for example as:
+Multiple instances of eLamX² can be run parallel in batch mode when an application data directory is uniquely specified for each instance. This can be done by adding the option `--userdir`. With `$ELAMX_APP_DATA_1` and `$ELAMX_APP_DATA_2` defining two unique application data directories, two instances could be run for example as:
 
 *First instance*
 
