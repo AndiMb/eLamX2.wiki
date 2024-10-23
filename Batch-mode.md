@@ -275,7 +275,7 @@ Material properties which are not specified in the _buckling_ block are copied f
 
 *Criterion identifier:*
 
-   de.elamx.laminate.failure.Puck
+    de.elamx.laminate.failure.Puck
 
 *Additional values*:
 
@@ -291,7 +291,7 @@ Material properties which are not specified in the _buckling_ block are copied f
 
 *Criterion identifier:*
 
-   de.elamx.laminate.addFailureCriteria.TsaiWu
+    de.elamx.laminate.addFailureCriteria.TsaiWu
 
 *Additional values*:
 
