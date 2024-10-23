@@ -140,6 +140,48 @@ Details on both are explained in the subsequent sections.
 
 ##### Materials block
 
+The _materials_ block is the first block of the reduced input file. It starts with `<materials>` and is ended by `</materials>`. In between, material properties of composite layers can be specified.
+
+Mandatory and optional elements are explained by the following example:
+
+```xml
+        <material name="HSB 37103-01" >
+            <Epar>132700.0</Epar>
+            <Enor>9300.0</Enor>
+            <nue12>0.28</nue12>
+            <G>4600.0</G>
+            <G13>0.0</G13>
+            <G23>0.0</G23>
+            <rho>1.7E-9</rho>
+            <RParTen>1500.0</RParTen>
+            <RParCom>1000.0</RParCom>
+            <RNorTen>180.0</RNorTen>
+            <RNorCom>240.0</RNorCom>
+            <RShear>150.0</RShear>
+            <FMC.muesp>0.15</FMC.muesp>
+            <FMC.m>3.1</FMC.m>
+            <criterion>de.elamx.laminate.addFailureCriteria.FMC</criterion>
+            <thickness>0.125</thickness>
+            <buckling>
+                <Epar>106160.0</Epar>
+                <Enor>7440.0</Enor>
+                <nue12>0.28</nue12>
+                <G>3680.0</G>
+                <G13>0.0</G13>
+                <G23>0.0</G23>
+            </buckling>
+        </material>
+```
+
+###### Mandatory elements
+
+The definition of a material starts with
+
+```xml
+        <material name="MAT_NAME" >
+```
+
+where `MAT_NAME` must be replaced by the name of the material. As `MAT_NAME` is later used as the identifier of the name, it must be unique in each input file.
 
 ##### Laminates block
 
