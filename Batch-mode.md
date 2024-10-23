@@ -1,2 +1,156 @@
 Since version v3.0.0, eLamX² can be run in batch mode. Its usage is explained in the following article.
 
+## Prerequisites
+
+If not done yet, please download and install eLamX² on your machine accoring to the [[installation instructions|Installation instructions]]. Take note of your installation directory.
+
+## General usage
+
+In the following, the environment variable `$ELAMX_EXEC` will refer with full path to the eLamX² executable for the respective operating system.
+
+Generally, eLamX² is called in batch mode by executing the command
+
+    $ELAMX_EXEC -J-Dnetbeans.logger.console=false --nosplash --nogui -J-Djava.awt.headless=true -i"INPUT.elamx" -o"OUTPUT.txt"
+
+where `INPUT.elamx` is the filename of a regular eLamX² file (ending' `*.elamx`) to be processed and `OUTPUT.txt` the filename of the output file to which the reults are written.
+
+If the argument `-i` is omitted, the results are directly written to the standard output.
+
+## Input files
+
+There are two options for defining the input in eLamX² batch-mode. The first option is to use a regular input file, the second option is a reduced input file for batch mode usage.
+
+### Regular eLamX² file
+
+In standard usage, a regular eLamX² file can be used as an input. In the easiest way, it is created in eLamX² (GUI mode) and saved. As it is an ASCII xml-file, it can easily be modified. By that, all options supported by eLamX² in GUI mode can be used in batch mode.
+
+### Reduced input file
+
+For using the reduced input file, the additional argument `-b` has to be used. Ending convention of the reduced input file is `*.elamxb`. An exemplary call of eLamX² using a reduced input file is:
+
+    $ELAMX_EXEC -J-Dnetbeans.logger.console=false --nosplash --nogui -J-Djava.awt.headless=true -b -i"REDUCED_INPUT.elamx" -o"OUTPUT.txt"
+
+#### General file organization    
+
+The reduced input file is organized as a xml-file. In contrast to the regular eLamX² files, the ordering of the xml elements has a syntactical meaning. Therefore, the ordering of the elements may not be altered, as they build upon each other.
+
+An exemplary reduced input file is shown below.
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<elamx version="1">
+    <materials>
+        <material name="HSB 37103-01" >
+            <Epar>132700.0</Epar>
+            <Enor>9300.0</Enor>
+            <nue12>0.28</nue12>
+            <G>4600.0</G>
+            <G13>0.0</G13>
+            <G23>0.0</G23>
+            <rho>1.7E-9</rho>
+            <RParTen>1500.0</RParTen>
+            <RParCom>1000.0</RParCom>
+            <RNorTen>180.0</RNorTen>
+            <RNorCom>240.0</RNorCom>
+            <RShear>150.0</RShear>
+            <FMC.muesp>0.15</FMC.muesp>
+            <FMC.m>3.1</FMC.m>
+            <criterion>de.elamx.laminate.addFailureCriteria.FMC</criterion>
+            <thickness>0.125</thickness>
+            <buckling>
+                <Epar>106160.0</Epar>
+                <Enor>7440.0</Enor>
+                <nue12>0.28</nue12>
+                <G>3680.0</G>
+                <G13>0.0</G13>
+                <G23>0.0</G23>
+            </buckling>
+        </material>
+    </materials>
+    <laminates>
+        <laminate name="Laminate HSB 37103-01" offset="0.0" symmetric="false" with_middle_layer="false" invert_z="false">
+            <layer name="Layer 1" >
+                <angle>70.0</angle>
+                <material>HSB 37103-01</material>
+            </layer>
+            <layer name="Layer 2" >
+                <angle>90.0</angle>
+                <material>HSB 37103-01</material>
+                <criterion>de.elamx.laminate.addFailureCriteria.FMC</criterion>
+                <thickness>0.3</thickness>
+            </layer>
+            <layer name="Layer 3" >
+                <angle>10.0</angle>
+                <material>HSB 37103-01</material>
+            </layer>
+            <layer name="Layer 4" >
+                <angle>0.0</angle>
+                <material>HSB 37103-01</material>
+            </layer>
+            <loadcase name="Load Case A1">
+                <n_x>100.0</n_x>
+                <n_y>0.0</n_y>
+                <n_xy>10.0</n_xy>
+                <m_x>15.0</m_x>
+                <m_y>0.0</m_y>
+                <m_xy>0.0</m_xy>
+                <deltat>0.0</deltat>
+                <deltah>0.0</deltah>
+                <ul_factor>1.5</ul_factor>
+            </loadcase>
+            <calculation name="Calculation A1">
+                <loadcase>Load Case A1</loadcase>
+            </calculation>
+            <buckling name="Buckling A1">
+                <loadcase>Load Case A1</loadcase>
+                <length>500.0</length>
+                <width>400.0</width>
+                <bcx>1</bcx>
+                <bcy>0</bcy>
+                <m>6</m>
+                <n>10</n>
+            </buckling>
+            <lastplyfailure name="LastPlyFailure A1" degrade_all_on_fibre_failure="false">
+                <loadcase>Load Case A1</loadcase>
+                <degradationFactor>1.0E-6</degradationFactor>
+                <epsilon_crit>0.003</epsilon_crit>
+            </lastplyfailure>
+        </laminate>
+    </laminates>
+</elamx>
+```
+
+The file consists of two main blocks, the materials block
+
+```xml
+    <materials>
+        ...
+    </materials>
+```
+
+and the laminates block
+
+```xml
+    <laminates>
+        ...
+    </laminates>
+```
+
+Details on both are explained in the subsequent sections.
+
+##### Materials block
+
+
+##### Laminates block
+
+## Output
+
+### Regular output
+
+### HDF5 output
+
+    $ELAMX_EXEC -J-Dnetbeans.logger.console=false --nosplash --nogui -J-Djava.awt.headless=true -i"INPUT.elamx" -o"OUTPUT.txt" -h"HDF5_OUTPUT.h5"
+
+## Running multiple instances in parallel
+
+Multiple instances of eLamX² can be run parallel in batch mode when a user directory is uniquely specified for each instance. This can be done by thhe argument `
