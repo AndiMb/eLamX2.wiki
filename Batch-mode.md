@@ -312,9 +312,9 @@ Mandatory and optional elements are explained by the following example:
     </laminates>
 ```
 
-###### Mandatory elements
+###### Laminate header
 
-The definition of a material starts with
+The definition of a laminate starts with
 
 ```xml
         <laminate name="LAMINATE_NAME" offset="0.0" symmetric="false" with_middle_layer="false" invert_z="false">
@@ -329,6 +329,8 @@ where `LAMINATE_NAME` is the name of the laminate. Furthermore, the following op
 * `with_middle_layer`: Boolean value (`true` or `false`) for specifying a laminate with a center layer when mirrored by the `symmetric` option (see remark on [symmetry options](The-laminate-editor#3---symmetry-options))
 
 * `invert_z`: Boolean value (`true` or `false`) for specifying a laminate with the first layer at the most negative $z$-coordinate (see remark on [orientation of z-axis](The-laminate-editor#4---orientation-of-z-axis))
+
+###### Layer definition
 
 As first entries of the laminate, the layers are specified by
 
@@ -355,6 +357,21 @@ where `CRITERION_ID` shall be replaced by one of the criterion identifiers expla
 Furthermore, the layer thickness can be defined. In this case, the value overrides an eventual thickness of the material definition. The thickness is defined by
 
     <thickness>????</thickness>
+
+
+###### Load case definition
+
+
+
+###### Calculation definition
+
+
+
+###### Last ply failure analysis definition
+
+
+
+###### Laminate header
             
 ##### Failure criteria
 
