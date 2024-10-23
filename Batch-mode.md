@@ -138,6 +138,12 @@ and the laminates block
 
 Details on both are explained in the subsequent sections.
 
+##### General remarks
+
+###### Missing values
+
+Missing values in the reduced input file are generally implicitly defined by the standard values from the GUI mode. Therefore, the user shall pay attention to define all values needed for the calculation performed, as missing values generally do not result in a runtime error but may lead to unintended results.
+
 ##### Materials block
 
 The _materials_ block is the first block of the reduced input file. It starts with `<materials>` and is ended by `</materials>`. In between, material properties of composite layers can be specified.
@@ -172,6 +178,8 @@ Mandatory and optional elements are explained by the following example:
             </buckling>
         </material>
 ```
+
+###### Mandatory elements
 
 The definition of a material starts with
 
@@ -209,65 +217,85 @@ It is followed by the elements defining the material properties. In the followin
 
 * `<nue12>????</nue12>`: Poisson's ratio
 
+###### Optional elements
+
 Optionally, a failure criterion can be defined for each material. In this case, the respective failure criterion is used as the default failure criterion for any layer of this material, unless another failure criterion is specified in the layer definition of the laminate. The failure criterion is defined by
 
     <criterion>CRITERION_ID</criterion>
 
-where `CRITERION_ID` shall be replaced by one of the following options:
+where `CRITERION_ID` shall be replaced by one of the criterion identifiers explained in the section [failure criteria](#failure-criteria). Depending on the failure criteria chosen, additional failure criterion specific values have to be defined. Those are explained in the respective [failure criteria section](#failure-criteria).
 
-* Azzi-Tsai-Hill (Abaqus): `de.elamx.laminate.addFailureCriteriaAbaqus.AbaqusAzziTsaiHill`
+Furthermore, a thickness can be defined for each material. In this case, the thickness is used as the default thickness for any layer of this material, unless it is overwritten in the layer definition of the laminate. The thickness is defined by
 
-* Chang Chang MAT054 (LS-DYNA): `de.elamx.laminate.addFailureCriteriaLSDYNA.LSDYNAChangChang`
+    <thickness>????</thickness>
 
-* Christensen: `de.elamx.laminate.addFailureCriteria.Christensen`
+As another option, a _buckling_ block
 
-* Daimler Camanho (LS-DYNA): `de.elamx.laminate.addFailureCriteriaLSDYNA.LSDYNADaimlerCamanho`
+```FMC
+            <buckling>
+                ...
+            </buckling>
+```
 
-* Daimler-Pinho (LS-DYNA): `de.elamx.laminate.addFailureCriteriaLSDYNA.LSDYNADaimlerPinho`
+can be specified. In this case, a copy of the material is created internally which is then used for buckling calculations of laminates using this material. In the _buckling_ block the following material properties can be defined which then override the original value of the material for buckling calculations (see example above):
 
-* Edge: `de.elamx.laminate.addFailureCriteria.Edge`
+* `<Epar>????</Epar>`: Stiffness of the layer in fiber direction
 
-* Fibre Failure: `de.elamx.laminate.addFailureCriteria.FibreFailure`
+* `<Enor>????</Enor>`: Stiffness of the layer orthogonal to the fiber direction
 
-* [[FMC|Failure Mode Concept (FMC) criterion]]: `de.elamx.laminate.addFailureCriteria.FMC`
+* `<nue12>????</nue12>`: Poisson's ratio
 
-* Hashin: `de.elamx.laminate.addFailureCriteria.Hashin`
+* `<G>????</G>`: Shear modulus of the layer
 
-* Hashin (ANSYS): `de.elamx.laminate.addFailureCriteriaAnsys.AnsysHashin`
+* `<G13>????</G13>`: Shear modulus 13 of the layer (_currently not used_)
 
-* Hashin (Autodesk Helius): `de.elamx.laminate.addFailureCriteriaAutodesk.AutodeskHashin`
+* `<G23>????</G23>`: Shear modulus 23 of the layer (_currently not used_)
 
-* Hoffman: `de.elamx.laminate.addFailureCriteria.Hoffman`
-
-* maximum Strain: `de.elamx.laminate.addFailureCriteria.MaxStrain`
-
-* maximum Stress: `de.elamx.laminate.addFailureCriteria.MaxStress`
-
-* Mayes: `de.elamx.laminate.addFailureCriteria.Mayes`
-
-* Puck: `de.elamx.laminate.failure.Puck`
-
-* Rotem: `de.elamx.laminate.addFailureCriteria.Rotem`
-
-* Sun: `de.elamx.laminate.addFailureCriteria.Sun`
-
-* Tresca: `de.elamx.laminate.addFailureCriteriaMetal.Tresca`
-
-* Tsai-Hill: `de.elamx.laminate.addFailureCriteria.TsaiHill`
-
-* TsaiWu: `de.elamx.laminate.addFailureCriteria.TsaiWu`
-
-* TsaiWu (Abaqus): `de.elamx.laminate.addFailureCriteriaAbaqus.AbaqusTsaiWu`
-
-* TsaiWu (Autodesk Helius): `de.elamx.laminate.addFailureCriteriaAutodesk.AutodeskTsaiWu`
-
-* TsaiWu MAT055 (LS-DYNA): `de.elamx.laminate.addFailureCriteriaLSDYNA.LSDYNATsaiWu`
-
-* von Mises: `de.elamx.laminate.addFailureCriteriaMetal.vonMises`
-
-* ZTL: `de.elamx.laminate.addFailureCriteria.ZTL`
+Material properties which are not specified in the _buckling_ block are copied from the original material's definition.
 
 ##### Laminates block
+
+##### Failure criteria
+
+###### FMC
+
+[[Theory|Failure Mode Concept (FMC) criterion]]
+
+*Criterion identifier:*
+
+    de.elamx.laminate.addFailureCriteria.FMC
+
+*Additional values*:
+
+* $`\mu_{\perp\parallel}`$: <FMC.muesp>????</FMC.muesp>
+
+* $`m`$: <FMC.m>????</FMC.m>
+
+###### Puck
+
+*Criterion identifier:*
+
+   de.elamx.laminate.failure.Puck
+
+*Additional values*:
+
+* $`\lambda_{min}`$: <Puck.lambda_min>????</Puck.lambda_min>
+
+* $`a_{0}`$: <Puck.a0>????</Puck.a0>
+
+* $`p_{\perp\parallel c}`$: <Puck.pspd>????</Puck.pspd>
+
+* $`p_{\perp\parallel t}`$: <Puck.pspz>????</Puck.pspz>
+
+###### TsaiWu
+
+*Criterion identifier:*
+
+   de.elamx.laminate.addFailureCriteria.TsaiWu
+
+*Additional values*:
+
+* $`F_{12}^{\star}`$: <Tsai_Wu.f12star>????</Tsai_Wu.f12star>
 
 ## Output
 
