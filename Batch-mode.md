@@ -330,6 +330,32 @@ where `LAMINATE_NAME` is the name of the laminate. Furthermore, the following op
 
 * `invert_z`: Boolean value (`true` or `false`) for specifying a laminate with the first layer at the most negative $z$-coordinate (see remark on [orientation of z-axis](The-laminate-editor#4---orientation-of-z-axis))
 
+As first entries of the laminate, the layers are specified by
+
+```xml
+            <layer name="LAYER_NAME" >
+        ...
+            </layer>
+```
+
+where `LAYER_NAME` is the name of the layer.
+
+Mandatory elements of each layer are:
+
+* `<angle>????</angle>`: Floating point number defining the layer angle in degree
+
+* `<material>????</material>`: String value representing the name of the layer material, as specified in the [materials block](#materials-block)
+
+Optionally, a failure criterion can be defined for the layer. In this case, the setting overrides an eventual setting in the material definition. The failure criterion is defined by
+
+    <criterion>CRITERION_ID</criterion>
+
+where `CRITERION_ID` shall be replaced by one of the criterion identifiers explained in the section [failure criteria](#failure-criteria). Depending on the failure criteria chosen, additional failure criterion specific values have to be defined. Those are explained in the respective [failure criteria section](#failure-criteria).
+
+Furthermore, the layer thickness can be defined. In this case, the value overrides an eventual thickness of the material definition. The thickness is defined by
+
+    <thickness>????</thickness>
+            
 ##### Failure criteria
 
 ###### FMC
