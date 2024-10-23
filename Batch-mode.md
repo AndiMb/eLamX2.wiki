@@ -53,9 +53,9 @@ An exemplary reduced input file is shown below.
             <RNorTen>180.0</RNorTen>
             <RNorCom>240.0</RNorCom>
             <RShear>150.0</RShear>
+            <criterion>de.elamx.laminate.addFailureCriteria.FMC</criterion>
             <FMC.muesp>0.15</FMC.muesp>
             <FMC.m>3.1</FMC.m>
-            <criterion>de.elamx.laminate.addFailureCriteria.FMC</criterion>
             <thickness>0.125</thickness>
             <buckling>
                 <Epar>106160.0</Epar>
@@ -181,7 +181,7 @@ The definition of a material starts with
 
 where `MAT_NAME` must be replaced by the name of the material. As `MAT_NAME` is later used as the identifier of the name, it has to be unique in each input file.
 
-It is followed by the elements defining the material properties. In the following explanation `????` shall be replaced by the respective value.
+It is followed by the elements defining the material properties. In the following explanation `????` shall be replaced by the respective value, as exemplified above.
 
 * `<Epar>????</Epar>`: Stiffness of the layer in fiber direction
 
@@ -191,9 +191,9 @@ It is followed by the elements defining the material properties. In the followin
 
 * `<G>????</G>`: Shear modulus of the layer
 
-* `<G13>????</G13>`: Shear modulus 13 of the layer _currently not used_
+* `<G13>????</G13>`: Shear modulus 13 of the layer (_currently not used_)
 
-* `<G23>????</G23>`: Shear modulus 23 of the layer _currently not used_
+* `<G23>????</G23>`: Shear modulus 23 of the layer (_currently not used_)
 
 * `<rho>????</rho>`: Density of the material
 
@@ -208,6 +208,64 @@ It is followed by the elements defining the material properties. In the followin
 * `<RShear>????</RShear>`: Shear strength
 
 * `<nue12>????</nue12>`: Poisson's ratio
+
+Optionally, a failure criterion can be defined for each material. In this case, the respective failure criterion is used as the default failure criterion for any layer of this material, unless another failure criterion is specified in the layer definition of the laminate. The failure criterion is defined by
+
+    <criterion>CRITERION_ID</criterion>
+
+where `CRITERION_ID` shall be replaced by one of the following options:
+
+* Azzi-Tsai-Hill (Abaqus): `de.elamx.laminate.addFailureCriteriaAbaqus.AbaqusAzziTsaiHill`
+
+* Chang Chang MAT054 (LS-DYNA): `de.elamx.laminate.addFailureCriteriaLSDYNA.LSDYNAChangChang`
+
+* Christensen: `de.elamx.laminate.addFailureCriteria.Christensen`
+
+* Daimler Camanho (LS-DYNA): `de.elamx.laminate.addFailureCriteriaLSDYNA.LSDYNADaimlerCamanho`
+
+* Daimler-Pinho (LS-DYNA): `de.elamx.laminate.addFailureCriteriaLSDYNA.LSDYNADaimlerPinho`
+
+* Edge: `de.elamx.laminate.addFailureCriteria.Edge`
+
+* Fibre Failure: `de.elamx.laminate.addFailureCriteria.FibreFailure`
+
+* [[FMC|Failure Mode Concept (FMC) criterion]]: `de.elamx.laminate.addFailureCriteria.FMC`
+
+* Hashin: `de.elamx.laminate.addFailureCriteria.Hashin`
+
+* Hashin (ANSYS): `de.elamx.laminate.addFailureCriteriaAnsys.AnsysHashin`
+
+* Hashin (Autodesk Helius): `de.elamx.laminate.addFailureCriteriaAutodesk.AutodeskHashin`
+
+* Hoffman: `de.elamx.laminate.addFailureCriteria.Hoffman`
+
+* maximum Strain: `de.elamx.laminate.addFailureCriteria.MaxStrain`
+
+* maximum Stress: `de.elamx.laminate.addFailureCriteria.MaxStress`
+
+* Mayes: `de.elamx.laminate.addFailureCriteria.Mayes`
+
+* Puck: `de.elamx.laminate.failure.Puck`
+
+* Rotem: `de.elamx.laminate.addFailureCriteria.Rotem`
+
+* Sun: `de.elamx.laminate.addFailureCriteria.Sun`
+
+* Tresca: `de.elamx.laminate.addFailureCriteriaMetal.Tresca`
+
+* Tsai-Hill: `de.elamx.laminate.addFailureCriteria.TsaiHill`
+
+* TsaiWu: `de.elamx.laminate.addFailureCriteria.TsaiWu`
+
+* TsaiWu (Abaqus): `de.elamx.laminate.addFailureCriteriaAbaqus.AbaqusTsaiWu`
+
+* TsaiWu (Autodesk Helius): `de.elamx.laminate.addFailureCriteriaAutodesk.AutodeskTsaiWu`
+
+* TsaiWu MAT055 (LS-DYNA): `de.elamx.laminate.addFailureCriteriaLSDYNA.LSDYNATsaiWu`
+
+* von Mises: `de.elamx.laminate.addFailureCriteriaMetal.vonMises`
+
+* ZTL: `de.elamx.laminate.addFailureCriteria.ZTL`
 
 ##### Laminates block
 
