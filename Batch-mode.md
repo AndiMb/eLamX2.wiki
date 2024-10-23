@@ -387,7 +387,7 @@ Mandatory elements of each layer are (refers to [load definition](Classical Lami
 
 * `<deltat>????</deltat>`: Temperature difference $`\Delta T`$
 
-* `<deltah>????</deltah>`: Relative moisture difference $\Delta c`$
+* `<deltah>????</deltah>`: Relative moisture difference $`\Delta c`$
 
 As an optional entry an ultimate load factor can be defined by
 
