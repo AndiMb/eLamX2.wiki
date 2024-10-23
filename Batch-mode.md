@@ -2,7 +2,7 @@ Since version v3.0.0, eLamX² can be run in batch mode. Its usage is explained i
 
 ## Prerequisites
 
-If not done yet, please download and install eLamX² on your machine accoring to the [[installation instructions|Installation instructions]]. Take note of your installation directory.
+If not done yet, please download and install eLamX² on your machine according to the [[installation instructions|Installation instructions]]. Take note of your installation directory.
 
 ## General usage
 
@@ -254,6 +254,81 @@ can be specified. In this case, a copy of the material is created internally whi
 Material properties which are not specified in the _buckling_ block are copied from the original material's definition.
 
 ##### Laminates block
+
+The _laminates_ block is the first block of the reduced input file. It starts with `<laminates>` and is ended by `</laminates>`. In between, laminates and calculations can be specified.
+
+Mandatory and optional elements are explained by the following example:
+
+```xml
+    <laminates>
+        <laminate name="Laminate HSB 37103-01" offset="0.0" symmetric="false" with_middle_layer="false" invert_z="false">
+            <layer name="Layer 1" >
+                <angle>70.0</angle>
+                <material>HSB 37103-01</material>
+            </layer>
+            <layer name="Layer 2" >
+                <angle>90.0</angle>
+                <material>HSB 37103-01</material>
+                <criterion>de.elamx.laminate.addFailureCriteria.FMC</criterion>
+                <thickness>0.3</thickness>
+            </layer>
+            <layer name="Layer 3" >
+                <angle>10.0</angle>
+                <material>HSB 37103-01</material>
+            </layer>
+            <layer name="Layer 4" >
+                <angle>0.0</angle>
+                <material>HSB 37103-01</material>
+            </layer>
+            <loadcase name="Load Case A1">
+                <n_x>100.0</n_x>
+                <n_y>0.0</n_y>
+                <n_xy>10.0</n_xy>
+                <m_x>15.0</m_x>
+                <m_y>0.0</m_y>
+                <m_xy>0.0</m_xy>
+                <deltat>0.0</deltat>
+                <deltah>0.0</deltah>
+                <ul_factor>1.5</ul_factor>
+            </loadcase>
+            <calculation name="Calculation A1">
+                <loadcase>Load Case A1</loadcase>
+            </calculation>
+            <buckling name="Buckling A1">
+                <loadcase>Load Case A1</loadcase>
+                <length>500.0</length>
+                <width>400.0</width>
+                <bcx>1</bcx>
+                <bcy>0</bcy>
+                <m>6</m>
+                <n>10</n>
+            </buckling>
+            <lastplyfailure name="LastPlyFailure A1" degrade_all_on_fibre_failure="false">
+                <loadcase>Load Case A1</loadcase>
+                <degradationFactor>1.0E-6</degradationFactor>
+                <epsilon_crit>0.003</epsilon_crit>
+            </lastplyfailure>
+        </laminate>
+    </laminates>
+```
+
+###### Mandatory elements
+
+The definition of a material starts with
+
+```xml
+        <laminate name="LAMINATE_NAME" offset="0.0" symmetric="false" with_middle_layer="false" invert_z="false">
+```
+
+where `LAMINATE_NAME` is the name of the laminate. Furthermore, the following options have to be specific in the start tag:
+
+* `offset`: Floating point number defining the offset of the midsurface of the composite from $`z=0`$
+
+* `symmetric`: Boolean value (`true` or `false`) for specifying a symmetric laminate (see remark on [symmetry options](The-laminate-editor#3---symmetry-options))
+
+* `with_middle_layer`: Boolean value (`true` or `false`) for specifying a laminate with a center layer when mirrored by the `symmetric` option (see remark on [symmetry options](The-laminate-editor#3---symmetry-options))
+
+* `invert_z`: Boolean value (`true` or `false`) for specifying a laminate with the first layer at the most negative $z$-coordinate (see remark on [orientation of z-axis](The-laminate-editor#4---orientation-of-z-axis))
 
 ##### Failure criteria
 
