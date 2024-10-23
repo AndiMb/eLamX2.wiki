@@ -12,7 +12,7 @@ Generally, eLamX² is called in batch mode by executing the command
 
     $ELAMX_EXEC -J-Dnetbeans.logger.console=false --nosplash --nogui -J-Djava.awt.headless=true -i"INPUT.elamx" -o"OUTPUT.txt"
 
-where `INPUT.elamx` is the filename of a regular eLamX² file (ending' `*.elamx`) to be processed and `OUTPUT.txt` the filename of the output file to which the reults are written.
+where `INPUT.elamx` is the filename of a regular eLamX² file (ending `*.elamx`) to be processed and `OUTPUT.txt` the filename of the output file to which the reults are written.
 
 If the argument `-i` is omitted, the results are directly written to the standard output.
 
