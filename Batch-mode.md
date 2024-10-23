@@ -370,8 +370,6 @@ Furthermore, the layer thickness can be defined. In this case, the value overrid
 ###### Last ply failure analysis definition
 
 
-
-###### Laminate header
             
 ##### Failure criteria
 
