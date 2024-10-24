@@ -1135,7 +1135,7 @@ Using the option `-h"HDF5_OUTPUT.h5`, a binary HDF5-file is generated as a suppl
 
 For viwing HDF5 files, the free [[HDFView Software|https://www.hdfgroup.org/download-hdfview/]] provided by [[HDF Group|https://www.hdfgroup.org/]] is suggested. An online alternative is [[myHDF5|https://myhdf5.hdfgroup.org/]] maintained by the [[European Synchrotron Radiation Facility (ESRF)|https://www.esrf.fr/]].
 
-The HDF5-file created by eLamX² is generally organized as shown below. The references [#X] refer to [explanation](#explanation) X below the chart for details on the items.
+The HDF5-file created by eLamX² is generally organized as shown below. The references [#_X_] refer to [explanation](#explanation) _X_ below the chart for details on the items.
 
 ```
 HDF5_OUTPUT.h5
@@ -1387,7 +1387,7 @@ HDF5_OUTPUT.h5
 
 53. 
 
-54. 
+54. Timestamp of eLamX² execution generating this output file
 
 ## Running multiple instances in parallel
 
