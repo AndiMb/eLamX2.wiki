@@ -578,7 +578,7 @@ Furthermore, the following laminate information is given as a result from the [[
 
 * the stiffness matrix $`\mathbf{ABD}`$,
 
-* the flexibility matrix $`\mathbf{abd} = \left(\mathbf{ABD}\right^{-1}`$
+* the flexibility matrix $`\mathbf{abd} = \left(\mathbf{ABD}\right)^{-1}`$
 
 * and the effective stiffnesses (see [notes on engineering constants](Calculation-module#notes-on-the-engineering-constants).
 
