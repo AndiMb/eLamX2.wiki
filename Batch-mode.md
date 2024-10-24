@@ -1341,15 +1341,15 @@ HDF5_OUTPUT.h5
 
     * `exx`: Global strain $\varepsilon_{x}$,
 
-    * `eyy`: Global strain $\varepsilon_{x}$,
+    * `eyy`: Global strain $\varepsilon_{y}$,
 
-    * `gxy`: Global strain $\varepsilon_{x}$,
+    * `gxy`: Global strain $\gamma_{xy}$,
 
-    * `kxx`: Global curvature $\varepsilon_{x}$,
+    * `kxx`: Global curvature $\kappa_{x}$,
 
-    * `kxx`: Global curvature $\varepsilon_{x}$,
+    * `kxx`: Global curvature $\kappa_{y}$,
 
-    * `kxy`: Global curvature $\varepsilon_{x}$.
+    * `kxy`: Global curvature $\kappa_{xy}$.
 
 14. 
 
