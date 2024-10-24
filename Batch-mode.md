@@ -1131,6 +1131,10 @@ _______________________________________________________________________________
 
 ### HDF5 output
 
+Using the option `-h"HDF5_OUTPUT.h5`, a binary HDF5-file is generated as a supplementary output. The HDF5-file contains result values in machine precision of eLamX² and therefore is the suggested output for integrating eLamX² into workflows requiring high precision, e.g., optimization frameworks. Downside is a longer runtime of eLamX², therefore, it is suggested to active the HDF5 output only when necessary.
+
+For viwing HDF5 files, the free [[HDFView Software|https://www.hdfgroup.org/download-hdfview/]] provided by [[HDF Group|https://www.hdfgroup.org]] is suggested.
+
     $ELAMX_EXEC -J-Dnetbeans.logger.console=false --nosplash --nogui -J-Djava.awt.headless=true -i"INPUT.elamx" -o"OUTPUT.txt" -h"HDF5_OUTPUT.h5"
 
 ## Running multiple instances in parallel
