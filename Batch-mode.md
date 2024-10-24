@@ -1337,7 +1337,19 @@ HDF5_OUTPUT.h5
 
 12. Name of first calculation as defined in input
 
-13. 
+13. Global laminate strains, as explained in the [Classical Laminate Theory section](Classical-Laminate-Theory#constitutive-equation), organized columnwise:
+
+    * `exx`: Global strain $\varepsilon_{x}$,
+
+    * `eyy`: Global strain $\varepsilon_{x}$,
+
+    * `gxy`: Global strain $\varepsilon_{x}$,
+
+    * `kxx`: Global curvature $\varepsilon_{x}$,
+
+    * `kxx`: Global curvature $\varepsilon_{x}$,
+
+    * `kxy`: Global curvature $\varepsilon_{x}$.
 
 14. 
 
