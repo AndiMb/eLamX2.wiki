@@ -861,6 +861,273 @@ Local layer results :
                     lower -7.03758E+02  2.89188E+00 -6.21177E+00 -5.30947E-03  1.79590E-03 -1.35039E-03  1.42085E+00
 ```
 
+#### Stability module output
+
+For each [buckling analysis](#buckling-analysis-definition) defined, an output is given as shown in the example below.
+
+First, information on the buckling analysis are given:
+
+* `Laminat`: name of laminate
+
+* `D-matrix option`: Chosen option for $`\mathbf{D}`$-matrix (see remark in [stability module](Stability module#d-matrix-options))
+
+* `D-matrix used`: $`\mathbf{D}`$-matrix used for [[stability analysis|Stability analysis]]
+
+
+Next, the critical load is printed (see [stability analysis theory](Stability analysis#solving)):
+
+* `nx_crit`: critical load $n_{x}^{crit}$,
+
+* `ny_crit`: critical load $n_{y}^{crit}$,
+
+* `nxy_crit`: critical load $n_{xy}^{crit}$.
+
+Finally, the first 60 Eigenvalues are printed iin ascending order.
+
+```
+********************************************************************************
+************************************BUCKLING************************************
+**********************************Buckling A1***********************************
+********************************************************************************
+
+Laminat: Laminate HSB 37103-01 Buckling
+
+D-matrix option: Original D matrix
+D-matrix used:
+      1441.4         156.7          88.6
+       156.7        1280.2         268.7
+        88.6         268.7         197.3
+
+critical load
+  nx_crit  =  2.5329192594E+04
+  ny_crit  =  0.0000000000E+00
+  nxy_crit =  2.5329192594E+03
+
+Eigenvalues 1 to 60
+  Eigenv001 = -3.7695772433E-03
+  Eigenv002 = -5.5083320042E-03
+  Eigenv003 = -9.9596727147E-03
+  Eigenv004 = -1.0889378656E-02
+  Eigenv005 = -1.1834492522E-02
+  Eigenv006 = -1.4588056971E-02
+  Eigenv007 = -1.7665344311E-02
+  Eigenv008 = -1.9622773054E-02
+  Eigenv009 = -2.2202300521E-02
+  Eigenv010 = -2.2400354786E-02
+  Eigenv011 = -2.2852653290E-02
+  Eigenv012 = -2.8851052908E-02
+  Eigenv013 = -2.9363019151E-02
+  Eigenv014 = -2.9760119680E-02
+  Eigenv015 = -3.1085601463E-02
+  Eigenv016 = -3.2181787009E-02
+  Eigenv017 = -3.8332234038E-02
+  Eigenv018 = -3.8628725255E-02
+  Eigenv019 = -4.2157185416E-02
+  Eigenv020 = -4.7017589059E-02
+  Eigenv021 = -5.2633486856E-02
+  Eigenv022 = -6.0133363541E-02
+  Eigenv023 = -6.1654136179E-02
+  Eigenv024 = -7.6073712421E-02
+  Eigenv025 = -8.6683573150E-02
+  Eigenv026 = -8.9863217580E-02
+  Eigenv027 = -9.9491397273E-02
+  Eigenv028 = -1.0566134515E-01
+  Eigenv029 = -1.1745180392E-01
+  Eigenv030 = -1.3206890540E-01
+  Eigenv031 = -1.3458415647E-01
+  Eigenv032 = -1.5940288292E-01
+  Eigenv033 = -1.8160558583E-01
+  Eigenv034 = -1.9938071223E-01
+  Eigenv035 = -2.1149069607E-01
+  Eigenv036 = -2.3067786253E-01
+  Eigenv037 = -2.5150037653E-01
+  Eigenv038 = -2.9085107188E-01
+  Eigenv039 = -3.1240048614E-01
+  Eigenv040 = -3.5751405370E-01
+  Eigenv041 = -3.7363329675E-01
+  Eigenv042 = -3.8557284707E-01
+  Eigenv043 = -4.2086560433E-01
+  Eigenv044 = -4.5715407844E-01
+  Eigenv045 = -4.8036784559E-01
+  Eigenv046 = -5.5145562951E-01
+  Eigenv047 = -6.3051207777E-01
+  Eigenv048 = -7.2729221943E-01
+  Eigenv049 = -8.6144142344E-01
+  Eigenv050 = -9.6273365930E-01
+  Eigenv051 = -1.0116729355E+00
+  Eigenv052 = -1.2864252206E+00
+  Eigenv053 = -1.6011671269E+00
+  Eigenv054 = -2.1401351746E+00
+  Eigenv055 = -2.9457339664E+00
+  Eigenv056 = -3.1620515858E+00
+  Eigenv057 = -7.6590790225E+00
+  Eigenv058 = -1.2491439810E+01
+  Eigenv059 =  2.5329192594E+02
+  Eigenv060 =  2.5504749778E+02
+```
+
+#### Last ply failure module output
+
+For each [last ply failure analysis](#last-ply_failure-analysis-definition) defined, an output is given as shown in the example below.
+
+First, the input values are summarized:
+
+* mechanical loads,
+
+* `jA`: ultimate load factor $`j_{A}`$,
+
+* `degFac`: degradation factor,
+
+* `epsAllow`: maximum allowable strain $`\varepsilon_{Allow}`$,
+
+* `degAllOnFibreFailure`: flag, if all stiffness properties are degraded on fiber failure (`true`) or only in fiber direction (`false`).
+
+Next, the final reserve factors are given under the section heading `Reserve factors`.
+
+Finally, the results of each iteration are summarized:
+
+* `Layer of failure`: Number of layer with failure
+* `RF Iteration`: Reserve factor of iteration
+* `Failure Type`: Code of failure type in iteration (1 - fiber failure, 2 - inter-fiber failure)
+* `Failure Type Short`: Verbosed code of failure type in iteration (FF - fiber failure, IFF - inter-fiber failure)
+* Tabular summary of layer-wise iteration results
+    * `zmi`: $z$-coordinate of the midsurface of the layer,
+    * `s11`: local layerwise longitudinal stress $`\sigma_{11}`$,
+    * `s22`: local layerwise transverse stress $`\sigma_{22}`$,
+    * `s12`: local layerwise shear stress $`\tau_{12}`$,
+    * `e11`: local layerwise longitudinal strain $`\varepsilon_{11}`$,
+    * `e22`: local layerwise transverse stress $`\varepsilon_{22}`$,
+    * `e12`: local layerwise shear strain $`\gamma_{12}`$,
+    * `RF`: layerwise reserve factor according to the failure criterion defined,
+    * `FF`: flag, if fiber failure occured (true) or not (false),
+    * `FF`: flag, if inter-fiber failure occured (true) or not (false).
+    
+```
+********************************************************************************
+********************************LAST PLY FAILURE********************************
+*******************************LastPlyFailure A1********************************
+********************************************************************************
+
+Mechanical loads :
+
+  nxx  = 1.0000000000E+02 
+  nyy  = 0.0000000000E+00 
+  nxy  = 1.0000000000E+01 
+  mxx  = 1.5000000000E+01 
+  myy  = 0.0000000000E+00 
+  mxy  = 0.0000000000E+00 
+
+Additional Input :
+
+  jA                   = 1.5000000000E+00 
+  degFac               = 1.0000000000E-06 
+  epsAllow             = 3.0000000000E-03 
+  degAllOnFibreFailure = false
+
+Reserve Factors :
+
+  RF_epsilon           = -
+  RF_epsilon at iter.  = -
+  RF_FF                = 2.9969455260E-01 
+  RF_FF at iteration   = 2
+  RF_IFF               = 1.0481777545E+00 
+  RF_IFF at iteration  = 0
+  EF_LPF               = 6.9878516968E-01 
+  EF_LPF at iteration  = 0
+  FLAG_FF_before_IFF   = false
+
+**********************************Iteration 0***********************************
+
+Local layer results :
+
+Layer of Failure:   1
+RF Iteration:        1.04818E+00
+Failure Type:       2
+Failure Type Short: IFF
+  No.      zmi                 s11          s22          s12          e11          e22          e12          RF       FF    IFF
+    1   2.75000E-01 upper  1.46425E+02  2.42239E+02 -8.55953E+01  5.92303E-04  2.57382E-02 -1.86077E-02  6.98785E-01 false  true
+                    lower  1.30463E+02  1.90633E+02 -6.49725E+01  5.80900E-04  2.02229E-02 -1.41244E-02  8.91677E-01 false  true
+    2   6.25000E-02 upper -1.62802E+02  2.05728E+02  8.30620E+00 -1.66093E-03  2.24648E-02  1.80570E-03  8.71399E-01 false false
+                    lower  4.91248E+01  6.89951E+01  7.16378E+00  2.24613E-04  7.31518E-03  1.55734E-03  2.58771E+00 false false
+    3  -1.50000E-01 upper  9.13867E+02  2.44871E+01 -1.78873E+01  6.83505E-03  7.04741E-04 -3.88854E-03  1.63044E+00 false false
+                    lower  1.03964E+02  1.37456E+01 -6.27281E+00  7.54448E-04  1.25866E-03 -1.36365E-03  1.02864E+01 false false
+    4  -2.75000E-01 upper  1.36459E+02  1.20731E+01 -6.68778E+00  1.00285E-03  1.01026E-03 -1.45387E-03  9.40972E+00 false false
+                    lower -7.03758E+02  2.89188E+00 -6.21177E+00 -5.30947E-03  1.79590E-03 -1.35039E-03  1.42085E+00 false false
+
+**********************************Iteration 1***********************************
+
+Local layer results :
+
+Layer of Failure:   2
+RF Iteration:        7.57232E-01
+Failure Type:       2
+Failure Type Short: IFF
+  No.      zmi                 s11          s22          s12          e11          e22          e12          RF       FF    IFF
+    1   2.75000E-01 upper  1.53967E+02  4.22359E-04 -1.37153E-04  1.16027E-03  4.50901E-02 -2.98159E-02  9.74232E+00 false  true
+                    lower  1.18554E+02  3.31693E-04 -1.02909E-04  8.93397E-04  3.54158E-02 -2.23715E-02  1.26525E+01 false  true
+    2   6.25000E-02 upper -2.00350E+02  3.54746E+02  2.32438E+01 -2.25832E-03  3.85675E-02  5.05299E-03  5.04822E-01 false  true
+                    lower  5.90613E+01  1.15068E+02  1.94434E+01  2.02279E-04  1.22482E-02  4.22683E-03  1.53934E+00 false  true
+    3  -1.50000E-01 upper  1.49278E+03  4.12746E+01 -3.72226E+01  1.11622E-02  1.28834E-03 -8.09187E-03  9.94586E-01 false false
+                    lower  8.71857E+01  1.93170E+01 -1.68683E+01  6.16254E-04  1.89313E-03 -3.66702E-03  6.51042E+00 false false
+    4  -2.75000E-01 upper  1.74256E+02  1.48355E+01 -1.78599E+01  1.28185E-03  1.22753E-03 -3.88259E-03  6.10697E+00 false false
+                    lower -1.28634E+03 -4.29123E+00 -1.62764E+01 -9.68452E-03  2.25278E-03 -3.53835E-03  7.77297E-01 false false
+
+**********************************Iteration 2***********************************
+
+Local layer results :
+
+Layer of Failure:   4
+RF Iteration:        2.99695E-01
+Failure Type:       1
+Failure Type Short: FF
+  No.      zmi                 s11          s22          s12          e11          e22          e12          RF       FF    IFF
+    1   2.75000E-01 upper  8.47652E+01  1.31662E-03 -2.27759E-04  6.38771E-04  1.41393E-01 -4.95128E-02  1.76959E+01 false  true
+                    lower -1.89274E+02  1.03982E-03 -1.60651E-04 -1.42633E-03  1.12208E-01 -3.49241E-02  5.28334E+00 false  true
+    2   6.25000E-02 upper  8.51916E+01  1.02597E-03  2.12931E-04  6.41984E-04  1.10140E-01  4.62894E-02  1.76074E+01 false  true
+                    lower -8.95722E+01  3.37302E-04  1.43861E-04 -6.74999E-04  3.64580E-02  3.12742E-02  1.11642E+01 false  true
+    3  -1.50000E-01 upper  4.01685E+03  1.32697E+02 -1.93606E+02  2.99901E-02  5.79290E-03 -4.20884E-02  3.56037E-01 false false
+                    lower  1.77803E+02  3.38541E+01 -1.19125E+02  1.26846E-03  3.26506E-03 -2.58967E-02  1.20286E+00 false false
+    4  -2.75000E-01 upper  7.65005E+02  3.63105E+00 -1.15082E+02  5.75726E-03 -1.22374E-03 -2.50178E-02  1.19861E+00  true false
+                    lower -3.33293E+03 -8.18870E+01 -8.63026E+01 -2.49435E-02 -1.77248E-03 -1.87614E-02  2.99695E-01  true false
+
+**********************************Iteration 3***********************************
+
+Local layer results :
+
+Layer of Failure:   3
+RF Iteration:        9.02625E-02
+Failure Type:       1
+Failure Type Short: FF
+  No.      zmi                 s11          s22          s12          e11          e22          e12          RF       FF    IFF
+    1   2.75000E-01 upper  1.40091E+02  7.12815E-03 -1.29541E-03  1.05568E-03  7.66173E-01 -2.81610E-01  1.07073E+01 false  true
+                    lower -2.21490E+02  5.34492E-03 -9.41550E-04 -1.66911E-03  5.75190E-01 -2.04685E-01  4.51489E+00 false  true
+    2   6.25000E-02 upper  3.46813E+00  5.33357E-03  9.84400E-04  2.61239E-05  5.73494E-01  2.14000E-01  4.32510E+02 false  true
+                    lower -3.98830E+00  1.01039E-03  2.99019E-04 -3.00571E-05  1.08652E-01  6.50042E-02  2.50733E+02 false  true
+    3  -1.50000E-01 upper  1.26148E+04  3.81123E+02 -4.51975E+02  9.42584E-02  1.43635E-02 -9.82554E-02  1.16203E-01  true false
+                    lower -1.10765E+04 -2.37035E+02  1.21063E+02 -8.29697E-02 -2.11610E-03  2.63181E-02  9.02625E-02  true false
+    4  -2.75000E-01 upper  2.73977E-05  4.03971E-02 -1.34440E+01 -8.50323E-02 -5.34659E-05 -2.92262E-03  1.11523E+01  true false
+                    lower  4.31724E-05  1.32246E-01  2.72131E+02 -2.78717E-01 -7.68747E-05  5.91590E-02  5.51164E-01  true false
+
+**********************************Iteration 4***********************************
+
+Local layer results :
+
+Layer of Failure:   3
+RF Iteration:        1.75091E-02
+Failure Type:       2
+Failure Type Short: IFF
+  No.      zmi                 s11          s22          s12          e11          e22          e12          RF       FF    IFF
+    1   2.75000E-01 upper  2.24871E+04  2.72183E-01 -5.24793E-02  1.69457E-01  2.92195E+01 -1.14085E+01  6.67050E-02 false  true
+                    lower -1.80568E+04  1.94555E-01 -3.41712E-02 -1.36072E-01  2.09580E+01 -7.42851E+00  5.53809E-02 false  true
+    2   6.25000E-02 upper -7.43252E+03  1.94019E-01  3.61949E-02 -5.60104E-02  2.08780E+01  7.86845E+00  1.34544E-01 false  true
+                    lower  6.24680E+03  2.11264E-03  1.33958E-02  4.70746E-02  2.13985E-01  2.91214E+00  2.40123E-01 false  true
+    3  -1.50000E-01 upper -2.60755E-01 -7.94276E-01 -1.28506E+04 -2.89053E-01  5.50113E-01 -2.79360E+00  1.16727E-02  true  true
+                    lower  1.01599E-02  3.96277E+00  9.68974E+03 -8.28497E+00 -2.10114E-02  2.10647E+00  1.54793E-02  true  true
+    4  -2.75000E-01 upper -4.24712E-02  3.82742E+00 -3.89624E+03 -8.39601E+00  9.00267E-02 -8.47009E-01  3.84930E-02  true false
+                    lower -6.26231E-02  7.83597E+00  5.60336E+03 -1.70060E+01  1.32979E-01  1.21812E+00  2.67640E-02  true false
+
+_______________________________________________________________________________
+```
 
 ### HDF5 output
 
