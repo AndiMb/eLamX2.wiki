@@ -564,8 +564,8 @@ eLamX 2 - Module Calculation
 Version: eLamX 3.0.0-beta (Build {0})
 
 Technische Universitaet Dresden
-Lehrstuhl fuer Luftfahrzeugtechnik
-http://tu-dresden.de/mw/ilr/lft
+Professur fuer Luftfahrzeugtechnik
+https://tu-dresden.de/mw/ilr/lft
 
 Timestamp: Thu Oct 24 12:25:22 CEST 2024
 ```
@@ -890,7 +890,7 @@ Finally, the first 60 Eigenvalues are printed in ascending order.
 **********************************Buckling A1***********************************
 ********************************************************************************
 
-Laminat: Laminate HSB 37103-01 Buckling
+Laminate: Laminate HSB 37103-01 Buckling
 
 D-matrix option: Original D matrix
 D-matrix used:
