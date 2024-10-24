@@ -797,7 +797,7 @@ First, the specified mechanical and hygrothermal loads are given.
 
 As results, the global strains ae followed by the local layer results. With reference to the [Classical Laminate Theory section](Classical-Laminate-Theory#layerwise-strains-and-stresses), the columns of the local layer results are:
 
-* `zmi`: $z$-coordinate of the midsurface of the layer,
+* `zmi`: z-coordinate of the midsurface of the layer,
 * `s11`: local layerwise longitudinal stress $`\sigma_{11}`$,
 * `s22`: local layerwise transverse stress $`\sigma_{22}`$,
 * `s12`: local layerwise shear stress $`\tau_{12}`$,
@@ -869,7 +869,7 @@ First, information on the buckling analysis are given:
 
 * `Laminat`: name of laminate
 
-* `D-matrix option`: Chosen option for $`\mathbf{D}`$-matrix (see remark in [stability module](Stability module#d-matrix-options))
+* `D-matrix option`: Chosen option for $`\mathbf{D}`$-matrix (see remark in [stability module](Stability-module#d-matrix-options))
 
 * `D-matrix used`: $`\mathbf{D}`$-matrix used for [[stability analysis|Stability analysis]]
 
