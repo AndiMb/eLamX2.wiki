@@ -1287,7 +1287,7 @@ HDF5_OUTPUT.h5
 
 2. Input file used to generate the output
 
-    * Attributes
+    * _Attributes_
     
         1. `absolute path`: Absolute path of input file
         
@@ -1299,7 +1299,7 @@ HDF5_OUTPUT.h5
 
 4. Name of first laminate as defined in input
 
-    * Attributes
+    * _Attributes_
     
         1. `symmetric`: Flag, if laminate is symmtric (true) or not (false)
         
@@ -1315,7 +1315,7 @@ HDF5_OUTPUT.h5
 
 8. $`\mathbf{D}`$-matrix used for stability analysis
 
-    * Attributes
+    * _Attributes_
     
         1. `D matrix option`: Chosen option for $`\mathbf{D}`$-matrix (see remark in [stability module](Stability-module#d-matrix-options))
 
@@ -1329,7 +1329,7 @@ HDF5_OUTPUT.h5
 
 10. Eigenvalues given in ascending order
 
-    * Attributes
+    * _Attributes_
     
         1. `number of eigenvalues`: Number of eigenvalues given as result
 
