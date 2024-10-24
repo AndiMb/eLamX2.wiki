@@ -1133,10 +1133,152 @@ _______________________________________________________________________________
 
 Using the option `-h"HDF5_OUTPUT.h5`, a binary HDF5-file is generated as a supplementary output. The HDF5-file contains result values in machine precision of eLamX² and therefore is the suggested output for integrating eLamX² into workflows requiring high precision, e.g., optimization frameworks. Downside is a longer runtime of eLamX², therefore, it is suggested to active the HDF5 output only when necessary.
 
-For viwing HDF5 files, the free [[HDFView Software|https://www.hdfgroup.org/download-hdfview/]] provided by [[HDF Group|https://www.hdfgroup.org]] is suggested.
+For viwing HDF5 files, the free [[HDFView Software|https://www.hdfgroup.org/download-hdfview/]] provided by [[HDF Group|https://www.hdfgroup.org/]] is suggested. An online alternative is [[myHDF5|https://myhdf5.hdfgroup.org/]] maintained by the [[European Synchrotron Radiation Facility (ESRF)|https://www.esrf.fr/]].
 
-    $ELAMX_EXEC -J-Dnetbeans.logger.console=false --nosplash --nogui -J-Djava.awt.headless=true -i"INPUT.elamx" -o"OUTPUT.txt" -h"HDF5_OUTPUT.h5"
+The HDF5-file created by eLamX² is generally organized as shown below:
 
+```
+HDF5_OUTPUT.h5
+  |
+  +--- elamx version
+  |
+  +--- input file
+  |
+  +--+ laminates
+  |  |
+  |  +--+ LAMINATE_1
+  |  |  |
+  |  |  +--- ABD-Matrix
+  |  |  |
+  |  |  +--+ buckling
+  |  |  |  |
+  |  |  |  +--+ BUCKLING_1
+  |  |  |  |  |
+  |  |  |  |  +--- D matrix used
+  |  |  |  |  |
+  |  |  |  |  +--- critical load
+  |  |  |  |  |
+  |  |  |  |  +--- eigenvalues
+  |  |  |  |
+  |  |  |  +--+ BUCKLING_2
+  |  |  |  |  |
+  |  |  |  :  :
+  |  |  |  :  :
+  |  |  |
+  |  |  +--+ calculation
+  |  |  |  |
+  |  |  |  +--+ CALCULATION_1
+  |  |  |  |  |
+  |  |  |  |  +--- global strains
+  |  |  |  |  |
+  |  |  |  |  +--- hygrothermal loads
+  |  |  |  |  |
+  |  |  |  |  +--+ local layer results
+  |  |  |  |  |  |
+  |  |  |  |  |  +--- lower
+  |  |  |  |  |  |
+  |  |  |  |  |  +--- upper
+  |  |  |  |  |
+  |  |  |  |  +--- mechanical loads
+  |  |  |  |
+  |  |  |  +--+ CALCULATION_2
+  |  |  |  |  |
+  |  |  |  :  :
+  |  |  |  :  :
+  |  |  |  |
+  |  |  |  +--- min RF
+  |  |  |
+  |  |  +--+ effective stiffness
+  |  |  |  |
+  |  |  |  +--+ with poisson effect
+  |  |  |  |  |
+  |  |  |  |  +--- flexural
+  |  |  |  |  |
+  |  |  |  |  +--- membrane
+  |  |  |  |
+  |  |  |  +--+ without poisson effect
+  |  |  |     |
+  |  |  |     +--- flexural
+  |  |  |     |
+  |  |  |     +--- membrane
+  |  |  |
+  |  |  +--+ last ply failure
+  |  |  |  |
+  |  |  |  +--+ LAST_PLY_FAILURE_1
+  |  |  |  |  |
+  |  |  |  |  +--+ RF results
+  |  |  |  |  |  |
+  |  |  |  |  |  +--- FF before IFF
+  |  |  |  |  |  |
+  |  |  |  |  |  +--- RF first FF
+  |  |  |  |  |  |
+  |  |  |  |  |  +--- RF first IFF
+  |  |  |  |  |  |
+  |  |  |  |  |  +--- exceedance factor
+  |  |  |  |  |
+  |  |  |  |  +--+ input
+  |  |  |  |  |  |
+  |  |  |  |  |  +--- degradationfactor
+  |  |  |  |  |  |
+  |  |  |  |  |  +--- degradeAllOnFibreFailure
+  |  |  |  |  |  |
+  |  |  |  |  |  +--- epsilonAllow
+  |  |  |  |  |  |
+  |  |  |  |  |  +--- loads
+  |  |  |  |  |
+  |  |  |  |  +--+ iterations
+  |  |  |  |     |
+  |  |  |  |     +--+ iteration 0
+  |  |  |  |     |  |
+  |  |  |  |     |  +--- iteration results
+  |  |  |  |     |  |
+  |  |  |  |     |  +--+ local layer results
+  |  |  |  |     |     |
+  |  |  |  |     |     +--- lower
+  |  |  |  |     |     |
+  |  |  |  |     |     +--- upper
+  |  |  |  |     |
+  |  |  |  |     +--+ iteration 1
+  |  |  |  |     |  |
+  |  |  |  |     :  :
+  |  |  |  |     :  :
+  |  |  |  |
+  |  |  |  +--+ LAST_PLY_FAILURE_2
+  |  |  |  |  |
+  |  |  |  :  :
+  |  |  |  :  :
+  |  |  |
+  |  |  +--+ layup
+  |  |     |
+  |  |     +--- angles
+  |  |     |
+  |  |     +--- criteria
+  |  |     |
+  |  |     +--- materials
+  |  |     |
+  |  |     +--- names
+  |  |     |
+  |  |     +--- thicknesses
+  |  |
+  |  +--+ LAMINATE_2           
+  |  |  |
+  |  :  :
+  |  :  :
+  |
+  +--+ materials
+  |  |
+  |  +--+ MATERIAL_1
+  |  |  |
+  |  |  +--- properties
+  |  |
+  |  +--+ MATERIAL_2
+  |  |  |
+  |  :  :
+  |  :  :
+  |
+  +--- timestamp
+```
+                 
 ## Running multiple instances in parallel
 
 Multiple instances of eLamX² can be run parallel in batch mode when an application data directory is uniquely specified for each instance. This can be done by adding the option `--userdir`. With `$ELAMX_APP_DATA_1` and `$ELAMX_APP_DATA_2` defining two unique application data directories, two instances could be run for example as:
