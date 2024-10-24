@@ -191,31 +191,31 @@ where `MAT_NAME` must be replaced by the name of the material. As `MAT_NAME` is 
 
 It is followed by the elements defining the material properties. In the following explanation `????` shall be replaced by the respective value (floating point number), as exemplified above.
 
-* `<Epar>????</Epar>`: Stiffness of the layer in fiber direction
+* `<Epar>????</Epar>`: Stiffness of the layer in fiber direction (floating point number)
 
-* `<Enor>????</Enor>`: Stiffness of the layer orthogonal to the fiber direction
+* `<Enor>????</Enor>`: Stiffness of the layer orthogonal to the fiber direction (floating point number)
 
-* `<nue12>????</nue12>`: Poisson's ratio
+* `<nue12>????</nue12>`: Poisson's ratio (floating point number)
 
-* `<G>????</G>`: Shear modulus of the layer
+* `<G>????</G>`: Shear modulus of the layer (floating point number)
 
-* `<G13>????</G13>`: Shear modulus 13 of the layer (_currently not used_)
+* `<G13>????</G13>`: Shear modulus 13 of the layer (floating point number - _currently not used_)
 
-* `<G23>????</G23>`: Shear modulus 23 of the layer (_currently not used_)
+* `<G23>????</G23>`: Shear modulus 23 of the layer (floating point number - _currently not used_)
 
-* `<rho>????</rho>`: Density of the material
+* `<rho>????</rho>`: Density of the material (floating point number)
 
-* `<RParTen>????</RParTen>`: Longitudinal tensile strength
+* `<RParTen>????</RParTen>`: Longitudinal tensile strength (floating point number)
 
-* `<RParCom>????</RParCom>`: Longitudinal compressive strength
+* `<RParCom>????</RParCom>`: Longitudinal compressive strength (floating point number)
 
-* `<RNorTen>????</RNorTen>`: Transverse tensile strength
+* `<RNorTen>????</RNorTen>`: Transverse tensile strength (floating point number)
 
-* `<RNorCom>????</RNorCom>`: Transverse compressive strength
+* `<RNorCom>????</RNorCom>`: Transverse compressive strength (floating point number)
 
-* `<RShear>????</RShear>`: Shear strength
+* `<RShear>????</RShear>`: Shear strength (floating point number)
 
-* `<nue12>????</nue12>`: Poisson's ratio
+* `<nue12>????</nue12>`: Poisson's ratio (floating point number)
 
 ###### Optional elements
 
@@ -239,17 +239,17 @@ As another option, a _buckling_ block
 
 can be specified. In this case, a copy of the material is created internally which is then used for buckling calculations of laminates using this material. In the _buckling_ block the following material properties can be defined which then override the original value of the material for buckling calculations (see example above):
 
-* `<Epar>????</Epar>`: Stiffness of the layer in fiber direction
+* `<Epar>????</Epar>`: Stiffness of the layer in fiber direction (floating point number)
 
-* `<Enor>????</Enor>`: Stiffness of the layer orthogonal to the fiber direction
+* `<Enor>????</Enor>`: Stiffness of the layer orthogonal to the fiber direction (floating point number)
 
-* `<nue12>????</nue12>`: Poisson's ratio
+* `<nue12>????</nue12>`: Poisson's ratio (floating point number)
 
-* `<G>????</G>`: Shear modulus of the layer
+* `<G>????</G>`: Shear modulus of the layer (floating point number)
 
-* `<G13>????</G13>`: Shear modulus 13 of the layer (_currently not used_)
+* `<G13>????</G13>`: Shear modulus 13 of the layer (floating point number - _currently not used_)
 
-* `<G23>????</G23>`: Shear modulus 23 of the layer (_currently not used_)
+* `<G23>????</G23>`: Shear modulus 23 of the layer (floating point number - _currently not used_)
 
 Material properties which are not specified in the _buckling_ block are copied from the original material's definition.
 
@@ -344,7 +344,7 @@ where `LAYER_NAME` is the name of the layer.
 
 Mandatory elements of each layer are:
 
-* `<angle>????</angle>`: Floating point number defining the layer angle in degree
+* `<angle>????</angle>`: Layer angle in degree (floating point number)
 
 * `<material>????</material>`: String value representing the name of the layer material, as specified in the [materials block](#materials-block)
 
@@ -354,7 +354,7 @@ Optionally, a failure criterion can be defined for the layer. In this case, the 
 
 where `CRITERION_ID` shall be replaced by one of the criterion identifiers explained in the section [failure criteria](#failure-criteria). Depending on the failure criteria chosen, additional failure criterion specific values have to be defined. Those are explained in the respective [failure criteria section](#failure-criteria).
 
-Furthermore, the layer thickness can be defined. In this case, the value overrides an eventual thickness of the material definition. The thickness is defined by
+Furthermore, the layer thickness can be defined. In this case, the value overrides an eventual thickness of the material definition. The thickness (floating point number) is defined by
 
     <thickness>????</thickness>
 
@@ -373,23 +373,23 @@ where `LOAD_CASE_NAME` has to be a unique name of the load case as it is used as
 
 Mandatory elements of each layer are (refers to [load definition of constitutive equation](Classical-Laminate-Theory#constitutive-equation)):
 
-* `<n_x>????</n_x>`: Section force $`n_{x}`$
+* `<n_x>????</n_x>`: Section force $`n_{x}`$ (floating point number)
 
-* `<n_y>????</n_y>`: Section force $`n_{y}`$
+* `<n_y>????</n_y>`: Section force $`n_{y}`$ (floating point number)
 
-* `<n_xy>????</n_xy>`: Section force $`n_{xy}`$
+* `<n_xy>????</n_xy>`: Section force $`n_{xy}`$ (floating point number)
 
-* `<m_x>????</m_x>`: Section moment $`m_{x}`$
+* `<m_x>????</m_x>`: Section moment $`m_{x}`$ (floating point number)
 
-* `<m_y>????</m_y>`: Section moment $`m_{y}`$
+* `<m_y>????</m_y>`: Section moment $`m_{y}`$ (floating point number)
 
-* `<m_xy>????</m_xy>`: Section moment $`m_{xy}`$
+* `<m_xy>????</m_xy>`: Section moment $`m_{xy}`$ (floating point number)
 
-* `<deltat>????</deltat>`: Temperature difference $`\Delta T`$
+* `<deltat>????</deltat>`: Temperature difference $`\Delta T`$ (floating point number)
 
-* `<deltah>????</deltah>`: Relative moisture difference $`\Delta c`$
+* `<deltah>????</deltah>`: Relative moisture difference $`\Delta c`$ (floating point number)
 
-As an optional entry an ultimate load factor can be defined by
+As an optional entry an ultimate load factor (floating point number) can be defined by
 
     <ul_factor>????</ul_factor>
 
@@ -502,9 +502,9 @@ Furthermore, the following elements define the last ply failure analysis:
 
 *Additional values*:
 
-* $`\mu_{\perp\parallel}`$: `<FMC.muesp>????</FMC.muesp>`
+* $`\mu_{\perp\parallel}`$: `<FMC.muesp>????</FMC.muesp>` (floating point number)
 
-* $`m`$: `<FMC.m>????</FMC.m>`
+* $`m`$: `<FMC.m>????</FMC.m>` (floating point number)
 
 ###### Puck
 
@@ -514,13 +514,13 @@ Furthermore, the following elements define the last ply failure analysis:
 
 *Additional values*:
 
-* $`\lambda_{min}`$: `<Puck.lambda_min>????</Puck.lambda_min>`
+* $`\lambda_{min}`$: `<Puck.lambda_min>????</Puck.lambda_min>` (floating point number)
 
-* $`a_{0}`$: `<Puck.a0>????</Puck.a0>`
+* $`a_{0}`$: `<Puck.a0>????</Puck.a0>` (floating point number)
 
-* $`p_{\perp\parallel c}`$: `<Puck.pspd>????</Puck.pspd>`
+* $`p_{\perp\parallel c}`$: `<Puck.pspd>????</Puck.pspd>` (floating point number)
 
-* $`p_{\perp\parallel t}`$: `<Puck.pspz>????</Puck.pspz>`
+* $`p_{\perp\parallel t}`$: `<Puck.pspz>????</Puck.pspz>` (floating point number)
 
 ###### TsaiWu
 
