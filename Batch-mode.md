@@ -580,7 +580,7 @@ Furthermore, the following laminate information is given as a result from the [[
 
 * the flexibility matrix $`\mathbf{abd} = \left(\mathbf{ABD}\right)^{-1}`$
 
-* and the effective stiffnesses (see [notes on engineering constants](Calculation-module#notes-on-the-engineering-constants).
+* and the effective stiffnesses (see [notes on engineering constants](Calculation-module#notes-on-the-engineering-constants)).
 
 ```
 ********************************************************************************
@@ -788,6 +788,79 @@ Effective Stiffness :
   vxy  = 0.03248       0.10371       -             -         
   vyx  = 0.09108       0.12198       -             -
 ```
+
+#### Calculation module output
+
+For each [calculation](#calculation-definition) defined, an output is given as shown in the example below.
+
+First, the specified mechanical and hygrothermal loads are given.
+
+As results, the global strains ae followed by the local layer results. With reference to the [Classical Laminate Theory section](Classical-Laminate-Theory#layerwise-strains-and-stresses), the columns of the local layer results are:
+
+* `zmi`: $z$-coordinate of the midsurface of the layer,
+* `s11`: local layerwise longitudinal stress $`\sigma_{11}`$,
+* `s22`: local layerwise transverse stress $`\sigma_{22}`$,
+* `s12`: local layerwise shear stress $`\tau_{12}`$,
+* `e11`: local layerwise longitudinal strain $`\varepsilon_{11}`$,
+* `e22`: local layerwise transverse stress $`\varepsilon_{22}`$,
+* `e12`: local layerwise shear strain $`\gamma_{12}`$,
+* `RF`: layerwise reserve factor according to the failure criterion defined.
+
+```
+********************************************************************************
+************************CLASSICAL LAMINATED PLATE THEORY************************
+*********************************Calculation A1*********************************
+********************************************************************************
+
+Mechanical loads :
+
+  nxx  = 1.0000000000E+02 
+  nyy  = 0.0000000000E+00 
+  nxy  = 1.0000000000E+01 
+  mxx  = 1.5000000000E+01 
+  myy  = 0.0000000000E+00 
+  mxy  = 0.0000000000E+00 
+
+_______________________________________________________________________________
+
+Hygrothermal loads :
+
+nxx,th = 0.0000000000E+00 
+nyy,th = 0.0000000000E+00 
+nxy,th = 0.0000000000E+00 
+mxx,th = 0.0000000000E+00 
+myy,th = 0.0000000000E+00 
+mxy,th = 0.0000000000E+00 
+
+deltaT = 0.0000000000E+00 
+deltac = 0.0000000000E+00  %
+
+_______________________________________________________________________________
+
+Global strains :
+
+  exx  = 1.1733803650E-02 
+  eyy  = -3.2533719604E-04
+  gxy  = -1.6297801778E-03
+  kxx  = 5.0498602535E-02 
+  kyy  = -6.2851448215E-03
+  kxy  = -8.2783563266E-04
+
+_______________________________________________________________________________
+
+Local layer results :
+
+  No.      zmi                 s11          s22          s12          e11          e22          e12          RF
+    1   2.75000E-01 upper  1.46425E+02  2.42239E+02 -8.55953E+01  5.92303E-04  2.57382E-02 -1.86077E-02  6.98785E-01
+                    lower  1.30463E+02  1.90633E+02 -6.49725E+01  5.80900E-04  2.02229E-02 -1.41244E-02  8.91677E-01
+    2   6.25000E-02 upper -1.62802E+02  2.05728E+02  8.30620E+00 -1.66093E-03  2.24648E-02  1.80570E-03  8.71399E-01
+                    lower  4.91248E+01  6.89951E+01  7.16378E+00  2.24613E-04  7.31518E-03  1.55734E-03  2.58771E+00
+    3  -1.50000E-01 upper  9.13867E+02  2.44871E+01 -1.78873E+01  6.83505E-03  7.04741E-04 -3.88854E-03  1.63044E+00
+                    lower  1.03964E+02  1.37456E+01 -6.27281E+00  7.54448E-04  1.25866E-03 -1.36365E-03  1.02864E+01
+    4  -2.75000E-01 upper  1.36459E+02  1.20731E+01 -6.68778E+00  1.00285E-03  1.01026E-03 -1.45387E-03  9.40972E+00
+                    lower -7.03758E+02  2.89188E+00 -6.21177E+00 -5.30947E-03  1.79590E-03 -1.35039E-03  1.42085E+00
+```
+
 
 ### HDF5 output
 
