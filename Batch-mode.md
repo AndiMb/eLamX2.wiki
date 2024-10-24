@@ -1297,17 +1297,39 @@ HDF5_OUTPUT.h5
 
 4. Name of first laminate as defined in input
 
+    * Attributes
+    
+        1. `symmetric`: Flag, if laminate is symmtric (true) or not (false)
+        
+        2. `total number of layers`: Total number of layers
+
+        3. `total thickness`: Total thickness of laminate
+
 5. $`\mathbf{ABD}`$-matrix of laminate
 
 6. Group of buckling analysis results
 
 7. Name of first buckling analysis as defined in input
 
-8. 
+8. $`\mathbf{D}`$-matrix used for stability analysis
 
-9. 
+    * Attributes
+    
+        1. `D matrix option`: Chosen option for $`\mathbf{D}`$-matrix (see remark in [stability module](Stability-module#d-matrix-options))
 
-10. 
+9. Critical load given by following columns (see [stability analysis theory](Stability-analysis#solving)):
+
+    * `nx_crit`: critical load $n_{x}^{crit}$,
+
+    * `ny_crit`: critical load $n_{y}^{crit}$,
+
+    * `nxy_crit`: critical load $n_{xy}^{crit}$.
+
+10. Eigenvalues given in ascending order
+
+    * Attributes
+    
+        1. `number of eigenvalues`: Number of eigenvalues given as result
 
 11. Group of calculation module results
 
