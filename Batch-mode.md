@@ -534,7 +534,11 @@ Furthermore, the following elements define the last ply failure analysis:
 
 #### Loading in GUI
 
+The reduced input file can be loaded in the GUI mode of eLamX² via the toolbar: _File_ - _Reduced input_.
 
+[[images/open_reduced_input_file_dialogue.png|Open reduced input file dialogue]]
+
+By that, the input can be viewed and executed in GUI mode which is useful for checking the input defined.
 
 ## Output
 
