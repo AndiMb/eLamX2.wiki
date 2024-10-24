@@ -1135,108 +1135,108 @@ Using the option `-h"HDF5_OUTPUT.h5`, a binary HDF5-file is generated as a suppl
 
 For viwing HDF5 files, the free [[HDFView Software|https://www.hdfgroup.org/download-hdfview/]] provided by [[HDF Group|https://www.hdfgroup.org/]] is suggested. An online alternative is [[myHDF5|https://myhdf5.hdfgroup.org/]] maintained by the [[European Synchrotron Radiation Facility (ESRF)|https://www.esrf.fr/]].
 
-The HDF5-file created by eLamX² is generally organized as shown below:
+The HDF5-file created by eLamX² is generally organized as shown below. The references [#X] refer to [explanation](#explanation) X below the chart for details on the items.
 
 ```
 HDF5_OUTPUT.h5
   |
-  +--- elamx version
+  +--- elamx version [#1]
   |
-  +--- input file
+  +--- input file [#2]
   |
-  +--+ laminates
+  +--+ laminates [#3]
   |  |
-  |  +--+ LAMINATE_1
+  |  +--+ LAMINATE_1 [#4]
   |  |  |
-  |  |  +--- ABD-Matrix
+  |  |  +--- ABD-Matrix [#5]
   |  |  |
-  |  |  +--+ buckling
+  |  |  +--+ buckling [#6]
   |  |  |  |
-  |  |  |  +--+ BUCKLING_1
+  |  |  |  +--+ BUCKLING_1 [#7]
   |  |  |  |  |
-  |  |  |  |  +--- D matrix used
+  |  |  |  |  +--- D matrix used [#8]
   |  |  |  |  |
-  |  |  |  |  +--- critical load
+  |  |  |  |  +--- critical load [#9]
   |  |  |  |  |
-  |  |  |  |  +--- eigenvalues
+  |  |  |  |  +--- eigenvalues [#10]
   |  |  |  |
   |  |  |  +--+ BUCKLING_2
   |  |  |  |  |
   |  |  |  :  :
   |  |  |  :  :
   |  |  |
-  |  |  +--+ calculation
+  |  |  +--+ calculation [#11]
   |  |  |  |
-  |  |  |  +--+ CALCULATION_1
+  |  |  |  +--+ CALCULATION_1 [#12]
   |  |  |  |  |
-  |  |  |  |  +--- global strains
+  |  |  |  |  +--- global strains [#13]
   |  |  |  |  |
-  |  |  |  |  +--- hygrothermal loads
+  |  |  |  |  +--- hygrothermal loads [#14]
   |  |  |  |  |
-  |  |  |  |  +--+ local layer results
+  |  |  |  |  +--+ local layer results [#15]
   |  |  |  |  |  |
-  |  |  |  |  |  +--- lower
+  |  |  |  |  |  +--- lower [#16]
   |  |  |  |  |  |
-  |  |  |  |  |  +--- upper
+  |  |  |  |  |  +--- upper [#17]
   |  |  |  |  |
-  |  |  |  |  +--- mechanical loads
+  |  |  |  |  +--- mechanical loads [#18]
   |  |  |  |
   |  |  |  +--+ CALCULATION_2
   |  |  |  |  |
   |  |  |  :  :
   |  |  |  :  :
   |  |  |  |
-  |  |  |  +--- min RF
+  |  |  |  +--- min RF [#19]
   |  |  |
-  |  |  +--+ effective stiffness
+  |  |  +--+ effective stiffness [#20]
   |  |  |  |
-  |  |  |  +--+ with poisson effect
+  |  |  |  +--+ with poisson effect [#21]
   |  |  |  |  |
-  |  |  |  |  +--- flexural
+  |  |  |  |  +--- flexural [#22]
   |  |  |  |  |
-  |  |  |  |  +--- membrane
+  |  |  |  |  +--- membrane [#23]
   |  |  |  |
-  |  |  |  +--+ without poisson effect
+  |  |  |  +--+ without poisson effect [#24]
   |  |  |     |
-  |  |  |     +--- flexural
+  |  |  |     +--- flexural [#25]
   |  |  |     |
-  |  |  |     +--- membrane
+  |  |  |     +--- membrane [#26]
   |  |  |
-  |  |  +--+ last ply failure
+  |  |  +--+ last ply failure [#27]
   |  |  |  |
-  |  |  |  +--+ LAST_PLY_FAILURE_1
+  |  |  |  +--+ LAST_PLY_FAILURE_1 [#28]
   |  |  |  |  |
-  |  |  |  |  +--+ RF results
+  |  |  |  |  +--+ RF results [#29]
   |  |  |  |  |  |
-  |  |  |  |  |  +--- FF before IFF
+  |  |  |  |  |  +--- FF before IFF [#30]
   |  |  |  |  |  |
-  |  |  |  |  |  +--- RF first FF
+  |  |  |  |  |  +--- RF first FF [#31]
   |  |  |  |  |  |
-  |  |  |  |  |  +--- RF first IFF
+  |  |  |  |  |  +--- RF first IFF [#32]
   |  |  |  |  |  |
-  |  |  |  |  |  +--- exceedance factor
+  |  |  |  |  |  +--- exceedance factor [#33]
   |  |  |  |  |
-  |  |  |  |  +--+ input
+  |  |  |  |  +--+ input [#34]
   |  |  |  |  |  |
-  |  |  |  |  |  +--- degradationfactor
+  |  |  |  |  |  +--- degradationfactor [#35]
   |  |  |  |  |  |
-  |  |  |  |  |  +--- degradeAllOnFibreFailure
+  |  |  |  |  |  +--- degradeAllOnFibreFailure [#36]
   |  |  |  |  |  |
-  |  |  |  |  |  +--- epsilonAllow
+  |  |  |  |  |  +--- epsilonAllow [#37]
   |  |  |  |  |  |
-  |  |  |  |  |  +--- loads
+  |  |  |  |  |  +--- loads [#38]
   |  |  |  |  |
-  |  |  |  |  +--+ iterations
+  |  |  |  |  +--+ iterations [#39]
   |  |  |  |     |
-  |  |  |  |     +--+ iteration 0
+  |  |  |  |     +--+ iteration 0 [#40]
   |  |  |  |     |  |
-  |  |  |  |     |  +--- iteration results
+  |  |  |  |     |  +--- iteration results [#41]
   |  |  |  |     |  |
-  |  |  |  |     |  +--+ local layer results
+  |  |  |  |     |  +--+ local layer results [#42]
   |  |  |  |     |     |
-  |  |  |  |     |     +--- lower
+  |  |  |  |     |     +--- lower [#43]
   |  |  |  |     |     |
-  |  |  |  |     |     +--- upper
+  |  |  |  |     |     +--- upper [#44]
   |  |  |  |     |
   |  |  |  |     +--+ iteration 1
   |  |  |  |     |  |
@@ -1248,37 +1248,147 @@ HDF5_OUTPUT.h5
   |  |  |  :  :
   |  |  |  :  :
   |  |  |
-  |  |  +--+ layup
+  |  |  +--+ layup [#45]
   |  |     |
-  |  |     +--- angles
+  |  |     +--- angles [#46]
   |  |     |
-  |  |     +--- criteria
+  |  |     +--- criteria [#47]
   |  |     |
-  |  |     +--- materials
+  |  |     +--- materials [#48]
   |  |     |
-  |  |     +--- names
+  |  |     +--- names [#49]
   |  |     |
-  |  |     +--- thicknesses
+  |  |     +--- thicknesses [#50]
   |  |
-  |  +--+ LAMINATE_2           
+  |  +--+ LAMINATE_2
   |  |  |
   |  :  :
   |  :  :
   |
-  +--+ materials
+  +--+ materials [#51]
   |  |
-  |  +--+ MATERIAL_1
+  |  +--+ MATERIAL_1 [#52]
   |  |  |
-  |  |  +--- properties
+  |  |  +--- properties [#53]
   |  |
   |  +--+ MATERIAL_2
   |  |  |
   |  :  :
   |  :  :
   |
-  +--- timestamp
+  +--- timestamp [#54]
 ```
-                 
+
+#### Explanations
+
+1. Version of eLamX²
+
+2. Input file used to generate the output
+
+3. Group of laminates
+
+4. Name of first laminate as defined in input
+
+5. $`\mathbf{ABD}`$-matrix of laminate
+
+6. 
+
+7. 
+
+8. 
+
+9. 
+
+10. 
+
+11. Group of calculation module results
+
+12. Name of first calculation as defined in input
+
+13. 
+
+14. 
+
+15. 
+
+16. 
+
+17. 
+
+18. 
+
+19. 
+
+20. 
+
+21. 
+
+22. 
+
+23. 
+
+24. 
+
+25. 
+
+26. 
+
+27. 
+
+28. 
+
+29. 
+
+30. 
+
+31. 
+
+32. 
+
+33. 
+
+34. 
+
+35. 
+
+36. 
+
+37. 
+
+38. 
+
+39. 
+
+40. 
+
+41. 
+
+42. 
+
+43. 
+
+44. 
+
+45. 
+
+46. 
+
+47. 
+
+48. 
+
+49. 
+
+50. 
+
+51. 
+
+52. 
+
+53. 
+
+54. 
+
 ## Running multiple instances in parallel
 
 Multiple instances of eLamX² can be run parallel in batch mode when an application data directory is uniquely specified for each instance. This can be done by adding the option `--userdir`. With `$ELAMX_APP_DATA_1` and `$ELAMX_APP_DATA_2` defining two unique application data directories, two instances could be run for example as:
