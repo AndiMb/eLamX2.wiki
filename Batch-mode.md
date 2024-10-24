@@ -397,11 +397,98 @@ which is used in the last ply failure analysis.
 
 ###### Calculation definition
 
+The definition of a calculation using the [[calculation module|Calculation module]] is specified by
 
+```xml
+            <calculation name="CALCULATION_NAME">
+        ...
+            </calculation>
+```
+
+where `CALCULATION_NAME` is an arbitrary name of the calculation.
+
+The load is specified by a [loadcase](#load-case-defintion), which has to be defined before, by referring its name:
+
+```xml
+                <loadcase>LOAD_CASE_NAME</loadcase>
+```
+
+###### Buckling analysis definition
+
+The definition of a buckling analysis using the [[stability module|Stability module]] is specified by
+
+```xml
+            <buckling name="BUCKLING_NAME">
+        ...
+            </buckling>
+```
+
+where `BUCKLING_NAME` is an arbitrary name of the buckling analysis.
+
+The load is specified by a [loadcase](#load-case-defintion), which has to be defined before, by referring to its name:
+
+```xml
+                <loadcase>LOAD_CASE_NAME</loadcase>
+```
+
+Mandatory elements of defining the buckling analysis are:
+
+* `<length>????</length>`: Length of the plate (floating point number)
+
+* `<width>????</width>`: Width of the plate (floating point number)
+
+* `<bcx>????</bcx>`: Boundary condition at edges $x = x_{min}$, $x = x_{max}$ (integer, see remark below)
+
+* `<bcy>????</bcy>`: Boundary condition at edges $y = y_{min}$, $y = y_{max}$ (integer, see remark below)
+
+* `<m>????</m>`: Number of terms in $x$-direction (integer $\leq$ 20)
+
+* `<n>????</n>`: Number of terms in $y$-direction (integer $\leq$ 20)
+
+The boundary conditions specified by `bcx` and `bcy` are coded as:
+
+* `0`: SS (simply supported - simply supported)
+* `1`: CC (clamped - clamped)
+* `2`: CF (clamped - free)
+* `3`: CF (free - free)
+* `4`: CF (simply supported - clamped)
+* `5`: CF (simply supported - free)
 
 ###### Last ply failure analysis definition
 
+The definition of a last ply failure analysis using the [[module for last ply failure analysis|Module for last ply failure analysis]] is specified by
 
+```xml
+            <lastplyfailure name="LAST_PLY_FAILURE_ANALYSIS_NAME" degrade_all_on_fibre_failure="false">
+        ...
+            </lastplyfailure>
+```
+
+
+
+            <lastplyfailure name="LastPlyFailure A1" degrade_all_on_fibre_failure="false">
+                <loadcase>Load Case A1</loadcase>
+                <degradationFactor>1.0E-6</degradationFactor>
+                <epsilon_crit>0.003</epsilon_crit>
+            </lastplyfailure>
+
+where `LAST_PLY_FAILURE_ANALYSIS_NAME` is an arbitrary name of the last ply failure analysis. Furthermore, the following option has to be specific in the start tag:
+
+* `degrade_all_on_fibre_failure`: Boolean value (`true` or `false`) specifiying if all stiffness values are reduced in case of a fiber failure
+
+The load is specified by a [loadcase](#load-case-defintion), which has to be defined before, by referring to its name:
+
+```xml
+                <loadcase>LOAD_CASE_NAME</loadcase>
+```
+
+If an ultimate load factor is specified in the [loadcase](#load-case-defintion), it is used as the load factor $`j_{A}`$ in the last ply failure analysis. Otherwise, $`j_{A} = 1.0`$ is assumed.
+
+Furthermore, the following elements define the last ply failure analysis:
+
+* `<degradationFactor>????</degradationFactor>`: Degradation factor (floating point number)
+
+* `<epsilon_crit>????</epsilon_crit>`: Maximum strain allowable $`\varepsilon_{Allow}`$ (floating point number)
             
 ##### Failure criteria
 
@@ -444,6 +531,10 @@ which is used in the last ply failure analysis.
 *Additional values*:
 
 * $`F_{12}^{\star}`$: `<Tsai_Wu.f12star>????</Tsai_Wu.f12star>`
+
+#### Loading in GUI
+
+
 
 ## Output
 
