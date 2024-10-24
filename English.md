@@ -40,6 +40,8 @@
 
 [[Module for exporting laminates for FEM programs]]
 
+[[Module for last ply failure analysis]]
+
 [[Batch mode]]
 
 [[Tutorial videos]]
