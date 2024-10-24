@@ -991,7 +991,7 @@ Finally, the results of each iteration are summarized:
 * `Failure Type`: Code of failure type in iteration (1 - fiber failure, 2 - inter-fiber failure)
 * `Failure Type Short`: Verbosed code of failure type in iteration (FF - fiber failure, IFF - inter-fiber failure)
 * Tabular summary of layer-wise iteration results
-    * `zmi`: $z$-coordinate of the midsurface of the layer,
+    * `zmi`: z-coordinate of the midsurface of the layer,
     * `s11`: local layerwise longitudinal stress $`\sigma_{11}`$,
     * `s22`: local layerwise transverse stress $`\sigma_{22}`$,
     * `s12`: local layerwise shear stress $`\tau_{12}`$,
@@ -1000,7 +1000,7 @@ Finally, the results of each iteration are summarized:
     * `e12`: local layerwise shear strain $`\gamma_{12}`$,
     * `RF`: layerwise reserve factor according to the failure criterion defined,
     * `FF`: flag, if fiber failure occured (true) or not (false),
-    * `FF`: flag, if inter-fiber failure occured (true) or not (false).
+    * `IFF`: flag, if inter-fiber failure occured (true) or not (false).
     
 ```
 ********************************************************************************
