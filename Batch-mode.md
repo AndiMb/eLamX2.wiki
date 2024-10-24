@@ -542,6 +542,12 @@ By that, the input can be viewed and executed in GUI mode which is useful for ch
 
 ## Output
 
+In batch mode, two output options exist:
+
+* Regular output: output as an ASCII file with limited precision
+
+* HDF5 output: output as a binary file in [[HDF5|https://www.hdfgroup.org/solutions/hdf5/]] format with machine precision
+
 ### Regular output
 
 ### HDF5 output
