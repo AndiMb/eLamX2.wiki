@@ -882,7 +882,7 @@ Next, the critical load is printed (see [stability analysis theory](Stability-an
 
 * `nxy_crit`: critical load $n_{xy}^{crit}$.
 
-Finally, the first 60 Eigenvalues are printed iin ascending order.
+Finally, the first 60 Eigenvalues are printed in ascending order.
 
 ```
 ********************************************************************************
