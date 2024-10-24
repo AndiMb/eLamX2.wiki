@@ -544,11 +544,250 @@ By that, the input can be viewed and executed in GUI mode which is useful for ch
 
 In batch mode, two output options exist:
 
-* Regular output: output as an ASCII file with limited precision
+* [Regular output](#regular-output): output as an ASCII file with limited precision
 
-* HDF5 output: output as a binary file in [[HDF5|https://www.hdfgroup.org/solutions/hdf5/]] format with machine precision
+* [HDF5 output](#hdf5-output): output as a binary file in [[HDF5|https://www.hdfgroup.org/solutions/hdf5/]] format with machine precision
 
 ### Regular output
+
+As detailed in the [general usage section](#general-usage), the standard output is written to a file provided by the option `-o"FILENAME"`, otherwise it is written to standard output.
+
+The output format is explained sectionwise in the following.
+
+#### Header
+
+As shown below, the first part of the output contains a header including the version number of eLamX² as well as a timestamp of its execution.
+
+```
+eLamX 2 - Module Calculation
+
+Version: eLamX 3.0.0-beta (Build {0})
+
+Technische Universitaet Dresden
+Lehrstuhl fuer Luftfahrzeugtechnik
+http://tu-dresden.de/mw/ilr/lft
+
+Timestamp: Thu Oct 24 12:25:22 CEST 2024
+```
+
+#### Laminate information
+
+After the header, a laminate information section follows. As shown in the example below, it first summarizes the material and laminate data defined in the input.
+
+Furthermore, the following laminate information is given as a result from the [[Classical Laminate Theory]]:
+
+* the stiffness matrix $`\mathbf{ABD}`$,
+
+* the flexibility matrix $`\mathbf{abd} = \left(\mathbf{ABD}\right^{-1}`$
+
+* and the effective stiffnesses (see [notes on engineering constants](Calculation-module#notes-on-the-engineering-constants).
+
+```
+********************************************************************************
+******************************LAMINATE INFORMATION******************************
+*****************************Laminate HSB 37103-01******************************
+********************************************************************************
+Selected Lay-up :
+Lay-up is not symmetric
+Total number of layers = 4
+Total thickness        = 0.675
+Layer   name                          thickness           angle
+                                      (nominal)           (deg)
+         ---top---
+   1 :  Layer 1                       0.12500              70.0
+   2 :  Layer 2                       0.30000              90.0
+   3 :  Layer 3                       0.12500              10.0
+   4 :  Layer 4                       0.12500               0.0
+         ---bottom---
+
+_______________________________________________________________________________
+
+Material data :
+Layer 1 : 
+  E11      = 132700.0        E22      = 9300.0    
+  v12      = 0.28000         v21      = 0.01962   
+  G12      = 4600.0          rho      = 0.00000   
+  a11      = 0.0000E+00      a22      = 0.0000E+00
+  b11      = 0.0000E+00      b22      = 0.0000E+00
+  S11T     = 1500.0          S22T     = 180.0     
+  S11C     = 1000.0          S22C     = 240.0     
+  S12      = 150.0           Crit.    = FMC                           
+  alpha (Autodesk Helius Hashin) = 1.00000   
+  G1c(LS-DYNA Daimler-Camanho) = 0.28000   
+  lambda_min (Puck)          = 0.50000   
+  F12_stern (TsaiWu)         = -0.50000  
+  alpha_0 (LaRC03 ANSYS)     = 53.00000  
+  p_spd (Puck)               = 0.30000   
+  beta (Chang-Chang MAT054 LS-DYNA) = 0.00000   
+  F12_stern (ZTL)            = -0.50000  
+  G1c(LaRC03 ANSYS)          = 0.28000   
+  R_mt (Rotem)               = 50.00000  
+  F12_stern (Tsai-Wu Autodesk Helius) = -0.50000  
+  eps_x (MaxStrain)          = 0.00300   
+  eps_y (MaxStrain)          = 0.00300   
+  F12_stern (Tsai-Wu Abaqus) = -0.50000  
+  beta (TsaiWu MAT055 LS-DYNA) = 0.00000   
+  R_mc (Rotem)               = 50.00000  
+  gamma_xy (MaxStrain)       = 0.00600   
+  G2c(LS-DYNA Daimler-Camanho) = 0.79000   
+  mue_sp (FMC)               = 0.15000   
+  sigma_biax (Tsai-Wu Autodesk Helius) = 0.00000   
+  G2c(LaRC03 ANSYS)          = 0.79000   
+  Global (MaxStrain)         = 0.30000   
+  p_spz (Puck)               = 0.35000   
+  E_m (Rotem)                = 4500.00000
+  alpha_0 (Daimler-Pinho)    = 53.00000  
+  m (FMC)                    = 3.10000   
+  a0 (Puck)                  = 0.50000   
+  R23(Helius Hashin)         = 150.00000 
+  sigma_biax (TsaiWu Abaqus) = 0.00000   
+Layer 2 : 
+  E11      = 132700.0        E22      = 9300.0    
+  v12      = 0.28000         v21      = 0.01962   
+  G12      = 4600.0          rho      = 0.00000   
+  a11      = 0.0000E+00      a22      = 0.0000E+00
+  b11      = 0.0000E+00      b22      = 0.0000E+00
+  S11T     = 1500.0          S22T     = 180.0     
+  S11C     = 1000.0          S22C     = 240.0     
+  S12      = 150.0           Crit.    = FMC                           
+  alpha (Autodesk Helius Hashin) = 1.00000   
+  G1c(LS-DYNA Daimler-Camanho) = 0.28000   
+  lambda_min (Puck)          = 0.50000   
+  F12_stern (TsaiWu)         = -0.50000  
+  alpha_0 (LaRC03 ANSYS)     = 53.00000  
+  p_spd (Puck)               = 0.30000   
+  beta (Chang-Chang MAT054 LS-DYNA) = 0.00000   
+  F12_stern (ZTL)            = -0.50000  
+  G1c(LaRC03 ANSYS)          = 0.28000   
+  R_mt (Rotem)               = 50.00000  
+  F12_stern (Tsai-Wu Autodesk Helius) = -0.50000  
+  eps_x (MaxStrain)          = 0.00300   
+  eps_y (MaxStrain)          = 0.00300   
+  F12_stern (Tsai-Wu Abaqus) = -0.50000  
+  beta (TsaiWu MAT055 LS-DYNA) = 0.00000   
+  R_mc (Rotem)               = 50.00000  
+  gamma_xy (MaxStrain)       = 0.00600   
+  G2c(LS-DYNA Daimler-Camanho) = 0.79000   
+  mue_sp (FMC)               = 0.15000   
+  sigma_biax (Tsai-Wu Autodesk Helius) = 0.00000   
+  G2c(LaRC03 ANSYS)          = 0.79000   
+  Global (MaxStrain)         = 0.30000   
+  p_spz (Puck)               = 0.35000   
+  E_m (Rotem)                = 4500.00000
+  alpha_0 (Daimler-Pinho)    = 53.00000  
+  m (FMC)                    = 3.10000   
+  a0 (Puck)                  = 0.50000   
+  R23(Helius Hashin)         = 150.00000 
+  sigma_biax (TsaiWu Abaqus) = 0.00000   
+Layer 3 : 
+  E11      = 132700.0        E22      = 9300.0    
+  v12      = 0.28000         v21      = 0.01962   
+  G12      = 4600.0          rho      = 0.00000   
+  a11      = 0.0000E+00      a22      = 0.0000E+00
+  b11      = 0.0000E+00      b22      = 0.0000E+00
+  S11T     = 1500.0          S22T     = 180.0     
+  S11C     = 1000.0          S22C     = 240.0     
+  S12      = 150.0           Crit.    = FMC                           
+  alpha (Autodesk Helius Hashin) = 1.00000   
+  G1c(LS-DYNA Daimler-Camanho) = 0.28000   
+  lambda_min (Puck)          = 0.50000   
+  F12_stern (TsaiWu)         = -0.50000  
+  alpha_0 (LaRC03 ANSYS)     = 53.00000  
+  p_spd (Puck)               = 0.30000   
+  beta (Chang-Chang MAT054 LS-DYNA) = 0.00000   
+  F12_stern (ZTL)            = -0.50000  
+  G1c(LaRC03 ANSYS)          = 0.28000   
+  R_mt (Rotem)               = 50.00000  
+  F12_stern (Tsai-Wu Autodesk Helius) = -0.50000  
+  eps_x (MaxStrain)          = 0.00300   
+  eps_y (MaxStrain)          = 0.00300   
+  F12_stern (Tsai-Wu Abaqus) = -0.50000  
+  beta (TsaiWu MAT055 LS-DYNA) = 0.00000   
+  R_mc (Rotem)               = 50.00000  
+  gamma_xy (MaxStrain)       = 0.00600   
+  G2c(LS-DYNA Daimler-Camanho) = 0.79000   
+  mue_sp (FMC)               = 0.15000   
+  sigma_biax (Tsai-Wu Autodesk Helius) = 0.00000   
+  G2c(LaRC03 ANSYS)          = 0.79000   
+  Global (MaxStrain)         = 0.30000   
+  p_spz (Puck)               = 0.35000   
+  E_m (Rotem)                = 4500.00000
+  alpha_0 (Daimler-Pinho)    = 53.00000  
+  m (FMC)                    = 3.10000   
+  a0 (Puck)                  = 0.50000   
+  R23(Helius Hashin)         = 150.00000 
+  sigma_biax (TsaiWu Abaqus) = 0.00000   
+Layer 4 : 
+  E11      = 132700.0        E22      = 9300.0    
+  v12      = 0.28000         v21      = 0.01962   
+  G12      = 4600.0          rho      = 0.00000   
+  a11      = 0.0000E+00      a22      = 0.0000E+00
+  b11      = 0.0000E+00      b22      = 0.0000E+00
+  S11T     = 1500.0          S22T     = 180.0     
+  S11C     = 1000.0          S22C     = 240.0     
+  S12      = 150.0           Crit.    = FMC                           
+  alpha (Autodesk Helius Hashin) = 1.00000   
+  G1c(LS-DYNA Daimler-Camanho) = 0.28000   
+  lambda_min (Puck)          = 0.50000   
+  F12_stern (TsaiWu)         = -0.50000  
+  alpha_0 (LaRC03 ANSYS)     = 53.00000  
+  p_spd (Puck)               = 0.30000   
+  beta (Chang-Chang MAT054 LS-DYNA) = 0.00000   
+  F12_stern (ZTL)            = -0.50000  
+  G1c(LaRC03 ANSYS)          = 0.28000   
+  R_mt (Rotem)               = 50.00000  
+  F12_stern (Tsai-Wu Autodesk Helius) = -0.50000  
+  eps_x (MaxStrain)          = 0.00300   
+  eps_y (MaxStrain)          = 0.00300   
+  F12_stern (Tsai-Wu Abaqus) = -0.50000  
+  beta (TsaiWu MAT055 LS-DYNA) = 0.00000   
+  R_mc (Rotem)               = 50.00000  
+  gamma_xy (MaxStrain)       = 0.00600   
+  G2c(LS-DYNA Daimler-Camanho) = 0.79000   
+  mue_sp (FMC)               = 0.15000   
+  sigma_biax (Tsai-Wu Autodesk Helius) = 0.00000   
+  G2c(LaRC03 ANSYS)          = 0.79000   
+  Global (MaxStrain)         = 0.30000   
+  p_spz (Puck)               = 0.35000   
+  E_m (Rotem)                = 4500.00000
+  alpha_0 (Daimler-Pinho)    = 53.00000  
+  m (FMC)                    = 3.10000   
+  a0 (Puck)                  = 0.50000   
+  R23(Helius Hashin)         = 150.00000 
+  sigma_biax (TsaiWu Abaqus) = 0.00000   
+
+_______________________________________________________________________________
+
+ABD-Matrix (Stiffness matrix):
+     36705.3        3741.4        3181.9       -6380.5         357.7        -197.2
+      3741.4       55726.3        4455.4         357.7        5665.0        1170.2
+      3181.9        4455.4        5079.0        -197.2        1170.2         357.7
+     -6380.5         357.7        -197.2        1801.7         195.8         110.7
+       357.7        5665.0        1170.2         195.8        1600.3         335.9
+      -197.2        1170.2         357.7         110.7         335.9         246.6
+
+_______________________________________________________________________________
+
+abd-Matrix (Flexiblity matrix):
+   7.9017654757E-05    -2.5664997320E-06    -3.2968059879E-05     2.7744791821E-04    -2.5379124533E-05     3.3152809839E-05
+  -2.5664997320E-06     2.8179049633E-05    -6.7498232452E-07    -4.1291599729E-06    -9.8413636681E-05     1.0996153412E-06
+  -3.2968059879E-05    -6.7498232452E-07     2.5972656157E-04    -6.2015987038E-05    -1.3230247211E-04    -1.9188561712E-04
+   2.7744791821E-04    -4.1291599729E-06    -6.2015987038E-05     1.5582647056E-03    -1.6161384314E-04    -1.4828402970E-04
+  -2.5379124533E-05    -9.8413636681E-05    -1.3230247211E-04    -1.6161384314E-04     1.3249345540E-03    -1.0932705560E-03
+   3.3152809839E-05     1.0996153412E-06    -1.9188561712E-04    -1.4828402970E-04    -1.0932705560E-03     5.9102575527E-03
+
+_______________________________________________________________________________
+
+Effective Stiffness :
+
+          with Poisson effect        without Poisson effect
+         Membrane      Flexural      Membrane      Flexural
+  Exx  = 18748.7       25039.7       54378.3       70300.5   
+  Eyy  = 52573.9       29449.3       82557.5       62439.7   
+  Gxy  = 5704.0        6601.8        7524.4        9622.1    
+  vxy  = 0.03248       0.10371       -             -         
+  vyx  = 0.09108       0.12198       -             -
+```
 
 ### HDF5 output
 
