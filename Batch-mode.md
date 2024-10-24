@@ -874,7 +874,7 @@ First, information on the buckling analysis are given:
 * `D-matrix used`: $`\mathbf{D}`$-matrix used for [[stability analysis|Stability analysis]]
 
 
-Next, the critical load is printed (see [stability analysis theory](Stability analysis#solving)):
+Next, the critical load is printed (see [stability analysis theory](Stability-analysis#solving)):
 
 * `nx_crit`: critical load $n_{x}^{crit}$,
 
