@@ -1285,15 +1285,23 @@ HDF5_OUTPUT.h5
 
 2. Input file used to generate the output
 
+    * Attributes
+    
+        1. `absolute path`: Absolute path of input file
+        
+        2. `filename`: Filename of input file
+
+        3. `md5 checksum`: MDF5 checksum of input file generated when read by eLamX²
+
 3. Group of laminates
 
 4. Name of first laminate as defined in input
 
 5. $`\mathbf{ABD}`$-matrix of laminate
 
-6. 
+6. Group of buckling analysis results
 
-7. 
+7. Name of first buckling analysis as defined in input
 
 8. 
 
