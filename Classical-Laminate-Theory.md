@@ -4,8 +4,8 @@ eLamX² is primarily based on the Classical Laminate Theory in order to evaluate
 
 A laminate with $N$ layers is considered. Each layer $i = 1, 2, \ldots, N$ is defined the following stiffness properties
 
-* layer stiffness in fiber direction $E_{\perp,i}$,
-* layer stiffness orthogonal to fiber direction $E_{\parallel,i}$,
+* layer stiffness in fiber direction $E_{\parallel,i}$,
+* layer stiffness orthogonal to fiber direction $E_{\perp,i}$,
 * Poisson’s ratio $\nu_{\parallel \perp,i}$,
 * layer shear modulus $G_{\parallel \perp,i}$,
 
