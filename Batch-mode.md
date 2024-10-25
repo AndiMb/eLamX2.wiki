@@ -1351,17 +1351,81 @@ HDF5_OUTPUT.h5
 
     * `kxy`: Global curvature $\kappa_{xy}$.
 
-14. 
+14. Hygothermal loads (see [Classical Laminate Theory section](Classical-Laminate-Theory#constitutive-equation), organized columnwise:
 
-15. 
+    * `nxx`: Hygrothermal section force $`n_{x,hygrotherm}`$
 
-16. 
+    * `nyy`: Hygrothermal section force $`n_{y,hygrotherm}`$
 
-17. 
+    * `nxy`: Hygrothermal section force $`n_{xy,hygrotherm}`$
 
-18. 
+    * `mxx`: Hygrothermal section moment $`m_{x,hygrotherm}`$
 
-19. 
+    * `myy`: Hygrothermal section moment $`m_{y,hygrotherm}`$
+
+    * `mxy`: Hygrothermal section moment $`m_{xy,hygrotherm}`$
+
+    * `deltaT`: Temperature difference $`\Delta T`$
+
+    * `deltac`: Relative moisture difference $`\Delta c`$
+
+15. Group of local layer results
+
+16. Local stresses, strains and reserve factors on the lower side of each layer (rowwise), organized columnwise as:
+    
+    * `s11`: local layerwise longitudinal stress $`\sigma_{11}`$,
+    
+    * `s22`: local layerwise transverse stress $`\sigma_{22}`$,
+    
+    * `s12`: local layerwise shear stress $`\tau_{12}`$,
+    
+    * `e11`: local layerwise longitudinal strain $`\varepsilon_{11}`$,
+    
+    * `e22`: local layerwise transverse stress $`\varepsilon_{22}`$,
+    
+    * `e12`: local layerwise shear strain $`\gamma_{12}`$,
+    
+    * `RF`: layerwise reserve factor according to the failure criterion defined.
+
+17. Local stresses, strains and reserve factors on the upper side of each layer (rowwise), organized columnwise as:
+    
+    * `s11`: local layerwise longitudinal stress $`\sigma_{11}`$,
+    
+    * `s22`: local layerwise transverse stress $`\sigma_{22}`$,
+    
+    * `s12`: local layerwise shear stress $`\tau_{12}`$,
+    
+    * `e11`: local layerwise longitudinal strain $`\varepsilon_{11}`$,
+    
+    * `e22`: local layerwise transverse stress $`\varepsilon_{22}`$,
+    
+    * `e12`: local layerwise shear strain $`\gamma_{12}`$,
+    
+    * `RF`: layerwise reserve factor according to the failure criterion defined.
+
+18. Mechanical loads (see [Classical Laminate Theory section](Classical-Laminate-Theory#constitutive-equation), organized columnwise:
+
+    * `nxx`: Section force $`n_{x}`$
+
+    * `nyy`: Section force $`n_{y}`$
+
+    * `nxy`: Section force $`n_{xy}`$
+
+    * `mxx`: Section moment $`m_{x}`$
+
+    * `myy`: Section moment $`m_{y}`$
+
+    * `mxy`: Section moment $`m_{xy}`$
+
+19. Information on mimimum total reserve factor over all CLT calculations of the laminate, organized columnwise:
+
+    * `RF`: Value of minimum total reserve factor
+
+    * `calculation`: Name of calculation with minimum total reserve factor
+
+    * `layer`: Number of layer with minimum total reserve factor
+
+    * `position`: Position of minimum total reserve factor on layer (possible values: upper/lower)
 
 20. 
 
