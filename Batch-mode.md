@@ -1473,19 +1473,31 @@ HDF5_OUTPUT.h5
 
     * `Gxy`: Engineering constant $`G_{xy}`$ without Poisson effect
 
-27. 
+27. Group of last ply failure analysis results
 
-28. 
+28. Name of first last ply failure analysis as defined in input
 
-29. 
+29. Results of total reserve factors
 
-30. 
+30. Flag if fiber failure occurde before inter-fiber failure (boolean value: false/true)
 
-31. 
+31. Information on reserve factor of first fiber failure, organized columnwise:
 
-32. 
+    * `RF`: Value of reserve factor of first fiber failure
 
-33. 
+    * `iteration`: Number of iteration in which first fiber failure occured
+
+32. Information on reserve factor of first inter-fiber failure, organized columnwise:
+
+    * `RF`: Value of reserve factor of first inter-fiber failure
+
+    * `iteration`: Number of iteration in which first inter-fiber failure occured
+
+33. Information on exceedance factor, organized columnwise:
+
+    * `RF`: Value of exceedance factor
+
+    * `iteration`: Number of iteration in which exceedance factor was set
 
 34. 
 
