@@ -1427,19 +1427,51 @@ HDF5_OUTPUT.h5
 
     * `position`: Position of minimum total reserve factor on layer (possible values: upper/lower)
 
-20. 
+20. Group of effective stiffnesses (see [notes on engineering constants](Calculation-module#notes-on-the-engineering-constants)).
 
-21. 
+21. Effective stiffnesses with Poisson effect
 
-22. 
+22. Flexural effective stiffnesses with Poisson effect, organized columnwise:
 
-23. 
+    * `Exx`: Engineering constant $`E_{x}'$ with Poisson effect
 
-24. 
+    * `Eyy`: Engineering constant $`E_{y}'$ with Poisson effect
 
-25. 
+    * `Gxy`: Engineering constant $`G_{xy}'$ with Poisson effect
 
-26. 
+    * `vxy`: Engineering constant $`\nu_{xy}'$ with Poisson effect
+
+    * `vyx`: Engineering constant $`\nu_{yx}'$ with Poisson effect
+
+23. Membrane effective stiffnesses with Poisson effect, organized columnwise:
+
+    * `Exx`: Engineering constant $`E_{x}'$ with Poisson effect
+
+    * `Eyy`: Engineering constant $`E_{y}'$ with Poisson effect
+
+    * `Gxy`: Engineering constant $`G_{xy}'$ with Poisson effect
+
+    * `vxy`: Engineering constant $`\nu_{xy}'$ with Poisson effect
+
+    * `vyx`: Engineering constant $`\nu_{yx}'$ with Poisson effect
+
+24. Effective stiffnesses without Poisson effect
+
+25. Flexural effective stiffnesses without Poisson effect, organized columnwise:
+
+    * `Exx`: Engineering constant $`E_{x}'$ without Poisson effect
+
+    * `Eyy`: Engineering constant $`E_{y}'$ without Poisson effect
+
+    * `Gxy`: Engineering constant $`G_{xy}'$ without Poisson effect
+
+26. Membrane effective stiffnesses without Poisson effect, organized columnwise:
+
+    * `Exx`: Engineering constant $`E_{x}'$ without Poisson effect
+
+    * `Eyy`: Engineering constant $`E_{y}'$ without Poisson effect
+
+    * `Gxy`: Engineering constant $`G_{xy}'$ without Poisson effect
 
 27. 
 
