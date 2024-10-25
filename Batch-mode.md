@@ -1433,45 +1433,45 @@ HDF5_OUTPUT.h5
 
 22. Flexural effective stiffnesses with Poisson effect, organized columnwise:
 
-    * `Exx`: Engineering constant $`E_{x}'$ with Poisson effect
+    * `Exx`: Engineering constant $`E_{x}`$ with Poisson effect
 
-    * `Eyy`: Engineering constant $`E_{y}'$ with Poisson effect
+    * `Eyy`: Engineering constant $`E_{y}`$ with Poisson effect
 
-    * `Gxy`: Engineering constant $`G_{xy}'$ with Poisson effect
+    * `Gxy`: Engineering constant $`G_{xy}`$ with Poisson effect
 
-    * `vxy`: Engineering constant $`\nu_{xy}'$ with Poisson effect
+    * `vxy`: Engineering constant $`\nu_{xy}`$ with Poisson effect
 
-    * `vyx`: Engineering constant $`\nu_{yx}'$ with Poisson effect
+    * `vyx`: Engineering constant $`\nu_{yx}`$ with Poisson effect
 
 23. Membrane effective stiffnesses with Poisson effect, organized columnwise:
 
-    * `Exx`: Engineering constant $`E_{x}'$ with Poisson effect
+    * `Exx`: Engineering constant $`E_{x}`$ with Poisson effect
 
-    * `Eyy`: Engineering constant $`E_{y}'$ with Poisson effect
+    * `Eyy`: Engineering constant $`E_{y}`$ with Poisson effect
 
-    * `Gxy`: Engineering constant $`G_{xy}'$ with Poisson effect
+    * `Gxy`: Engineering constant $`G_{xy}`$ with Poisson effect
 
-    * `vxy`: Engineering constant $`\nu_{xy}'$ with Poisson effect
+    * `vxy`: Engineering constant $`\nu_{xy}`$ with Poisson effect
 
-    * `vyx`: Engineering constant $`\nu_{yx}'$ with Poisson effect
+    * `vyx`: Engineering constant $`\nu_{yx}`$ with Poisson effect
 
 24. Effective stiffnesses without Poisson effect
 
 25. Flexural effective stiffnesses without Poisson effect, organized columnwise:
 
-    * `Exx`: Engineering constant $`E_{x}'$ without Poisson effect
+    * `Exx`: Engineering constant $`E_{x}`$ without Poisson effect
 
-    * `Eyy`: Engineering constant $`E_{y}'$ without Poisson effect
+    * `Eyy`: Engineering constant $`E_{y}`$ without Poisson effect
 
-    * `Gxy`: Engineering constant $`G_{xy}'$ without Poisson effect
+    * `Gxy`: Engineering constant $`G_{xy}`$ without Poisson effect
 
 26. Membrane effective stiffnesses without Poisson effect, organized columnwise:
 
-    * `Exx`: Engineering constant $`E_{x}'$ without Poisson effect
+    * `Exx`: Engineering constant $`E_{x}`$ without Poisson effect
 
-    * `Eyy`: Engineering constant $`E_{y}'$ without Poisson effect
+    * `Eyy`: Engineering constant $`E_{y}`$ without Poisson effect
 
-    * `Gxy`: Engineering constant $`G_{xy}'$ without Poisson effect
+    * `Gxy`: Engineering constant $`G_{xy}`$ without Poisson effect
 
 27. 
 
