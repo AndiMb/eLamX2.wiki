@@ -32,7 +32,7 @@ Membrane internal forces and moments as well as strains and curvatures can be sp
 {\left(\begin{array}
   \ \underline{n} \\
   \underline{m}
-\end{array}\right)}_{mech}
+\end{array}\right)}_{hygrotherm}
 ```
 
 If no effects of hygrothermal loads are to be considered, the fields for the temperature difference and the percentage humidity difference must be filled with the values zero. This is the default setting in the eLamX² calculation module.
