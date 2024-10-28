@@ -454,6 +454,10 @@ The boundary conditions specified by `bcx` and `bcy` are coded as:
 * `4`: CF (simply supported - clamped)
 * `5`: CF (simply supported - free)
 
+####### Remark on asymmetrical laminates
+
+In case of an asymmetrical laminate, wo stability analyses will be created internally. Besides a [[stability analysis|Stability analysis]] with the [original D-matrix](stability-module#original), a second analysis using the [D-tilde approximation](stability-module#$\widetilde{D}$-approximation) for asymmetrical laminates will be performed. Naming of the latter is set as "_BUCKLING_NAME_ Dtilde-option" in the GUI and batch-output.
+
 ###### Last ply failure analysis definition
 
 The definition of a last ply failure analysis using the [[module for last ply failure analysis|Module for last ply failure analysis]] is specified by
