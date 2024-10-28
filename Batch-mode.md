@@ -251,7 +251,7 @@ can be specified. In this case, a copy of the material is created internally whi
 
 * `<G23>????</G23>`: Shear modulus 23 of the layer (floating point number - _currently not used_)
 
-Material properties which are not specified in the _buckling_ block are copied from the original material's definition. Naming of the material with values set in the _buckling_ block is "_MAT_NAME_ Buckling" in the GUI and batch-output.
+Material properties which are not specified in the _buckling_ block are copied from the original material's definition. Naming of the material with properties set in the _buckling_ block is "_MAT_NAME_ Buckling" in the GUI and batch-output.
 
 ##### Laminates block
 
