@@ -1403,7 +1403,7 @@ HDF5_OUTPUT.h5
     
     * `RF`: layerwise reserve factor according to the failure criterion defined.
 
-18. Mechanical loads (see [Classical Laminate Theory section](Classical-Laminate-Theory#constitutive-equation), organized columnwise:
+18. Mechanical loads (see [Classical Laminate Theory section](Classical-Laminate-Theory#constitutive-equation)), organized columnwise:
 
     * `nxx`: Section force $`n_{x}`$
 
