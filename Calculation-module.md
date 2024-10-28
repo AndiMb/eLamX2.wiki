@@ -67,7 +67,7 @@ After a calculation, the stresses or strains of each layer of the composite are 
 
 #### Reserve factor formatting
 
-In practical application, it might be helpful to round the reserve factor down instead of mathematical rounding. Therefore, a round down option for reserve factors can be activated in the formatting options of eLamX² (toolbar: _Tools_ - _Options_, tab: _Format_) as shwon below.
+In practical application, it might be helpful to round the reserve factor down instead of mathematical rounding. Therefore, a round down option for reserve factors can be activated in the formatting options of eLamX² (toolbar: _Tools_ - _Options_, tab: _Format_) as shown below.
 
 [[/images/reserve_factor_formatting_options.png|Formatting options for reserve factor]]
 
