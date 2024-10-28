@@ -5,3 +5,5 @@ The following pages provide detailed background information regarding the theori
 [[Failure Mode Concept (FMC) criterion]]
 
 [[Stability analysis]]
+
+[[Last ply failure analysis]]
