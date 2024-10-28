@@ -251,7 +251,7 @@ can be specified. In this case, a copy of the material is created internally whi
 
 * `<G23>????</G23>`: Shear modulus 23 of the layer (floating point number - _currently not used_)
 
-Material properties which are not specified in the _buckling_ block are copied from the original material's definition.
+Material properties which are not specified in the _buckling_ block are copied from the original material's definition. Naming of the material with values set in the _buckling_ block is "_MAT_NAME_ Buckling" in the GUI and batch-output.
 
 ##### Laminates block
 
@@ -329,6 +329,10 @@ where `LAMINATE_NAME` is the name of the laminate. Furthermore, the following op
 * `with_middle_layer`: Boolean value (`true` or `false`) for specifying a laminate with a center layer when mirrored by the `symmetric` option (see remark on [symmetry options](The-laminate-editor#3---symmetry-options))
 
 * `invert_z`: Boolean value (`true` or `false`) for specifying a laminate with the first layer at the most negative $z$-coordinate (see remark on [orientation of z-axis](The-laminate-editor#4---orientation-of-z-axis))
+
+*Remark on laminates using materials with buckling-option*
+
+If a material with dedicated material properties for stability analyses (see _buckling_ block in [material defintion](#materials-block)), the laminate will be copied internally. The original laminate will use the standard material properties, whilst the copied laminate used for stability analysis will use the material with properties set in the _buckling_ block. The latter laminate is named "_LAMINATE_NAME_ Buckling" in the GUI and batch-output.
 
 ###### Layer definition
 
@@ -453,6 +457,10 @@ The boundary conditions specified by `bcx` and `bcy` are coded as:
 * `3`: CF (free - free)
 * `4`: CF (simply supported - clamped)
 * `5`: CF (simply supported - free)
+
+*Remark on dedicated buckling material properties*
+
+In case of a [laminate](#laminates-block) using materials with dedicated [buckling material properties](#materials-block), the stability analysis will be performed on the respective laminate named "_LAMINATE_NAME_ Buckling".
 
 *Remark on asymmetrical laminates*
 
