@@ -57,13 +57,29 @@ This button can be used to open a window in which the calculated strains and cur
 
 [[/images/darstellung_eps_kappa.PNG|Call 3D failure body of the single layer]]
 
-### 7 - Layer sizes in the local fiber coordinate system
+### 7 - Layer values in the local fiber coordinate system
 
 After a calculation, the stresses or strains of each layer of the composite are calculated in this part of the window, depending on the selection. The evaluation is carried out on the top and bottom of the individual layer. The stresses in each layer are compared with their strengths and a reserve factor is calculated at the top and bottom of the layer using the selected failure criterion. In addition, the type of failure to be expected with regard to the selected failure criterion of each layer is specified.
 
 [[/images/aufruf_3d-versagenskoerper_einzelschicht.png|Call 3D-failure body of single layer]]
 
 <!-- In addition to displaying the failure criteria via the reserve factors, right-clicking on a layer also opens the Failure criteria module and displays the failure body of the individual layer together with the stress state in the stress space (see figure). The current stress of the composite layer is entered as a red dot. If the calculated stress vector lies within the selected failure body, only its line is visible. This shows which stress combination prevails in each layer. -->
+
+#### Reserve factor formatting
+
+In practical application, it might be helpful to round the reserve factor down instead of mathematical rounding. Therefore, a round down option for reserve factors can be activated in the formatting options of eLamX² (toolbar: _Tools_ - _Options_, tab: _Format_) as shwon below.
+
+[[/images/reserve_factor_formatting_options.png|Formatting options for reserve factor]]
+
+It shall be noted that eLamX² has to be restarted in order to fully apply formatting changes.
+
+##### 1 - Format specifier
+
+As for other values, an individual format specifier can be defined for the reserve factors.
+
+##### 2 - Round down option
+
+If the round down option is activated via the respective checkbox, the reserve factor is rounded towards zero on the last decimal. If this option is deactived, default mathematical rounding is performed.
 
 ## Laminate information/engineering constants
 
