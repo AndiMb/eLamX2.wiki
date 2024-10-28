@@ -986,10 +986,10 @@ Next, the final reserve factors are given under the section heading `Reserve fac
 
 Finally, the results of each iteration are summarized:
 
-* `Layer of failure`: Number of layer with failure
-* `RF Iteration`: Reserve factor of iteration
-* `Failure Type`: Code of failure type in iteration (1 - fiber failure, 2 - inter-fiber failure)
-* `Failure Type Short`: Verbosed code of failure type in iteration (FF - fiber failure, IFF - inter-fiber failure)
+* `Layer of failure`: Number of layer with minimum reserve factor
+* `RF Iteration`: Minimum reserve factor of iteration
+* `Failure Type`: Code of failure type (relevant for minimum reserve factor) in iteration (1 - fiber failure, 2 - inter-fiber failure)
+* `Failure Type Short`: Verbosed code of failure type (relevant for minimum reserve factor) in iteration (FF - fiber failure, IFF - inter-fiber failure)
 * Tabular summary of layer-wise iteration results
     * `zmi`: z-coordinate of the midsurface of the layer,
     * `s11`: local layerwise longitudinal stress $`\sigma_{11}`$,
@@ -1499,45 +1499,197 @@ HDF5_OUTPUT.h5
 
     * `iteration`: Number of iteration in which exceedance factor was set
 
-34. 
+34. Group of input data for last ply failure analysis
 
-35. 
+35. Value of degradation factor
 
-36. 
+36. Boolean value (`true` or `false`) specifiying if all stiffness values are reduced in case of a fiber failure
 
-37. 
+37. Maximum allowable strain $`\varepsilon_{Allow}`$
 
-38. 
+38. Mechanical loads, organized columnwise:
 
-39. 
+    * `nxx`: Section force $`n_{x}`$
 
-40. 
+    * `nyy`: Section force $`n_{y}`$
 
-41. 
+    * `nxy`: Section force $`n_{xy}`$
 
-42. 
+    * `mxx`: Section moment $`m_{x}`$
 
-43. 
+    * `myy`: Section moment $`m_{y}`$
 
-44. 
+    * `mxy`: Section moment $`m_{xy}`$
 
-45. 
+    * `jA`: Ultimate load factor $`j_{A}`$
 
-46. 
+39. Group of iteration results
 
-47. 
+40. Group of results of first iteration
 
-48. 
+41. Summary of results of iteration, organized columnwise:
 
-49. 
+    * `layer of failure`: Number of layer with minimum reserve factor
 
-50. 
+    * `RF iteration`: Number of layer with minimum reserve factor
 
-51. 
+    * `failure type`: Code of failure type (relevant for minimum reserve factor) in iteration (1 - fiber failure, 2 - inter-fiber failure)
 
-52. 
+    * `failure type short`: Verbosed code of failure type (relevant for minimum reserve factor) in iteration (FF - fiber failure, IFF - inter-fiber failure)
 
-53. 
+42. Group of local layer results
+
+43. Local stresses, strains and reserve factors on the lower side of each layer (rowwise), organized columnwise as:
+
+    * `number`: Number of layer
+
+    * `zmi`: z-position of midsurface of layer
+    
+    * `s11`: local layerwise longitudinal stress $`\sigma_{11}`$,
+    
+    * `s22`: local layerwise transverse stress $`\sigma_{22}`$,
+    
+    * `s12`: local layerwise shear stress $`\tau_{12}`$,
+    
+    * `e11`: local layerwise longitudinal strain $`\varepsilon_{11}`$,
+    
+    * `e22`: local layerwise transverse stress $`\varepsilon_{22}`$,
+    
+    * `e12`: local layerwise shear strain $`\gamma_{12}`$,
+    
+    * `RF`: layerwise reserve factor according to the failure criterion defined
+    
+    * `FF`: flag, if fiber failure occured (true) or not (false),
+    
+    * `IFF`: flag, if fiber failure occured (true) or not (false).
+
+44. Local stresses, strains and reserve factors on the upper side of each layer (rowwise), organized columnwise as:
+
+    * `number`: Number of layer
+
+    * `zmi`: z-position of midsurface of layer
+    
+    * `s11`: local layerwise longitudinal stress $`\sigma_{11}`$,
+    
+    * `s22`: local layerwise transverse stress $`\sigma_{22}`$,
+    
+    * `s12`: local layerwise shear stress $`\tau_{12}`$,
+    
+    * `e11`: local layerwise longitudinal strain $`\varepsilon_{11}`$,
+    
+    * `e22`: local layerwise transverse stress $`\varepsilon_{22}`$,
+    
+    * `e12`: local layerwise shear strain $`\gamma_{12}`$,
+    
+    * `RF`: layerwise reserve factor according to the failure criterion defined
+    
+    * `FF`: flag, if fiber failure occured (true) or not (false),
+    
+    * `IFF`: flag, if fiber failure occured (true) or not (false).
+
+45. Group of stacking information of laminate
+
+46. Angle in degrees of each layer (layers organized rowwise)
+
+47. Defined failure criterion of each layer (layers organized rowwise)
+
+48. Material name of each layer (layers organized rowwise)
+
+49. Names of each layer (layers organized rowwise)
+
+50. Thicknesses of each layer (layers organized rowwise)
+
+51. Group of materials´
+
+52. Name of first material as defined in input
+
+53. Material properties, organized columnwise:
+
+    * `E11`: Stiffness of the layer in fiber direction $`E_{\parallel}`$
+
+    * `E22`: Stiffness of the layer orthogonal to fiber direction $`E_{\perp}`$
+
+    * `v12`: Poisson's ratio $`\nu_{\parallel\perp}`$
+
+    * `G12`: Shear modulus $`\G_{\parallel\perp}`$
+
+    * `rho`: Density $`\rho`$
+
+    * `a11`: Longitudinal coefficient of thermal expansion $`\alpha_{\parallel}`$
+
+    * `a22`: Transverse coefficient of thermal expansion $`\alpha_{\perp}`$
+
+    * `b11`: Longitudinal coefficient of hygral expansion $`\beta_{\parallel}`$
+
+    * `b22`: Transverse coefficient of hygral expansion $`\beta_{\perp}`$
+
+    * `S11T`: Longitudinal tensile strength $`X_{t}`$
+
+    * `S22T`: Transverse tensile strength $`Y_{t}`$
+
+    * `S11C`: Longitudinal compressive strength $`X_{c}`$
+
+    * `S22C`: Transverse compressive strength $`Y_{c}`$
+
+    * `S12`: Shear strength $`SC`$
+
+    * `alpha (Autodesk Helius Hashin)`: Additional value for Autodesk Helius Hashin failure criterion $`\alpha`$
+
+    * `G1c(LS-DYNA Daimler-Camanho)`: Additional value for Daimler-Camanho LS-DYNA failure criterion $`G_{Ic(L)}`$
+
+    * `lambda_min (Puck)`: Additional value for Puck failure criterion $`\lambda_{min}`$
+
+    * `F12_stern (TsaiWu)`: Additional value for Tsai-Wu failure criterion $`F_{12}^{\star}`$
+
+    * `alpha_0 (LaRC03 ANSYS)`: Additional value for LaRC03 ANSYS failure criterion $`\alpha_{0}`$
+
+    * `p_spd (Puck)`: Additional value for Puck failure criterion $`p_{\perp\parallel c}`$
+
+    * `beta (Chang-Chang MAT054 LS-DYNA)`: Additional value for Chang-Chang MAT054 LS-DYNA failure criterion $`\beta`$
+
+    * `F12_stern (ZTL)`: Additional value for ZTL failure criterion $`F_{12}^{\star}`$
+
+    * `G1c(LaRC03ANSYS)`: Additional value for LaRC03 ANSYS failure criterion $`G_{Ic(L)}`$
+
+    * `R_mt (Rotem)`: Additional value for Rotem failure criterion $`R_{mt}`$
+
+    * `F12_stern (Tsai-Wu Autodesk Helius)`: Additional value for Tsai-Wu Autodesk Helius failure criterion $`F_{12}^{\star}`$
+
+    * `eps_x (MaxStrain)`: Additional value for maximum strain failure criterion $`\varepsilon_{x}`$
+
+    * `eps_y (MaxStrain)`: Additional value for maximum strain failure criterion $`\varepsilon_{y}`$
+
+    * `F12_stern (Tsai-Wu Abaqus)`: Additional value for Tsai-Wu Abaqus failure criterion $`F_{12}^{\star}`$
+
+    * `beta (TsaiWu MAT055 LS-DYNA)`: Additional value for Tsai-Wu MAT055 LS-DYNA failure criterion $`\beta`$
+
+    * `R_mc (Rotem)`: Additional value for Rotem failure criterion $`R_{mc}`$
+
+    * `gamma_xy (MaxStrain)`: Additional value for maximum strain failure criterion $`\gamma_{xy}`$
+
+    * `G2c(LS-DYNA Daimler-Camanho)`: Additional value for Daimler-Camanho LS-DYNA failure criterion $`G_{IIc(L)}`$
+
+    * `mue_sp (FMC)`: Additional value for [[FMC|Failure Mode Concept (FMC) criterion]] failure criterion $`\mu_{\perp\parallel}`$
+
+    * `sigma_biax (Tsai-Wu Autodesk Helius)`: Additional value for Tsai-Wu Autodesk Helius) failure criterion $`\sigma_{biax}`$
+
+    * `G2c(LaRC03 ANSYS)`: Additional value for LaRC03 ANSYS failure criterion $`G_{IIc(L)}`$
+
+    * `Global (MaxStrain)`: Additional value for maximum strain failure criterion $`\text{use global strains (> 0.5)}`$
+
+    * `p_spz (Puck)`: Additional value for Puck failure criterion $`p_{\perp\parallel t}`$
+
+    * `E_m (Rotem)`: Additional value for Rotem failure criterion $`E_{m}`$
+
+    * `alpha_0 (Daimler-Pinho)`: Additional value for Daimler-Pinho LS-DYNA failure criterion $`\alpha_{0}`$
+
+    * `m (FMC)`: Additional value for [[FMC|Failure Mode Concept (FMC) criterion]] failure criterion $`m`$
+
+    * `a0 (Puck)`: Additional value for Puck failure criterion $`\a_{0}`$
+
+    * `R23 (Helius Hashin)`: Additional value for Autodesk Helius Hashin failure criterion $`R_{23}`$
+
+    * `sigma_biax (TsaiWu Abaqus)`: Additional value for Tsai-Wu Abaqus failure criterion $`\sigma_{biax}`$
 
 54. Timestamp of eLamX² execution generating this output file
 

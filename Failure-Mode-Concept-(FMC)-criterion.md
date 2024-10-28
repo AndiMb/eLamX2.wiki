@@ -4,13 +4,13 @@ This article describes the implementation of the Failure Mode Concept (FMC) crit
 
 As input values, the following laminate properties have to be set:
 
-* longitudinal tensile strength $X_{t}$,
-* longitudinal compression strength $X_{c}$,
-* transverse tensile strength $Y_{t}$,
-* transverse compression strength $Y_{c}$,
-* shear strength $SC$,
-* additional FMC value $\mu_{\perp\parallel}$,
-* additional FMC value $m$.
+* longitudinal tensile strength $`X_{t}`$,
+* longitudinal compression strength $`X_{c}`$,
+* transverse tensile strength $`Y_{t}`$,
+* transverse compression strength $`Y_{c}`$,
+* shear strength $`SC`$,
+* additional FMC value $`\mu_{\perp\parallel}`$,
+* additional FMC value $`m`$.
 
 ## Failure criterion
 
