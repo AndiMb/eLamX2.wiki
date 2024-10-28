@@ -456,7 +456,7 @@ The boundary conditions specified by `bcx` and `bcy` are coded as:
 
 *Remark on asymmetrical laminates*
 
-In case of an asymmetrical laminate, wo stability analyses will be created internally. Besides a [[stability analysis|Stability analysis]] with the [original D-matrix](stability-module#original), a second analysis using the [D-tilde approximation](stability-module#$\widetilde{D}$-approximation) for asymmetrical laminates will be performed. Naming of the latter is set as "_BUCKLING_NAME_ Dtilde-option" in the GUI and batch-output.
+In case of an asymmetrical laminate, wo stability analyses will be created internally. Besides a [[stability analysis|Stability analysis]] with the [original D-matrix](stability-module#original), a second analysis using the [D-tilde approximation](stability-module#widetilded-approximation) for asymmetrical laminates will be performed. Naming of the latter is set as "_BUCKLING_NAME_ Dtilde-option" in the GUI and batch-output.
 
 ###### Last ply failure analysis definition
 
