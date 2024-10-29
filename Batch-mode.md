@@ -120,7 +120,7 @@ An exemplary reduced input file is shown below.
 </elamx>
 ```
 
-The file consists of two main blocks, the materials block
+The file consists of two main blocks, the [materials block](#materials-block)
 
 ```xml
     <materials>
@@ -128,7 +128,7 @@ The file consists of two main blocks, the materials block
     </materials>
 ```
 
-and the laminates block
+and the [laminates block](#laminates-block)
 
 ```xml
     <laminates>
