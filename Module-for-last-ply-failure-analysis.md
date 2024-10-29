@@ -33,4 +33,12 @@ It shall be noted that the results are not updated automatically if the input da
 
 The expert section allows to define settings for advanced users.
 
+In this section it is possible to define
+
+* the ultimate load factor $`j_{A}`$ (default: 1.0),
+* the degradation factor used for degradation of stiffness properties in case of matrix or fiber failure (default: 1.0E-6),
+* the maximum allowable strain $`\varepsilon_{Allow}`$ (default: 0.003).
+
+As an additional option, a checkbox allows to (de)activate the reduction of all stiffnesses on fiber failure. If this option is active, all stiffness values are degraded in case of a fiber failure. This leads to rather conservative results regarding the last ply failure analysis and is therefore set as the default option in eLamX².
+
 ### 4 - Results
