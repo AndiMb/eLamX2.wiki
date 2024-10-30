@@ -38,4 +38,4 @@
 
 [[Module zum Export von Laminaten für FEM-Progamme]]
 
-[[Tutorialvideos]]
+[[Tutorialvideos|https://bugs.elamx.de/projects/expandable-laminate-explorer-elamx/wiki/Tutorialvideos]]

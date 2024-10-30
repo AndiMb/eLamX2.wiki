@@ -44,4 +44,4 @@
 
 [[Batch mode]]
 
-[[Tutorial videos]]
+[[Tutorial videos|https://bugs.elamx.de/projects/expandable-laminate-explorer-elamx/wiki/Tutorialvideos]]
