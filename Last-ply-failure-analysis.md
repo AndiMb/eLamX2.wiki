@@ -48,6 +48,7 @@ Based on the laminate and load case defined, an iterative [[CLT|Classical Lamina
 ### III - Stopping criterion
 
 
+
 ### IV - Result of CLT analysis
 
 
