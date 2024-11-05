@@ -69,6 +69,7 @@ Based on the laminate and load case defined, an iterative [[CLT|Classical Lamina
 
 ### X - Degradation of stiffnesses due to inter-fiber failure
 
+
 ### XI - Exceedance factor
 
 
