@@ -6,7 +6,7 @@ The last ply failure analysis allows to perform a degradation analysis by succes
 
 The general procedure is shown in the flowchart below.
 
-Based on this, the iterative analysis process is explained in the following. Hereby, the flowchart is referred by roman numerals givne in green dots.
+Based on this, the iterative analysis process is explained in the following. Hereby, the flowchart is referred by roman numerals given in green dots.
 
 [[images/Last_Ply_Failure_Analysis_Flowchart.png|Last ply failure analysis flowchart]]
 
@@ -16,7 +16,7 @@ Based on this, the iterative analysis process is explained in the following. Her
 ### II - Iterative CLT analysis
 
 
-### III - Stoppgin criterion
+### III - Stopping criterion
 
 
 ### IV - Result of CLT analysis
