@@ -12,9 +12,38 @@ Based on this, the iterative analysis process is explained in the following. Her
 
 ### I - Input data
 
+Aim of the last ply failure analysis is to determine the strength of a laminate after squential failure of individual plies. Therefore, a laminate and a load case is required as input data. Additionally, optional settings can be defined, as explained in the following.
+
+#### Required input
+
+In order to perform a last ply failure analysis, a laminate has to be defined. For full functionality, a failure criterion allowing to distinguish between failure modes shall be used. A suggested option is the [[Failure Mode Concept (FMC) criterion]].
+
+Furthermore, a load case has to be defined by section forces and moments:
+
+```math
+\left[\begin{array}{c}
+  n_x \\
+  n_y \\
+  n_{xy} \\
+  m_x \\
+  m_y \\
+  m_{xy}
+\end{array}
+\right] \ .
+```
+
+#### Optional input
+
+As optional inputs, the following parameters and settings can be defined:
+
+* Ultimate load factor $`j_{A}`$ (default: 1.0),
+* Degradation factor $`f_{deg}`$ (default: 1.0E-6),
+* Maximum allowable strain $`\varepsilon_{Allow}`$ (default: 0.003),
+* Option, if all stiffness values are degraded on fiber failure (default: true).
 
 ### II - Iterative CLT analysis
 
+Based on the laminate and load case defined, an iterative [[CLT|Classical Laminate Theory]] analysis is peformed. For the first itertation ($`i = 0`$), the pristine laminate is assumed. For subsequent iterations ($`i \geq 1`$), the laminate may be degraded due to preceeding failure, as explained below.
 
 ### III - Stopping criterion
 
