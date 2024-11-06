@@ -69,6 +69,9 @@ The currently selected iteration with details given in the [overview of iteratio
 #### 4c - Tabular view of layer information
 
 
+##### Coloring scheme for rows
+
+
 #### 4d - Button for previous iteration number
 
 By pressing this button, the results of the previous iteration number will be shown.
