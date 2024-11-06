@@ -1,6 +1,10 @@
 ## General
 
+This module allows to perform a last ply failure analysis, as described in the respective [[theory section|Last ply failure analysis]]. Its usage is described in the following sections.
+
 ## Structure
+
+The figure below gives an overview of the user interface of the last ply failure analysis module. The individual items marked in red are explained below.
 
 [[images/last-ply-failure-analysis_module.png|Last ply failure analysis module]]
 
@@ -23,6 +27,8 @@ Section forces and moments can be specified as loads. According to [[Classical L
 \end{array}\right)
 ```
 
+As detailed in the [[theory section|Last ply failure analysis]], the loads are interpreted as ultimate loads (UL).
+
 ### 2 - Calculate button
 
 Pressing the Calculate button runs the [[last ply failure analysis|Last ply failure analysis]].
@@ -39,6 +45,34 @@ In this section it is possible to define
 * the degradation factor $`f_{deg}`$ used for degradation of stiffness properties in case of matrix or fiber failure (default: 1.0E-6),
 * the maximum allowable strain $`\varepsilon_{Allow}`$ (default: 0.003).
 
-As an additional option, the checkbox _reduce all stiffnesses on fibre failure_ allows to (de)activate the reduction of all stiffnesses on fiber failure. If this option is active, all stiffness values are degraded in case of a fiber failure. This leads to rather conservative results regarding the last ply failure analysis and is therefore set as the default option in eLamX².
+As an additional option, the checkbox _reduce all stiffnesses on fibre failure_ allows to (de)activate the reduction of all stiffnesses on fiber failure. If this option is active, all stiffness values are degraded in case of a fiber failure. This leads to rather conservative results regarding the last ply failure analysis and is therefore set as the default option in eLamX². Details are explained in the [[theory section|Last ply failure analysis]]
 
 ### 4 - Results
+
+The results of the last ply failure analysis are shown in the views and diagrams explained below.
+
+#### 4a - Overview of iteration results
+
+This section gives information on the results of the present iteration. The following information is given:
+
+* Iteration number: number of the current iteration (starting from zero for the iteration with a pristine laminate).
+* Layer number: layer number with minimum reserve factor of current iteration (see details on $`j_{crit}`$ in [[theory section|Last-ply-failure-analysis#iii---result-of-clt-analysis]]).
+* RF~iteration~: mimimum reserve factor of current iteration (see details on $`RF_{min,i}`$ in [[theory section|Last-ply-failure-analysis#iii---result-of-clt-analysis]]).
+* Failure type: type of failure related to minimum reserve factor of current iteration, abbreviated (FF: fiber failure, IFF: inter-fiber failure, GMF: general material failure - see notes in [[theory section|Last-ply-failure-analysis#vi---determination-of-failure-type]]).
+
+#### 4b - Minimum reserve factor over iteration number
+
+In this section, a chart view shows the development of the minimum reserve factor RF~iteration~ (see details on $`RF_{min,i}`$ in [[theory section|Last-ply-failure-analysis#iii---result-of-clt-analysis]]) over the iteration number. As noted [above](#4a---overview-of-iteration-results), the iteration number starts from zero for the first iteration with a pristine laminate.
+
+The currently selected iteration with details given in the [overview of iteration results](#4a---overview-of-iteration-results) is marked by a red dot in the chart.
+
+#### 4c - Tabular view of layer information
+
+
+#### 4d - Button for previous iteration number
+
+By pressing this button, the results of the previous iteration number will be shown.
+
+#### 4e - Button for next iteration number
+
+By pressing this button, the results of the next iteration number will be shown.

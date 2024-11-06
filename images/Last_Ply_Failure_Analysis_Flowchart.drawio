@@ -33,8 +33,7 @@
             <Array as="points">
               <mxPoint x="320" y="760" />
               <mxPoint x="320" y="650" />
-              <mxPoint x="175" y="650" />
-              <mxPoint x="175" y="680" />
+              <mxPoint x="180" y="650" />
             </Array>
           </mxGeometry>
         </mxCell>
@@ -49,8 +48,7 @@
             <Array as="points">
               <mxPoint x="320" y="820" />
               <mxPoint x="320" y="790" />
-              <mxPoint x="175" y="790" />
-              <mxPoint x="175" y="820" />
+              <mxPoint x="180" y="790" />
             </Array>
           </mxGeometry>
         </mxCell>
