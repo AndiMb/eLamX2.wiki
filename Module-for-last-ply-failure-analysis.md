@@ -45,7 +45,7 @@ In this section it is possible to define
 * the degradation factor $`f_{deg}`$ used for degradation of stiffness properties in case of matrix or fiber failure (default: 1.0E-6),
 * the maximum allowable strain $`\varepsilon_{Allow}`$ (default: 0.003).
 
-As an additional option, the checkbox _reduce all stiffnesses on fibre failure_ allows to (de)activate the reduction of all stiffnesses on fiber failure. If this option is active, all stiffness values are degraded in case of a fiber failure. This leads to rather conservative results regarding the last ply failure analysis and is therefore set as the default option in eLamX². Details are explained in the [[theory section|Last ply failure analysis]]
+As an additional option, the checkbox _reduce all stiffnesses on fibre failure_ allows to (de)activate the reduction of all stiffnesses on fiber failure. If this option is active, all stiffness values are degraded in case of a fiber failure. This leads to rather conservative results regarding the last ply failure analysis and is therefore set as the default option in eLamX². Details are explained in the [[[theory section|Last-ply-failure-analysis#ix---degradation-of-stiffnesses-due-to-fiber-failure]].
 
 ### 4 - Results
 
