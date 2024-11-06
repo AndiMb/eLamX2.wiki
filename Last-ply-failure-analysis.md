@@ -50,7 +50,7 @@ Based on the laminate and load case defined, an iterative [[CLT|Classical Lamina
 From each [[CLT|Classical Laminate Theory]] analysis $`i`$, the following results are used for the failure evaluation and the determination of resulting reserve factors:
 
 * Minimum reserve factor $`RF_{min,i}`$ at the critical layer $`j_{crit}`$, determined as the minimum  over all layers $`j`$ $`\left(RF_{min,i} = RF_{j_{crit}} = \min\limits_{j} \left(RF_{j}\right)\right)`$.
-* Maximum absolute strain $`\varepsilon_{Abs,i}`$ determined as the maximum strain in fiber direction over all layers $`j`$, taking the top and bottom of the layer into account: $`\varepsilon_{Abs,i} = \max\left(\left\vert \max\limits_{j} \left\vert \varepsilon_{j}^{top} \right\vert \right\vert, \left\vert \max\limits_{j} \left\vert \varepsilon_{j}^{bottom} \right\vert \right\vert\right)`$.
+* Maximum absolute strain $`\varepsilon_{Abs,i}`$ determined as the maximum strain in fiber direction over all layers $`j`$, taking the top and bottom of the layer into account: $`\varepsilon_{Abs,i} = \max\left(\left\vert \max\limits_{j} \left\vert \varepsilon_{\parallel,j}^{top} \right\vert \right\vert, \left\vert \max\limits_{j} \left\vert \varepsilon_{\parallel,j}^{bottom} \right\vert \right\vert\right)`$.
 
 ### IV - Stopping criterion
 
