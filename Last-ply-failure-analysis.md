@@ -104,7 +104,7 @@ At the first occurence of fiber failure, the reserve factor on first fiber failu
 RF_{first_IFF} = RF_{min,i} \cdot j_{A} \ ,
 ```
 
-taking the ultimate load factor $`j_{A}`$ into account. Assuming that the last ply failure analysis is performed for ultimate load (compare (input data)[#i---input-data]), the reserve factor is increased by the factor $`j_{A}`$ under the assumption, that inter-fiber failure may occure above limit load.
+taking the ultimate load factor $`j_{A}`$ into account. Assuming that the last ply failure analysis is performed for ultimate load (compare [input data](#i---input-data)), the reserve factor is increased by the factor $`j_{A}`$ under the assumption, that inter-fiber failure may occure above limit load.
 
 Once set, $`RF_{first_IFF}`$ is not updated in subsequent iterations.
 
