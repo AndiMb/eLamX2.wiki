@@ -29,8 +29,10 @@ Furthermore, a load case has to be defined by section forces and moments:
   m_y \\
   m_{xy}
 \end{array}
-\right] \ .
+\right] \ ,
 ```
+
+which is assumed to define an ultimate load (UL).
 
 #### Optional input
 
@@ -51,16 +53,28 @@ From each [[CLT|Classical Laminate Theory]] analysis $`i`$, the following result
 
 * Minimum reserve factor $`RF_{min,i}`$ at the critical layer $`j_{crit}`$, determined as the minimum  over all layers $`j`$ $`\left(RF_{min,i} = RF_{j_{crit}} = \min\limits_{j} \left(RF_{j}\right)\right)`$.
 * Maximum absolute strain $`\varepsilon_{Abs,i}`$ determined as the maximum strain in fiber direction over all layers $`j`$, taking the top and bottom of the layer into account: $`\varepsilon_{Abs,i} = \max\left(\left\vert \max\limits_{j} \left\vert \varepsilon_{\parallel,j}^{top} \right\vert \right\vert, \left\vert \max\limits_{j} \left\vert \varepsilon_{\parallel,j}^{bottom} \right\vert \right\vert\right)`$.
+* The failure type related to the minimum reserve factor $`RF_{min,i}`$.
+
+Thereby, the minimum reserve factor is determined by looping over the layers starting at the first layer $`j = 1`$. Therefore, in case of several layers with identical reserve factors, the layer with the smaller layer number will usually be detected as the critical layer $`j_{crit}`$. This might be the case if a symmetric laminate is loaded only in-plane, unless numerical accuracy does not lead to slightly different values in terms of machine precision.
 
 ### IV - Stopping criterion
 
 The iterative CLT analysis is stopped on basis of the following stopping criteria.
 
-1. The 
+1. Failure type at the critical layer $`j_{crit}`$ is fiber failure and the critical layer $`j_{crit}`$ has already been degraded due to fiber failure in previous iterations.
+2. Failure type at the critical layer $`j_{crit}`$ is inter-fiber failure and the critical layer $`j_{crit}`$ has already been degraded due to inter-fiber failure in previous iterations.
+3. Failure type at the critical layer $`j_{crit}`$ is general material failure and the critical layer $`j_{crit}`$ has already been degraded due to either fiber failure or inter-fiber failure in previous iterations.
+4. The number of iterations is two times the number of layers.
 
+If one of the stopping criteria is fulfilled, the last ply failure analysis is finished.
 
 ### V - Strain reserve factor
 
+The strain reserve factor $`RF_{\varepsilon}`$ indicates the reserve factor on basis of the maximum allowable strain and the [results of the CLT analysis](#iii---result-of-clt-analysis) at the current iteration $`i`$. It is set at the first time $`RF_{min,i} \geq 1`$ is fulfilled and, once set, not overwritten in subsequent iterations:
+
+```math
+RF_{\varepsilon} = \frac{\varepsilon_{Allow}}{\varepsilon_{Abs,i}} \ .
+```
 
 ### VI - Determination of failure type
 
