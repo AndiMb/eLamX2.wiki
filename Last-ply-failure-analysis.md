@@ -85,31 +85,32 @@ Depending on the failure type, the stiffnesses of the critical layer $`j_{crit}`
 At the first occurence of fiber failure, the reserve factor on first fiber failure is set:
 
 ```math
-RF_{first_FF} = RF_{min,i} \ .
+RF_{first\_FF} = RF_{min,i} \ .
 ```
 
-Once set, $`RF_{first_FF}`$ is not updated in subsequent iterations.
+Once set, $`RF_{first\_FF}`$ is not updated in subsequent iterations.
 
 ### VIII - Reserve factor on first inter-fiber failure
 
+At the first occurence of fiber failure, the reserve factor on first fiber failure is set
+
+```math
+RF_{first\_IFF} = RF_{min,i} \cdot j_{A} \ ,
+```
+
+taking the ultimate load factor $`j_{A}`$ into account. Assuming that the last ply failure analysis is performed for ultimate load (compare [input data](#i---input-data)), the reserve factor is increased by the factor $`j_{A}`$ under the assumption, that inter-fiber failure may occure above limit load.
+
+Once set, $`RF_{first\_IFF}`$ is not updated in subsequent iterations.
 
 ### IX - Degradation of stiffnesses due to fiber failure
 
 
 ### X - Degradation of stiffnesses due to inter-fiber failure
 
-At the first occurence of fiber failure, the reserve factor on first fiber failure is set
-
-```math
-RF_{first_IFF} = RF_{min,i} \cdot j_{A} \ ,
-```
-
-taking the ultimate load factor $`j_{A}`$ into account. Assuming that the last ply failure analysis is performed for ultimate load (compare [input data](#i---input-data)), the reserve factor is increased by the factor $`j_{A}`$ under the assumption, that inter-fiber failure may occure above limit load.
-
-Once set, $`RF_{first_IFF}`$ is not updated in subsequent iterations.
 
 ### XI - Exceedance factor
 
+The exceedance factor is determined as the maximum value of all minimum reserve factors $`RF_{min,i}`$ over all iterations:´
 
 ### XII - End of last ply failure analysis
 
