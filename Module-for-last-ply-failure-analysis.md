@@ -57,12 +57,12 @@ This section gives information on the results of the present iteration. The foll
 
 * Iteration number: number of the current iteration (starting from zero for the iteration with a pristine laminate).
 * Layer number: layer number with minimum reserve factor of current iteration (see details on $`j_{crit}`$ in [[theory section|Last-ply-failure-analysis#iii---result-of-clt-analysis]]).
-* RF~iteration~: mimimum reserve factor of current iteration (see details on $`RF_{min,i}`$ in [[theory section|Last-ply-failure-analysis#iii---result-of-clt-analysis]]).
+* RF<sub>iteration</sub>: mimimum reserve factor of current iteration (see details on $`RF_{min,i}`$ in [[theory section|Last-ply-failure-analysis#iii---result-of-clt-analysis]]).
 * Failure type: type of failure related to minimum reserve factor of current iteration, abbreviated (FF: fiber failure, IFF: inter-fiber failure, GMF: general material failure - see notes in [[theory section|Last-ply-failure-analysis#vi---determination-of-failure-type]]).
 
 #### 4b - Minimum reserve factor over iteration number
 
-In this section, a chart view shows the development of the minimum reserve factor RF~iteration~ (see details on $`RF_{min,i}`$ in [[theory section|Last-ply-failure-analysis#iii---result-of-clt-analysis]]) over the iteration number. As noted [above](#4a---overview-of-iteration-results), the iteration number starts from zero for the first iteration with a pristine laminate.
+In this section, a chart view shows the development of the minimum reserve factor RF<sub>iteration</sub> (see details on $`RF_{min,i}`$ in [[theory section|Last-ply-failure-analysis#iii---result-of-clt-analysis]]) over the iteration number. As noted [above](#4a---overview-of-iteration-results), the iteration number starts from zero for the first iteration with a pristine laminate.
 
 The currently selected iteration with details given in the [overview of iteration results](#4a---overview-of-iteration-results) is marked by a red dot in the chart.
 
