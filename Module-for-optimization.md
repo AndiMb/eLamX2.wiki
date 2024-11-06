@@ -18,7 +18,7 @@ In this module, the layer data (e.g. material, failure criterion and thickness) 
 
 4 - The properties of the restriction are defined in this area.
 
-[images/Restrictiondefinition.png|Restrictiondefinition]]
+[[images/Restrictiondefinition.png|Restrictiondefinition]]
 
 ### 3rd algorithm
 
