@@ -55,7 +55,7 @@ From each [[CLT|Classical Laminate Theory]] analysis $`i`$, the following result
 * Maximum absolute strain $`\varepsilon_{Abs,i}`$ determined as the maximum strain in fiber direction over all layers $`j`$, taking the top and bottom of the layer into account: $`\varepsilon_{Abs,i} = \max\left(\left\vert \max\limits_{j} \left\vert \varepsilon_{\parallel,j}^{top} \right\vert \right\vert, \left\vert \max\limits_{j} \left\vert \varepsilon_{\parallel,j}^{bottom} \right\vert \right\vert\right)`$.
 * The failure type related to the minimum reserve factor $`RF_{min,i}`$.
 
-Thereby, the minimum reserve factor is determined by looping over the layers starting at the first layer $`j = 1`$. Therefore, in case of several layers with identical reserve factors, the layer with the smaller layer number will usually be detected as the critical layer $`j_{crit}`$. This might be the case if a symmetric laminate is loaded only in-plane, unless numerical accuracy does not lead to slightly different values in terms of machine precision.
+Thereby, the minimum reserve factor is determined by looping over the layers starting at the first layer $`j = 1`$. Therefore, in case of several layers with identical reserve factors, the layer with the smaller layer number will usually be detected as the critical layer $`j_{crit}`$. This might be the case if a symmetric laminate is loaded in-plane only, unless numerical accuracy does not lead to slightly different values in terms of machine precision.
 
 ### IV - Stopping criterion
 
@@ -78,9 +78,17 @@ RF_{\varepsilon} = \frac{\varepsilon_{Allow}}{\varepsilon_{Abs,i}} \ .
 
 ### VI - Determination of failure type
 
+Depending on the failure type, the stiffnesses of the critical layer $`j_{crit}`$ is degraded and the respective reserve factor is set.
 
 ### VII - Reserve factor on first fiber failure
 
+At the first occurence of fiber failure, the reserve factor on first fiber failure is set:
+
+```math
+RF_{first_FF} = RF_{min,i}} \ .
+```
+
+Once set, $`RF_{first_FF}`$ is not updated in subsequent iterations.
 
 ### VIII - Reserve factor on first inter-fiber failure
 
@@ -90,6 +98,15 @@ RF_{\varepsilon} = \frac{\varepsilon_{Allow}}{\varepsilon_{Abs,i}} \ .
 
 ### X - Degradation of stiffnesses due to inter-fiber failure
 
+At the first occurence of fiber failure, the reserve factor on first fiber failure is set
+
+```math
+RF_{first_IFF} = RF_{min,i}} \cdot j_{A} \ ,
+```
+
+taking the ultimate load factor $`j_{A}`$ into account. Assuming that the last ply failure analysis is performed for ultimate load (compare (input data)[#i---input-data]), the reserve factor is increased by the factor $`j_{A}`$ under the assumption, that inter-fiber failure may occure above limit load.
+
+Once set, $`RF_{first_IFF}`$ is not updated in subsequent iterations.
 
 ### XI - Exceedance factor
 
