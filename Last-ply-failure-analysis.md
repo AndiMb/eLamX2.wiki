@@ -45,11 +45,18 @@ As optional inputs, the following parameters and settings can be defined:
 
 Based on the laminate and load case defined, an iterative [[CLT|Classical Laminate Theory]] analysis is peformed. For the first itertation ($`i = 0`$), the pristine laminate is assumed. For subsequent iterations ($`i \geq 1`$), the laminate may be degraded due to preceeding failure, as explained below.
 
-### III - Stopping criterion
+### III - Result of CLT analysis
 
+From each [[CLT|Classical Laminate Theory]] analysis $`i`$, the following results are used for the failure evaluation and the determination of resulting reserve factors:
 
+* Minimum reserve factor $`RF_{min,i}`$ at the critical layer $`j_{crit}`$, determined as the minimum  over all layers $`j`$ $`\left(RF_{min,i} = \min_{j} \left(RF_{j}\right)\right)`$.
+* Maximum absolute strain $`\varepsilon_{Abs,i}`$ determined as the maximum strain in fiber direction over all layers $`j`$, taking the top and bottom of the layer into account: $`\varepsilon_{Abs,i} = \max\left(\left\vert \max_{j} \left\vert \varepsilon_{j}^{top} \right\vert \right\vert, \left\vert \max_{j} \left\vert \varepsilon_{j}^{bottom} \right\vert \right\vert\right)`$.
 
-### IV - Result of CLT analysis
+### IV - Stopping criterion
+
+The iterative CLT analysis is stopped on basis of the following stopping criteria.
+
+1. The 
 
 
 ### V - Strain reserve factor
