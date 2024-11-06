@@ -85,7 +85,7 @@ Depending on the failure type, the stiffnesses of the critical layer $`j_{crit}`
 At the first occurence of fiber failure, the reserve factor on first fiber failure is set:
 
 ```math
-RF_{first_FF} = RF_{min,i}} \ .
+RF_{first_FF} = RF_{min,i} \ .
 ```
 
 Once set, $`RF_{first_FF}`$ is not updated in subsequent iterations.
@@ -101,7 +101,7 @@ Once set, $`RF_{first_FF}`$ is not updated in subsequent iterations.
 At the first occurence of fiber failure, the reserve factor on first fiber failure is set
 
 ```math
-RF_{first_IFF} = RF_{min,i}} \cdot j_{A} \ ,
+RF_{first_IFF} = RF_{min,i} \cdot j_{A} \ ,
 ```
 
 taking the ultimate load factor $`j_{A}`$ into account. Assuming that the last ply failure analysis is performed for ultimate load (compare (input data)[#i---input-data]), the reserve factor is increased by the factor $`j_{A}`$ under the assumption, that inter-fiber failure may occure above limit load.
