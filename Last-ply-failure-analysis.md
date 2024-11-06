@@ -80,6 +80,8 @@ RF_{\varepsilon} = \frac{\varepsilon_{Allow}}{\varepsilon_{Abs,i}} \ .
 
 Depending on the failure type, the stiffnesses of the critical layer $`j_{crit}`$ is degraded and the respective reserve factor is set.
 
+If an overall failure criterion which does not allow to differentiate various failure types (e.g., Tsai-Wu) is used, general material failure is assumed as the failure type.
+
 ### VII - Reserve factor on first fiber failure
 
 At the first occurence of fiber failure, the reserve factor on first fiber failure is set:
@@ -104,13 +106,44 @@ Once set, $`RF_{first\_IFF}`$ is not updated in subsequent iterations.
 
 ### IX - Degradation of stiffnesses due to fiber failure
 
+In case of fiber failure, the respective stiffness value of the layer in fiber direction is reduced by the degradation factor $`f_{deg}`$:
+
+* Elastic modulus in fiber direction: $`E_{\parallel}^{deg} = E_{\parallel} \cdot f_{deg}`$.
+
+If the option to degrade all stiffness values on fiber failure (see [input data](#i---input-data)) is active, the stiffness values perpendicular to fiber direction also degraded:
+
+* Elastic modulus perpendicular to fiber direction: $`E_{\perp}^{deg} = E_{\perp} \cdot f_{deg}`$,
+* Shear modulus: $`G_{\parallel \perp}^{deg} = G_{\parallel \perp} \cdot f_{deg}`$.
+
+The reduced stiffness value(s), marked by the superscript $`^{deg}`$ are then used for the respective layer in subsequent iterations.
 
 ### X - Degradation of stiffnesses due to inter-fiber failure
 
+In case of inter-fiber failure, the respective stiffness values of the layer perpendicular to the fiber direction are reduced by the degradation factor $`f_{deg}`$:
 
-### XI - Exceedance factor
+* Elastic modulus perpendicular to fiber direction: $`E_{\perp}^{deg} = E_{\perp} \cdot f_{deg}`$,
+* Shear modulus: $`G_{\parallel \perp}^{deg} = G_{\parallel \perp} \cdot f_{deg}`$.
 
-The exceedance factor is determined as the maximum value of all minimum reserve factors $`RF_{min,i}`$ over all iterations:´
+The reduced stiffness value(s), marked by the superscript $`^{deg}`$ are then used for the respective layer in subsequent iterations.
 
-### XII - End of last ply failure analysis
+### XI - Degradation of stiffnesses due to general material failure
 
+If an overall failure criterion which does not allow to differentiate various failure types (e.g., Tsai-Wu) is used, general material failure is assumed as the failure type. In this case, all respective stiffness values of the layer are reduced by the degradation factor $`f_{deg}`$:
+
+* Elastic modulus in fiber direction: $`E_{\parallel}^{deg} = E_{\parallel} \cdot f_{deg}`$,
+* Elastic modulus perpendicular to fiber direction: $`E_{\perp}^{deg} = E_{\perp} \cdot f_{deg}`$,
+* Shear modulus: $`G_{\parallel \perp}^{deg} = G_{\parallel \perp} \cdot f_{deg}`$.
+
+The reduced stiffness value(s), marked by the superscript $`^{deg}`$ are then used for the respective layer in subsequent iterations.
+
+### XII - Exceedance factor
+
+The exceedance factor is determined as the maximum value of all minimum reserve factors $`RF_{min,i}`$ over all iterations:
+
+```math
+EF_{LPF} = \max\limits_{i} \left( RF_{min,i} \right) \ .
+```
+
+### XIII - End of last ply failure analysis
+
+After reaching one of the [stopping critera](#iv---stopping-criterion), the last ply analysis is finished.
