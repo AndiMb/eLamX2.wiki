@@ -68,8 +68,23 @@ The currently selected iteration with details given in the [overview of iteratio
 
 #### 4c - Tabular view of layer information
 
+In the result table, details on the selected iteration are given on layer level in the local UD coordinate system. For each layer, the following information is given:
 
-##### Coloring scheme for rows
+* layer number,
+* layer name,
+* angle,
+* $`z`$-coordinate of midsurface,
+* $`z`$-coordinate of top and bottom,
+* stress in fiber direction $`\sigma_{\parallel}`$ at top ad bottom,
+* stress perpendicular to fiber direction $`\sigma_{\perp}`$ at top ad bottom,
+* shear stress $`\tau_{\parallel\perp}`$ at top ad bottom,
+* failure criterion,
+* minimum reserve factor of layer $`RF_{min}`$ at top and bottom,
+* failure type of layer at top and bottom.
+
+The rows of layers which are failed up to the current iteration are highlighted in red or orange. The meaning of the coloring scheme used is explained below.
+
+##### Coloring scheme for row highlighting
 
 
 #### 4d - Button for previous iteration number
