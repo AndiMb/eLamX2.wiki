@@ -885,8 +885,9 @@ First, information on the buckling analysis are given:
 
 * `D-matrix used`: $`\mathbf{D}`$-matrix used for [[stability analysis|Stability analysis]]
 
+Next, the effective aspect ratio $`\bar{\alpha}`$ (see [stability module](Stability-module#4---info)) is given unless stiffeners were specified. If stiffeners are specified, an explanatory remark is given.
 
-Next, the critical load is printed (see [stability analysis theory](Stability-analysis#solving)):
+Then, the critical load is printed (see [stability analysis theory](Stability-analysis#solving)):
 
 * `nx_crit`: critical load $n_{x}^{crit}$,
 
@@ -909,6 +910,9 @@ D-matrix used:
       1441.4         156.7          88.6
        156.7        1280.2         268.7
         88.6         268.7         197.3
+
+Effective aspect ratio:
+  alpha_bar  =  1.2134881740E+00
 
 critical load
   nx_crit  =  2.5329192594E+04
