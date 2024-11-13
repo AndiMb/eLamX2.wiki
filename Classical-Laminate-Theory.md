@@ -151,7 +151,7 @@ m_{xy,hygrotherm}
 \sum_{i=1}^{N} \left[\mathbf{Q}_{glob,i} \cdot \vec{r}_{i} \cdot t_{i} \cdot \left(z_{m,i} + z_{offset}\right) \right] \ .
 ```
 
-Using the correlation of section forces/moments and strains by the $\mathbf{ABD}$ matrix, the equation system is solve for unknown foces/moments or strains. In order to solve the equation system, eLamX² uses a LU factorization.
+Using the correlation of section forces/moments and strains by the $\mathbf{ABD}$ matrix, the equation system is solved for unknown foces/moments or strains. In order to solve the equation system, eLamX² uses a LU factorization.
 
 ## Layerwise strains and stresses
 
@@ -177,7 +177,7 @@ First, the global strains are determined at the vertical position $z$:
 
 ### Local layerwise strains
 
-Next, the global strains are transformed to the local layer coordinate system by using the transformation matrix depeding on the layer angle $\varphi$:
+Next, the global strains are transformed to the local layer coordinate system by using the transformation matrix depending on the layer angle $\varphi$:
 
 ```math
 \mathbf{T}_{\varepsilon} \left(\varphi\right) = 
