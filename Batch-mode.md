@@ -590,9 +590,11 @@ Furthermore, the following laminate information is given as a result from the [[
 
 * the stiffness matrix $`\mathbf{ABD}`$,
 
-* the flexibility matrix $`\mathbf{abd} = \left(\mathbf{ABD}\right)^{-1}`$
+* the flexibility matrix $`\mathbf{abd} = \left(\mathbf{ABD}\right)^{-1}`$,
 
-* and the effective stiffnesses (see [notes on engineering constants](Calculation-module#notes-on-the-engineering-constants)).
+* the effective stiffnesses (see [notes on engineering constants](Calculation-module#notes-on-the-engineering-constants)),
+
+* and the non-dimensional parameters $`\beta_{D}`$, $`\delta_{D}`$, $`\nu_{D}`$, $`\gamma_{D}`$ (see [non-dimensional parameters](Calculation-module#5---non-dimensional-parameters)).
 
 ```
 ********************************************************************************
@@ -798,7 +800,13 @@ Effective Stiffness :
   Eyy  = 52573.9       29449.3       82557.5       62439.7   
   Gxy  = 5704.0        6601.8        7524.4        9622.1    
   vxy  = 0.03248       0.10371       -             -         
-  vyx  = 0.09108       0.12198       -             -
+  vyx  = 0.09108       0.12198       -             -         
+
+Non-dimensional parameters :
+  beta_D   =  4.0578636040E-01
+  nu_D     =  1.1532245254E-01
+  gamma_D  =  6.3317114369E-02
+  delta_D  =  2.0374649490E-01
 ```
 
 #### Calculation module output
@@ -1279,24 +1287,26 @@ HDF5_OUTPUT.h5
   |  |     +--- names [#50]
   |  |     |
   |  |     +--- thicknesses [#51]
+  |  |     |
+  |  |     +--- non-dimensional parameters [#52]
   |  |
   |  +--+ LAMINATE_2
   |  |  |
   |  :  :
   |  :  :
   |
-  +--+ materials [#52]
+  +--+ materials [#53]
   |  |
-  |  +--+ MATERIAL_1 [#53]
+  |  +--+ MATERIAL_1 [#54]
   |  |  |
-  |  |  +--- properties [#54]
+  |  |  +--- properties [#55]
   |  |
   |  +--+ MATERIAL_2
   |  |  |
   |  :  :
   |  :  :
   |
-  +--- timestamp [#55]
+  +--- timestamp [#56]
 ```
 
 #### Explanations
@@ -1601,7 +1611,7 @@ HDF5_OUTPUT.h5
     
     * `e12`: local layerwise shear strain $`\gamma_{12}`$,
     
-    * `RF`: layerwise reserve factor according to the failure criterion defined
+    * `RF`: layerwise reserve factor according to the failure criterion defined,
     
     * `FF`: flag, if fiber failure occured (true) or not (false),
     
@@ -1618,6 +1628,16 @@ HDF5_OUTPUT.h5
 50. Names of each layer (layers organized rowwise)
 
 51. Thicknesses of each layer (layers organized rowwise)
+
+52. Non-dimensional parameters (see [non-dimensional parameters](Calculation-module#5---non-dimensional-parameters)), organized columnwise:
+
+    * `beta_D`: Seydel's orthotropy parameter $`\beta_{D}`$,
+
+    * `nu_D`: Transverse contraction parameter $`\nu_{D}`$,
+
+    * `gamma_D`: Anisotropy parameter $`\gamma_{D}`$,
+
+    * `delta_D`: Anisotropy parameter $`\delta_{D}`$.
 
 52. Group of materials´
 
