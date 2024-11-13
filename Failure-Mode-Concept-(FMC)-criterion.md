@@ -35,7 +35,7 @@ F_{\parallel,i} =
 \end{cases}
 ```
 
-and inter fiber failure due to 
+and inter-fiber failure
 
 ```math
 F_{\perp,i} =
