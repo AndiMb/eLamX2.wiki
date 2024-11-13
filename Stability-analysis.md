@@ -10,7 +10,7 @@ Basis is the weak form according to the principle of the minimum virtual energy 
 \left(\mathbf{K} - \lambda\mathbf{K}^{G}\right) \mathbf{c} = \mathbf{0} \ ,
 ```
 
-with $`\mathbf{K} \in \mathbb{R}^{m \cdot n \times m \cdot n}`$ being the elastic and $`\mathbf{K}_{G} \in \mathbb{R}^{m \cdot n \times m \cdot n}`$ the geometric stiffness matrix, the Eigenvalue $`\lambda`$ and the Eigenvector $`\mathbf{c}`$.
+with $`\mathbf{K} \in \mathbb{R}^{m \cdot n \times m \cdot n}`$ being the elastic and $`\mathbf{K}^{G} \in \mathbb{R}^{m \cdot n \times m \cdot n}`$ the geometric stiffness matrix, the Eigenvalue $`\lambda`$ and the Eigenvector $`\mathbf{c}`$.
 
 Entries of the elastic stiffness matrix are defined as
 
