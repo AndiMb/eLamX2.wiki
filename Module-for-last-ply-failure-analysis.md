@@ -86,6 +86,23 @@ The rows of layers which are failed up to the current iteration are highlighted 
 
 ##### Coloring scheme for row highlighting
 
+For visualizing the failed layers in each iteration, the table rows of failed layers are highlighted red or orange.
+
+Red color is used for fiber failure, orange color for matrix failure. Hereby, the first failure experienced by the layer is relevant. Different red and orange tones are used for visual separation of the layer rows and have no further meaning.
+
+In the following, some examples are shown:
+
+_Layer 1 failed due to fiber failure_
+
+[[images/last-ply-failure-analysis_fiber_failure_1.png|Table coloring: fiber failure of layer 1]]
+
+_Layer 1, 4 and 5 failed due to fiber failure; layer 2 failed due to matrix failure_
+
+[[images/last-ply-failure-analysis_fiber_failure+matrix_failure_2.png|Table coloring: fiber failure of layer 1, 4 and 5; matrix failure of layer 2]]
+
+_All fibers failed: layer 1, 4, 5 and 8 due to fiber failure; layer 2, 3, 6 and 7 due to matrix failure (first failure mode)_
+
+[[images/last-ply-failure-analysis_fiber_failure+matrix_failure_3.png|Table coloring: fiber failure of layer 1, 4, 5 and 8; matrix failure of layer 2, 3, 6 and 7]]
 
 #### 4d - Button for previous iteration number
 
