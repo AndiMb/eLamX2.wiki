@@ -12,7 +12,7 @@ Based on this, the iterative analysis process is explained in the following. Her
 
 ### I - Input data
 
-Aim of the last ply failure analysis is to determine the strength of a laminate after squential failure of individual plies. Therefore, a laminate and a load case is required as input data. Additionally, optional settings can be defined, as explained in the following.
+Aim of the last ply failure analysis is to determine the strength of a laminate after sequential failure of individual plies. Therefore, a laminate and a load case is required as input data. Additionally, optional settings can be defined, as explained in the following.
 
 #### Required input
 
