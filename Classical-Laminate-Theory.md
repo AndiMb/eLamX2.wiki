@@ -21,6 +21,9 @@ Based on the input data, the local layer stiffness matrix $\mathbf{Q}_{loc,i}$ i
 ```math
 \mathbf{Q}_{loc,i} = \frac{1}{1 - \nu_{\parallel \perp,i} \cdot \nu_{\perp \parallel,i}} \cdot \left[\begin{array}
 \ E_{\parallel,i} & E_{\parallel,i} \cdot \nu_{\perp \parallel,i} & 0 \\
+E_{\perp,i} \cdot \nu_{\parallel \perp,i} & E_{\perp,i} & 0 \\
+0 & 0 & G_{\parallel \perp,i} = \frac{1}{1 - \nu_{\parallel \perp,i} \cdot \nu_{\perp \parallel,i}} \cdot \left[\begin{array}
+\ E_{\parallel,i} & E_{\parallel,i} \cdot \nu_{\perp \parallel,i} & 0 \\
 E_{\parallel,i} \cdot \nu_{\perp \parallel,i} & E_{\perp,i} & 0 \\
 0 & 0 & G_{\parallel \perp,i}
 \end{array}\right] \ .
@@ -54,7 +57,11 @@ In the next step, the laminate stiffness matrices $\mathbf{A}$, $\mathbf{B}$ and
 ```
 
 ```math
-\mathbf{B} = \sum_{i=1}^{N} \left[\mathbf{Q}_{glob,i} \cdot t_{i} \cdot \left(\frac{t_{i}^2}{12} + \left(z_{m,i} + z_{offset}\right)^2 \right) \right] \ ,
+\mathbf{B} = \sum_{i=1}^{N} \left(\mathbf{Q}_{glob,i} \cdot t_{i} \cdot z_{m,i} \right) \ ,
+```
+
+```math
+\mathbf{D} = \sum_{i=1}^{N} \left[\mathbf{Q}_{glob,i} \cdot t_{i} \cdot \left(\frac{t_{i}^2}{12} + \left(z_{m,i} + z_{offset}\right)^2 \right) \right] \ ,
 ```
 where $z_{m,i}$ defines the through-thickness coordinate $z$ of the midplane of layer $i$ and zoffset is an offset of the laminate in z-direction specified in the laminate editor ($z_{offset} = 0$ by default). Depending on the sorting of the laminate in the laminate editor of eLamX² (see [[laminate editor|The laminate editor]]), layer $i = 1$ is either on the top or bottom of the laminate, as detailed in the figure below.
 
