@@ -38,11 +38,11 @@ Analoguous to the [stability module](Stability-module#d-matrix-options), the dro
 
 #### Original
 
-With the option _Original_, the original bending stiffness matrix $\mathbf{D}$ is used without further modifications.
+With the option _Original_, the original bending stiffness matrix $\mathbf{D}$ is used without further modifications. In this case, a warning message will occur in case of an asymmetrical laminate.
 
 #### neglect $D_{16}$, $D_{26}$
 
-With this option, the terms $D_{16}$ and $D_{26}$ of the bending stiffness matrix $\mathbf{D}$ are set to zero.
+To ensure closed-form analytical solutions, orthotropic or quasiorthotropic material behavior is assumed in many calculation methods and literature. In these methods, the influence of the bending-drilling coupling through the terms $D_{16}$ and $D_{26}$ of the bending stiffness matrix $\mathbf{D}$ is therefore not taken into account. In order to make the results of eLamX² comparable with those of the relevant literature, this option allows to neglect the aforementioned components in eLamX². This also makes it possible to estimate the influence of the anisotropic properties of a laminate and to make a statement about the usefulness of neglecting the terms mentioned. With this option, a warning message will occur in case of an asymmetrical laminate.
 
 #### $\widetilde{D}$ approximation
 
@@ -52,7 +52,7 @@ With this option, the bending stiffness matrix $\mathbf{D}$ will be replaced by 
 \widetilde{\mathbf{D}} = \mathbf{D} - \mathbf{B} \mathbf{A}^{-1} \mathbf{B} \ .
 ```
 
-For symmetric laminates, the option has no effect compared to the _Original_ option, as $`\widetilde{\mathbf{D}} = \mathbf{D}`$ due to $`\mathbf{B} = 0`$.
+This option allows to treat asymmetrical laminates with an approximate solution. For symmetric laminates, the option has no effect compared to the _Original_ option, as $`\widetilde{\mathbf{D}} = \mathbf{D}`$ due to $`\mathbf{B} = 0`$.
 
 ### 3 - Calculate button
 
