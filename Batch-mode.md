@@ -895,6 +895,8 @@ First, information on the buckling analysis are given:
 
 Next, the effective aspect ratio $`\bar{\alpha}`$ (see [stability module](Stability-module#4---info)) is given unless stiffeners were specified. If stiffeners are specified, an explanatory remark is given.
 
+It is followed by the lenght and width of the plate, the boundary conditions and the number of terms in x- and y-direction.
+
 Then, the critical load is printed (see [stability analysis theory](Stability-analysis#solving)):
 
 * `nx_crit`: critical load $n_{x}^{crit}$,
@@ -921,6 +923,18 @@ D-matrix used:
 
 Effective aspect ratio:
   alpha_bar  =  1.2134881740E+00
+
+Plate geometry:
+  length     =  5.0000000000E+02
+  width      =  4.0000000000E+02
+
+Boundary conditions:
+  x          : CC
+  x          : SS
+
+Number of terms:
+  n_x        =   6
+  n_y        =  10
 
 critical load
   nx_crit  =  2.5329192594E+04
