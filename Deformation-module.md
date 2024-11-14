@@ -6,7 +6,7 @@ Due to the assumed symmetry of the laminate, the calculations in the deformation
 
 ## Structure
 
-[[images/deformation.png|Deformation window]]
+[[images/deformation_window.png|Deformation window]]
 
 ### 1 - Input variables
 
@@ -32,7 +32,29 @@ The calculations are performed with consideration of the bending-drilling coupli
 
 The loads can be edited, copied or deleted by right-clicking on the corresponding load.
 
-### 2 - Calculate button
+### 2 - D matrix options
+
+Analoguous to the [stability module](Stability-module#d-matrix-options), the dropbox _D matrix options_ allows to set various options regarding the bending stiffness matrix $\mathbf{D}$ of the composite used in the numerical stability analysis. Currently, three options are implemented. The actual matrix used can be shown by pressing the button _Show matrix_.
+
+#### Original
+
+With the option _Original_, the original bending stiffness matrix $\mathbf{D}$ is used without further modifications.
+
+#### neglect $D_{16}$, $D_{26}$
+
+With this option, the terms $D_{16}$ and $D_{26}$ of the bending stiffness matrix $\mathbf{D}$ are set to zero.
+
+#### $\widetilde{D}$ approximation
+
+With this option, the bending stiffness matrix $\mathbf{D}$ will be replaced by the approximation $\widetilde{\mathbf{D}}$:
+
+```math
+\widetilde{\mathbf{D}} = \mathbf{D} - \mathbf{B} \mathbf{A}^{-1} \mathbf{B} \ .
+```
+
+For symmetric laminates, the option has no effect compared to the _Original_ option, as $`\widetilde{\mathbf{D}} = \mathbf{D}`$ due to $`\mathbf{B} = 0`$.
+
+### 3 - Calculate button
 
 Pressing the Calculate button starts the calculation within the deformation module. Before the calculation, the ABD matrix of the defined laminate is automatically calculated and checked to see whether the laminate is symmetrical with respect to the center plane. If this is not the case, a warning message is displayed.
 
@@ -40,7 +62,7 @@ Pressing the Calculate button starts the calculation within the deformation modu
 
 Despite the warning message, the deformation module of eLamX² can also be called up for asymmetrical laminates. In this case, the user is responsible for checking the meaningfulness of the results.
 
-### 3 - Result output
+### 4 - Result output
 
 The minimum and maximum deflection of the plate are given as standard as the result of the calculations with the eLamX² deformation module. Using the selection list shown
 further results will be made available for display in future versions of eLamX².
@@ -48,7 +70,7 @@ further results will be made available for display in future versions of eLamX²
 It is also possible to specify a scaling factor for the deflection in the graphical output. By default, this value is one. This corresponds to the normalization to the
 maximum value occurring in the plate.
 
-### 4 - Graphical result output
+### 5 - Graphical result output
 
 In addition to the numerical output, the selected result is displayed graphically. The display is three-dimensional according to the Cartesian coordinate system shown.
 Here x and y denote the axes of the plate plane. The z-axis points in the thickness direction of the laminate. The stiffening elements are shown in gray. In the graphical output, the stiffeners are positioned as shown in the model. Their center of gravity is in the middle plane of the panel.
@@ -62,7 +84,7 @@ The model can be moved, rotated and zoomed to any position by holding down the m
 
 [[images/maus_rechts.png]] - Move
 
-### 5 - View options
+### 6 - View options
 
 These buttons can be used to edit the result view of the rectangular plate. The top three buttons can be used to display the three planes of the three-dimensional Cartesian coordinate system. In addition, an isometric display and an adjustment of the display to the existing window size are possible.
 
