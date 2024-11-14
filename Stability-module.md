@@ -1,7 +1,7 @@
 
 ## General
 
-With the help of the stability module of eLamX² it is possible to model plane plates from given laminates and to examine them for their eigenvalues and eigenmodes of buckling by means of the “linearized prebuckling” method,as described in the [[theory section|Stability analysis]]. Due to the approaches used, the calculations only provide correct results for symmetrical laminates. They are based on the principle of virtual displacements using global attachment functions by means of a scoring approach. It is also possible to add stiffening elements to the panel. Based on the laminate defined in the main menu of eLamX², the ABD matrix of the composite is automatically calculated when the stability module is called up. During this process, the system checks whether the transferred laminate is a symmetrical laminate. In this case, the coupling stiffness matrix B is filled with zeros. If this is not the case, a warning message is issued.
+With the help of the stability module of eLamX² it is possible to model plane plates from given laminates and to determine their eigenvalues and eigenmodes of buckling by means of the “linearized prebuckling” method,as described in the [[theory section|Stability analysis]]. Due to the approaches used, the calculations only provide correct results for symmetrical laminates. They are based on the principle of virtual displacements using global trial functions by means of a Ritz approach. It is also possible to add stiffening elements to the panel. Based on the laminate defined in the main menu of eLamX², the $\mathbf{ABD}$ matrix of the composite is automatically calculated when the stability module is called up. During this process, the system checks whether the transferred laminate is a symmetrical laminate. In this case, the coupling stiffness matrix $\mathbf{B}$ is filled with zeros. If this is not the case, a warning message is issued.
 
 Due to the assumed symmetry of the laminate, the calculations in the stability module of eLamX² are based exclusively on the bending stiffness matrix $\mathbf{D}$ of the composite.
 
@@ -24,9 +24,9 @@ First, a flat rectangular panel is modeled from the specified laminate by specif
 * SC - simple support on one side and fixed clamping on one side
 * SF - simple support on one side and free support on one side
 
-In principle, any combination of boundary conditions can be calculated with the stability module of eLamX². Furthermore, the membrane section loads on the plate must be specified in the form of biaxial compression and shear. As agreed, positive loads in the stability module of eLamX² are defined as tensile loads and negative applied loads as compressive loads. The critical buckling load is defined by the sign of the calculated eigenvalue. The number of terms used in the trail functions can be spedified individually for $x$- and $y$-direction, accounting for plates with high aspect ratio. To ensure sufficient calculation accuracy, it should not be set too low, but it has a significant influence on the calculation time for higher values. The number of calculated eigenvalues and eigenmodes is also linked to the set number of terms. The number of terms used should be selected so that it is greater than the larger value of the aspect ratio length/width or width/length. For background information, the reader is referred to the [[theory section|Stability analysis]].
+In principle, any combination of boundary conditions can be calculated with the stability module of eLamX². Furthermore, the membrane section loads on the plate must be specified in the form of biaxial compression and shear. As agreed, positive loads in the stability module of eLamX² are defined as tensile loads and negative applied loads as compressive loads. The critical buckling load is defined by the sign of the calculated eigenvalue. The number of terms used in the trial functions can be spedified individually for $x$- and $y$-direction, accounting for plates with high aspect ratio. To ensure sufficient calculation accuracy, it should not be set too low, but it has a significant influence on the calculation time for higher values. The number of calculated eigenvalues and eigenmodes is also linked to the set number of terms. The number of terms used should be selected so that it is greater than the larger value of the aspect ratio length/width or width/length. For background information, the reader is referred to the [[theory section|Stability analysis]].
 
-To increase the buckling loads of the plate, it can be provided with stiffening elements. These are modeled as one-dimensional isotropic Bernoulli beams and therefore take bending and torsional stiffness into account. The supporting influence of any stringer flanges is not taken into account. According to the model concept used, the centers of gravity of the stringer cross-sections are located in the center or symmetry plane of the plate. It is assumed that local buckling of the stringer segments does not occur before the stability failure of the plate.
+To increase the buckling loads of the plate, stiffening elements can be added. These are modeled as one-dimensional isotropic Bernoulli beams and therefore take bending and torsional stiffness into account. The supporting influence of any stringer flange is not taken into account. According to the model concept used, the centers of gravity of the stringer cross-sections are located in the center or symmetry plane of the plate. It is assumed that local buckling of the stringer segments does not occur before the stability failure of the plate.
 
 #### D matrix options
 
@@ -34,11 +34,11 @@ The dropbox _D matrix options_ allows to set various options regarding the bendi
 
 ##### Original
 
-With the option _Original_, the original bending stiffness matrix $\mathbf{D}$ is used without further modifications. In this case, a warning message will occur in case of a asymmetrical laminate.
+With the option _Original_, the original bending stiffness matrix $\mathbf{D}$ is used without further modifications. In this case, a warning message will occur in case of an asymmetrical laminate.
 
 ##### neglect $D_{16}$, $D_{26}$
 
-To ensure closed-form analytical solutions, orthotropic or quasiorthotropic material behavior is assumed in many calculation methods and literature. In these methods, the influence of the bending-drilling coupling through the terms $D_{16}$ and $D_{26}$ of the bending stiffness matrix $\mathbf{D}$ is therefore not taken into account. In order to make the results of eLamX² comparable with those of the relevant literature, this option allows to neglect the aforementioned components in eLamX². This also makes it possible to estimate the influence of the anisotropic properties of a laminate and to make a statement about the usefulness of neglecting the terms mentioned. With this option, a warning message will occur in case of a asymmetrical laminate.
+To ensure closed-form analytical solutions, orthotropic or quasiorthotropic material behavior is assumed in many calculation methods and literature. In these methods, the influence of the bending-drilling coupling through the terms $D_{16}$ and $D_{26}$ of the bending stiffness matrix $\mathbf{D}$ is therefore not taken into account. In order to make the results of eLamX² comparable with those of the relevant literature, this option allows to neglect the aforementioned components in eLamX². This also makes it possible to estimate the influence of the anisotropic properties of a laminate and to make a statement about the usefulness of neglecting the terms mentioned. With this option, a warning message will occur in case of an asymmetrical laminate.
 
 ##### $\widetilde{D}$ approximation
 
@@ -58,11 +58,11 @@ In the case of an asymmetrical laminate structure, the following warning message
 
 [[images/warning_asymmetrical.png]]
 
-Despite the warning message, the stability module of eLamX² can also be called up for asymmetrical laminates. In this case, the user is responsible for checking the meaningfulness of the results. The graphical user interface has the following appearance.
+Despite the warning message, the stability module of eLamX² can also be called up for asymmetrical laminates. In this case, the user is responsible for checking the meaningfulness of the results.
 
 ### 3 - Result output
 
-The results of the calculations with the stability module of eLamX² are eigenvalues and eigenvectors. First, the critical load vector of the buckling of the plate under consideration is output. The critical buckling loads are the product of the applied loads and the smallest positive eigenvalue of the linearized buckling problem.
+The results of the calculations with the stability module of eLamX² are eigenvalues and eigenvectors. First, the critical load vector of the buckling of the plate under consideration is given. The critical buckling loads are the product of the applied loads and the smallest positive eigenvalue of the linearized buckling problem.
 
 If none of the calculated buckling values is positive, the smallest value is the critical eigenvalue. This behavior occurs, for example, when the plate is loaded with pure axial tension.
 
@@ -78,7 +78,7 @@ In the info section, the effective aspect ratio
 \bar{\alpha} = \frac{l}{w} \cdot \sqrt[4]{\frac{D_{22}}{D_{11}}}
 ```
 
-with the length $`l`$ and width $`w`$ of the plate.
+with the length $`l`$ and width $`w`$ of the plate is given.
 
 ### 5 - Graphical eigenform output
 
@@ -112,11 +112,11 @@ These buttons can be used to edit the view of the rectangular plate's inherent s
 
 ## Definition of stiffening elements
 
-[[images/versteifungsassistent1.PNG|Stiffening assistant 1]]
+[[images/stiffener_assistant_1.png|Stiffener assistant 1]]
 
 The stiffening wizard is used to define stiffening elements. You must first select the cross-section of the stiffener. The following cross-sections are available for this:
 
-!FreieEingabeVersteifung.png! - Free stiffener cross-section by defining the modulus of elasticity E, the second-order moment of inertia I, shear modulus G and torsional area moment J
+[[images/FreieEingabeVersteifung.png]] - Arbitrary stiffener cross-section by defining the modulus of elasticity E, the second-order moment of inertia I, shear modulus G and torsional area moment J
 
 [[images/IVersteifung.png]] - I-cross-section defined by height, width, modulus of elasticity E and shear modulus G
 
@@ -124,9 +124,9 @@ The stiffening wizard is used to define stiffening elements. You must first sele
 
 The further modeling of the stiffening elements depends on the respective type. 
 
-[[images/versteifungsassistent2.PNG|Stiffening assistant 2]]
+[[images/stiffener_assistant_2.png|Stiffening assistant 2]]
 
-[[images/versteifungsassistent3.PNG|Stiffening assistant 3]]
+[[images/stiffener_assistant_3.png|Stiffening assistant 3]]
 
 In general, the direction of the reinforcement must be specified. The orientation indicates the axis of the plate to which the stiffening element should run parallel. In addition to the mechanical and geometric characteristics of the stiffening elements, their position must also be specified. This value is absolute and therefore not linked to the size of the plate. They refer to the coordinate system shown in the 3D view. If the dimensions of the plate are changed, the position of the stiffening elements remains constant. Only arrangements of stiffening elements within the plate geometry make sense. If stringers are nevertheless defined outside the plate boundaries, these are initially displayed in the table of stiffening elements and in the 3D view, but are not taken into account during the calculation.
 
