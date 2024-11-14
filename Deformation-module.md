@@ -1,6 +1,6 @@
 ## General
 
-The deformation module is used to calculate the deformations and the resulting stresses of flat panels due to loading perpendicular to the panel plane ([^Redd2003], [^Henn2009], [^Hau2009]). As with the modulus of stability, the calculations only provide correct results for symmetrical laminates due to the approaches used. The mechanical behavior of the panel is illustrated using the same approach functions as in the consideration of the stability behavior. It is possible to add stiffening elements to the panel. In the current version, a constant surface load can be applied to the entire area of the panel or point loads can be applied to the panel. These loads can also be combined.
+The deformation module is used to calculate the deformations and the resulting stresses of flat panels due to loading perpendicular to the panel plane ([[1]](#1), [[2]](#2), [[3]](#3)). As with the modulus of stability, the calculations only provide correct results for symmetrical laminates due to the approaches used. The mechanical behavior of the panel is illustrated using the same approach functions as in the consideration of the stability behavior. It is possible to add stiffening elements to the panel. In the current version, a constant surface load can be applied to the entire area of the panel or point loads can be applied to the panel. These loads can also be combined.
 
 Due to the assumed symmetry of the laminate, the calculations in the deformation modulus of eLamX² are based exclusively on the bending stiffness matrix $D$ of the composite.
 
@@ -104,14 +104,14 @@ It is possible to subsequently change the position, direction or the entered dat
 
 If a stiffener without torsional stiffness is to be modeled, this is done by setting G, J or both to zero. Each stiffening element can have different material and geometry parameters.
 
-[^Redd2003]: J.N. Reddy.
-Mechanics of Laminated Composite Plates and Shells- Theory and Analysis.
+<a id="1">[1]</a> *J.N. Reddy*.
+**Mechanics of Laminated Composite Plates and Shells- Theory and Analysis**.
 CRC Press, Boca Raton, 2. auflage edition, 2003.
 
-[^Henn2009]: O. Hennig.
-Umsetzung eines Moduls zur Beschreibung des mechanischen Verhaltens von Compositeplatten für das Programm eLamX.
+<a id="2">[2]</a> *O. Hennig*.
+**Umsetzung eines Moduls zur Beschreibung des mechanischen Verhaltens von Compositeplatten für das Programm eLamX**.
 ILR –LFT G 08-07, Technische Universität Dresden, Mai 2009.
 
-[^Hau2009]: A. Hauffe.
-Neue Methode zur schnellen Beulberechnung von geschichteten Platten.
+<a id="3">[3]</a> *A. Hauffe*.
+**Neue Methode zur schnellen Beulberechnung von geschichteten Platten**.
 ILR-LFT 09-13IR, Technische Universität Dresden, July 2009.
