@@ -4,7 +4,7 @@
 
 ### 1 - File management
 
-The file management options include creating a new project, opening an existing project and saving a created project. The projects are saved as files with the extension “.elamx” at any location on the user's machine. Only all input variables are saved in the file, but no results. Results can be exported separately. The eLamX² files are XML files that can be edited with any text or XML editor if required. It is not necessary to save the project in order to carry out calculations.
+The file management options include creating a new project, opening an existing project and saving a created project. The projects are saved as files with the extension “.elamx” at an arbitrary location on the user's machine. Only all input variables are saved in the file, but no results. Results can be exported separately. The eLamX² files are XML files that can be edited with any text or XML editor if required. It is not necessary to save the project in order to carry out calculations.
 
 [[/images/filenew24.png]] - New project
 
@@ -58,7 +58,7 @@ Depending on the module type, pressing the corresponding button adds a new sub-i
 
 ### 7 - Modules for laminates
 
-[[/images/kcalc24.png]] - Module calculation,
+[[/images/kcalc24.png]] - Calculation module,
 
 [[/images/LastPlyFailureAnalysis24.png]] - Last ply failure analysis module,
 
@@ -72,7 +72,7 @@ Depending on the module type, pressing the corresponding button adds a new sub-i
 
 [[/images/pressurevessel24.png]] - Module for calculating cylindrical pressure tanks
 
-[[/images/springin24.png]] - Module for calculating the spring-ins of angles,
+[[/images/springin24.png]] - Module for calculating the spring-in of angles,
 
 [[/images/laminatversagenskoerper24.png]] - Module for creating a failure body,
 
@@ -96,6 +96,6 @@ The progress of some more complex calculations is displayed in this area.
 
 ## General remarks
 
-Entering a negative value as the elastic modulus, shear modulus or Poisson's ratio of a material leads to a user warning (see below). Calculations will still be performed, but may lead to questionable or physically implausible results. Therefore, the user is therefore urgently requested to check both the input as well as the results for plausibility.
+Entering a negative value as the elastic modulus, shear modulus or Poisson's ratio of a material leads to a user warning (see below). Calculations will still be performed, but may lead to questionable or physically implausible results. Therefore, the user is urgently requested to check both the input as well as the results for plausibility.
 
 [[/images/warning_negative_elastic_modulus.png|Warning negative elastic modulus]]
