@@ -1,6 +1,6 @@
 ## General
 
-The Calculation module is used to calculate cutting loads and strains as well as stresses within the specified fiber composite laminate according to the [[Classical Laminate Theory]] ([[1]](#1), [[2]](#2)). In order to be able to directly consider the effects of the laminate structure on the occupation of the stiffness matrix of the composite, the cutting loads or strains and the stresses on the layers, the calculations are updated automatically. Among other things, hygrothermal effects can also be taken into account [[3]](#3).
+The Calculation module is used to calculate section loads and strains as well as stresses within the specified fiber composite laminate according to the [[Classical Laminate Theory]] ([[1]](#1), [[2]](#2)). In order to be able to directly consider the effects of the laminate structure on the occupation of the stiffness matrix of the composite, the section loads or strains and the stresses on the layers, the calculations are updated automatically. Among other things, hygrothermal effects can also be taken into account [[3]](#3).
 
 During a calculation, the system of linear equations listed below is solved using the Gaussian elimination method. The calculated unknowns are entered in the fields of the internal loads and distortions. In addition, the stresses and strains in each laminate layer are calculated. These can be viewed in the layer variables subwindow in the local fiber coordinate system.
 
@@ -12,34 +12,34 @@ During a calculation, the system of linear equations listed below is solved usin
 
 Based on the stiffness matrices of the individual layers, the membrane stiffness matrix $`\mathbf{A}`$, coupling stiffness matrix $`\mathbf{B}`$ and bending stiffness matrix $`\mathbf{D}`$ of the composite are automatically calculated and displayed separately in color within the $`\mathbf{ABD}`$ matrix on the basis of the classical laminate theory when the Calculation module is called up.
 
-### 2 - Cutting loads, distortions and hygrothermal loads
+### 2 - Section loads, distortions and hygrothermal loads
 
 Membrane internal forces and moments as well as strains and curvatures can be specified as loads on the defined composite. For each coordinate direction, either the load or the distortion can be specified in the input fields under 2a and 2b. In addition, a temperature difference and the percentage change in relative humidity can be specified in the fields in window section 2c. According to classical laminate theory, the following applies to mechanical and hygrothermal loads and distortions
 
 ```math
-{\left(\begin{array}
-  \ \underline{n} \\
+{\left(\begin{array}{c}
+  \underline{n} \\
   \underline{m}
 \end{array}\right)}_{mech} = 
-\left[\begin{array}
-  \ \mathbf{A} & \mathbf{B} \\
+\left[\begin{array}{cc}
+  \mathbf{A} & \mathbf{B} \\
   \mathbf{B} & \mathbf{D}
 \end{array}\right]
 \left(\begin{array}
   \ \underline{\varepsilon} \\
   \underline{\kappa}
 \end{array}\right) - 
-{\left(\begin{array}
-  \ \underline{n} \\
+{\left(\begin{array}{c}
+  \underline{n} \\
   \underline{m}
 \end{array}\right)}_{hygrotherm}
 ```
 
 If no effects of hygrothermal loads are to be considered, the fields for the temperature difference and the percentage humidity difference must be filled with the values zero. This is the default setting in the eLamX² calculation module.
 
-### 3 - hygrothermal cutting loads
+### 3 - Hygrothermal section loads
 
-At this point, the hygrothermal cutting loads resulting from the specified temperature difference and the percentage moisture difference on the total laminate are output. They are not input data. The selection of the checkboxes for mechanical loads and the resulting distortions has no influence on the hygrothermal cutting loads. They result from the direction-dependent thermal conductivity and swelling coefficients of the individual layers as well as their stiffness matrices and the specified temperature and humidity difference.
+At this point, the hygrothermal section loads resulting from the specified temperature difference and the percentage change in relative humidity on the total laminate are output. They are not input data. The selection of the checkboxes for mechanical loads and the resulting distortions has no influence on the hygrothermal cutting loads. They result from the direction-dependent thermal conductivity and swelling coefficients of the individual layers as well as their stiffness matrices and the specified temperature and humidity difference.
 
 ### 4 - Stress and strain distribution button
 
@@ -55,13 +55,13 @@ Pressing the button deletes the specified loads and the calculated unknown inter
 
 This button can be used to open a window in which the calculated strains and curvatures are visualized on a square plate. This provides a better understanding of the coupling effects within the $`\mathbf{ABD}`$ matrix.
 
-[[/images/darstellung_eps_kappa.PNG|Call 3D failure body of the single layer]]
+[[/images/CLPT_3D_view_eps_kappa.png|3D displacement view]]
 
 ### 7 - Layer values in the local fiber coordinate system
 
-After a calculation, the stresses or strains of each layer of the composite are calculated in this part of the window, depending on the selection. The evaluation is carried out on the top and bottom of the individual layer. The stresses in each layer are compared with their strengths and a reserve factor is calculated at the top and bottom of the layer using the selected failure criterion. In addition, the type of failure to be expected with regard to the selected failure criterion of each layer is specified.
+After a calculation, the stresses or strains of each layer of the composite are given in this part of the window, depending on the selection. The evaluation is carried out on the top and bottom of the individual layer. The stresses in each layer are compared with their strengths and a reserve factor is calculated at the top and bottom of the layer using the selected failure criterion. In addition, the type of failure to be expected with regard to the selected failure criterion of each layer is specified.
 
-[[/images/aufruf_3d-versagenskoerper_einzelschicht.png|Call 3D-failure body of single layer]]
+[[/images/call_3d_failure_body_single_layer.png|Call 3D-failure body of single layer]]
 
 <!-- In addition to displaying the failure criteria via the reserve factors, right-clicking on a layer also opens the Failure criteria module and displays the failure body of the individual layer together with the stress state in the stress space (see figure). The current stress of the composite layer is entered as a red dot. If the calculated stress vector lies within the selected failure body, only its line is visible. This shows which stress combination prevails in each layer. -->
 
@@ -93,7 +93,7 @@ Based on the stiffness matrices of the individual layers, the membrane stiffness
 
 ### 2 - Compliance matrix of the composite
 
-The inverse of the stiffness matrix of the laminate is displayed here. It may be that for symmetrical laminates, terms of the inverse coupling stiffness matrix (b) are different from zero, but very small. This results from numerical inaccuracies in the calculation with double precision within the program. This matrix is shown in the form of a table so that all values can be copied out.
+The inverse of the stiffness matrix of the laminate is displayed here. It may be that for symmetrical laminates, terms of the inverse coupling stiffness matrix ($`\mathbf{b}`$) are different from zero, but very small. This results from numerical inaccuracies in the calculation with double precision within the program. This matrix is shown in the form of a table so that all values can be copied out.
 
 ### 3 - Engineering constants of the multilayer composite
 
