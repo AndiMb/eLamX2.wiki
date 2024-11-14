@@ -96,6 +96,6 @@ The progress of some more complex calculations is displayed in this area.
 
 ## General remarks
 
-Entering a negative value as the elastic modulus, shear modulus or Poisson's ratio of a material leads to a user warning (see below). Calculations will still be performed, but may lead to questionable or physically implausible results. Therefore, the user is urgently requested to check both the input as well as the results for plausibility.
+Entering a negative value as the elastic modulus, shear modulus or Poisson's ratio of a material leads to a user warning (see below). Calculations will still be performed, but may lead to questionable or physically implausible results. In this case, the user is therefore urgently requested to check both the input as well as the results for plausibility.
 
 [[/images/warning_negative_elastic_modulus.png|Warning negative elastic modulus]]
