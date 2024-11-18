@@ -568,7 +568,7 @@ The output format is explained sectionwise in the following.
 
 #### Header
 
-As shown below, the first part of the output contains a header including the version number of eLamX² as well as a timestamp of its execution.
+As shown below, the first part of the output contains a header including the version number of eLamX², a timestamp of its execution and the absolute path of the processed input file, followed by its MD5-checksum in brackets.
 
 ```
 eLamX 2 - Module Calculation
@@ -579,7 +579,9 @@ Technische Universitaet Dresden
 Professur fuer Luftfahrzeugtechnik
 https://tu-dresden.de/mw/ilr/lft
 
-Timestamp: Thu Oct 24 12:25:22 CEST 2024
+Timestamp: Mon Nov 18 13:41:10 CET 2024
+
+Processed file (MD5): /mnt/home_ilrw/s1080304/reduced_input_test.elamxb (fb383b7a8fbec26233366aa58f90f6ea)
 ```
 
 #### Laminate information
