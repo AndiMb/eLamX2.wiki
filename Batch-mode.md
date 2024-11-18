@@ -1203,84 +1203,94 @@ HDF5_OUTPUT.h5
   |  |  |  |  +--- critical load [#10]
   |  |  |  |  |
   |  |  |  |  +--- eigenvalues [#11]
+  |  |  |  |  |
+  |  |  |  |  +--+ input data [#12]
+  |  |  |  |     |
+  |  |  |  |     +--- BCx [#13]
+  |  |  |  |     |
+  |  |  |  |     +--- BCy [#14]
+  |  |  |  |     |
+  |  |  |  |     +--- plate geometry [#15]
+  |  |  |  |     |
+  |  |  |  |     +--- term number [#16]
   |  |  |  |
   |  |  |  +--+ BUCKLING_2
   |  |  |  |  |
   |  |  |  :  :
   |  |  |  :  :
   |  |  |
-  |  |  +--+ calculation [#12]
+  |  |  +--+ calculation [#17]
   |  |  |  |
-  |  |  |  +--+ CALCULATION_1 [#13]
+  |  |  |  +--+ CALCULATION_1 [#18]
   |  |  |  |  |
-  |  |  |  |  +--- global strains [#14]
+  |  |  |  |  +--- global strains [#19]
   |  |  |  |  |
-  |  |  |  |  +--- hygrothermal loads [#15]
+  |  |  |  |  +--- hygrothermal loads [#20]
   |  |  |  |  |
-  |  |  |  |  +--+ local layer results [#16]
+  |  |  |  |  +--+ local layer results [#21]
   |  |  |  |  |  |
-  |  |  |  |  |  +--- lower [#17]
+  |  |  |  |  |  +--- lower [#22]
   |  |  |  |  |  |
-  |  |  |  |  |  +--- upper [#18]
+  |  |  |  |  |  +--- upper [#23]
   |  |  |  |  |
-  |  |  |  |  +--- mechanical loads [#19]
+  |  |  |  |  +--- mechanical loads [#24]
   |  |  |  |
   |  |  |  +--+ CALCULATION_2
   |  |  |  |  |
   |  |  |  :  :
   |  |  |  :  :
   |  |  |  |
-  |  |  |  +--- min RF [#20]
+  |  |  |  +--- min RF [#25]
   |  |  |
-  |  |  +--+ effective stiffness [#21]
+  |  |  +--+ effective stiffness [#26]
   |  |  |  |
-  |  |  |  +--+ with poisson effect [#22]
+  |  |  |  +--+ with poisson effect [#27]
   |  |  |  |  |
-  |  |  |  |  +--- flexural [#23]
+  |  |  |  |  +--- flexural [#28]
   |  |  |  |  |
-  |  |  |  |  +--- membrane [#24]
+  |  |  |  |  +--- membrane [#29]
   |  |  |  |
-  |  |  |  +--+ without poisson effect [#25]
+  |  |  |  +--+ without poisson effect [#30]
   |  |  |     |
-  |  |  |     +--- flexural [#26]
+  |  |  |     +--- flexural [#31]
   |  |  |     |
-  |  |  |     +--- membrane [#27]
+  |  |  |     +--- membrane [#32]
   |  |  |
-  |  |  +--+ last ply failure [#28]
+  |  |  +--+ last ply failure [#33]
   |  |  |  |
-  |  |  |  +--+ LAST_PLY_FAILURE_1 [#29]
+  |  |  |  +--+ LAST_PLY_FAILURE_1 [#34]
   |  |  |  |  |
-  |  |  |  |  +--+ RF results [#30]
+  |  |  |  |  +--+ RF results [#35]
   |  |  |  |  |  |
-  |  |  |  |  |  +--- FF before IFF [#31]
+  |  |  |  |  |  +--- FF before IFF [#36]
   |  |  |  |  |  |
-  |  |  |  |  |  +--- RF first FF [#32]
+  |  |  |  |  |  +--- RF first FF [#37]
   |  |  |  |  |  |
-  |  |  |  |  |  +--- RF first IFF [#33]
+  |  |  |  |  |  +--- RF first IFF [#38]
   |  |  |  |  |  |
-  |  |  |  |  |  +--- exceedance factor [#34]
+  |  |  |  |  |  +--- exceedance factor [#39]
   |  |  |  |  |
-  |  |  |  |  +--+ input [#35]
+  |  |  |  |  +--+ input [#40]
   |  |  |  |  |  |
-  |  |  |  |  |  +--- degradationfactor [#36]
+  |  |  |  |  |  +--- degradationfactor [#41]
   |  |  |  |  |  |
-  |  |  |  |  |  +--- degradeAllOnFibreFailure [#37]
+  |  |  |  |  |  +--- degradeAllOnFibreFailure [#42]
   |  |  |  |  |  |
-  |  |  |  |  |  +--- epsilonAllow [#38]
+  |  |  |  |  |  +--- epsilonAllow [#43]
   |  |  |  |  |  |
-  |  |  |  |  |  +--- loads [#39]
+  |  |  |  |  |  +--- loads [#44]
   |  |  |  |  |
-  |  |  |  |  +--+ iterations [#40]
+  |  |  |  |  +--+ iterations [#45]
   |  |  |  |     |
-  |  |  |  |     +--+ iteration 0 [#41]
+  |  |  |  |     +--+ iteration 0 [#46]
   |  |  |  |     |  |
-  |  |  |  |     |  +--- iteration results [#42]
+  |  |  |  |     |  +--- iteration results [#47]
   |  |  |  |     |  |
-  |  |  |  |     |  +--+ local layer results [#43]
+  |  |  |  |     |  +--+ local layer results [#48]
   |  |  |  |     |     |
-  |  |  |  |     |     +--- lower [#44]
+  |  |  |  |     |     +--- lower [#49]
   |  |  |  |     |     |
-  |  |  |  |     |     +--- upper [#45]
+  |  |  |  |     |     +--- upper [#50]
   |  |  |  |     |
   |  |  |  |     +--+ iteration 1
   |  |  |  |     |  |
@@ -1292,37 +1302,37 @@ HDF5_OUTPUT.h5
   |  |  |  :  :
   |  |  |  :  :
   |  |  |
-  |  |  +--+ layup [#46]
+  |  |  +--+ layup [#51]
   |  |     |
-  |  |     +--- angles [#47]
+  |  |     +--- angles [#52]
   |  |     |
-  |  |     +--- criteria [#48]
+  |  |     +--- criteria [#53]
   |  |     |
-  |  |     +--- materials [#49]
+  |  |     +--- materials [#54]
   |  |     |
-  |  |     +--- names [#50]
+  |  |     +--- names [#55]
   |  |     |
-  |  |     +--- thicknesses [#51]
+  |  |     +--- thicknesses [#56]
   |  |     |
-  |  |     +--- non-dimensional parameters [#52]
+  |  |     +--- non-dimensional parameters [#57]
   |  |
   |  +--+ LAMINATE_2
   |  |  |
   |  :  :
   |  :  :
   |
-  +--+ materials [#53]
+  +--+ materials [#58]
   |  |
-  |  +--+ MATERIAL_1 [#54]
+  |  +--+ MATERIAL_1 [#59]
   |  |  |
-  |  |  +--- properties [#55]
+  |  |  +--- properties [#60]
   |  |
   |  +--+ MATERIAL_2
   |  |  |
   |  :  :
   |  :  :
   |
-  +--- timestamp [#56]
+  +--- timestamp [#61]
 ```
 
 #### Explanations
@@ -1379,11 +1389,29 @@ HDF5_OUTPUT.h5
     
         1. `number of eigenvalues`: Number of eigenvalues given as result
 
-12. Group of calculation module results
+12. Group of input data for buckling module
 
-13. Name of first calculation as defined in input
+13. Boundary condition in x-direction
 
-14. Global laminate strains, as explained in the [Classical Laminate Theory section](Classical-Laminate-Theory#constitutive-equation), organized columnwise:
+14. Boundary condition in y-direction
+
+15. Plate geometry, organized columnwise as:
+
+    * `length`: Length of plate
+
+    * `width`: Width of plate
+
+16. Term number of trial functions, organized columnwise as:
+
+    * `m (x)`: Term number in x-direction
+
+    * `n (y)`: Term number in y-direction
+
+17. Group of calculation module results
+
+18. Name of first calculation as defined in input
+
+19. Global laminate strains, as explained in the [Classical Laminate Theory section](Classical-Laminate-Theory#constitutive-equation), organized columnwise:
 
     * `exx`: Global strain $\varepsilon_{x}$,
 
@@ -1397,7 +1425,7 @@ HDF5_OUTPUT.h5
 
     * `kxy`: Global curvature $\kappa_{xy}$.
 
-15. Hygothermal loads (see [Classical Laminate Theory section](Classical-Laminate-Theory#constitutive-equation), organized columnwise:
+20. Hygothermal loads (see [Classical Laminate Theory section](Classical-Laminate-Theory#constitutive-equation), organized columnwise:
 
     * `nxx`: Hygrothermal section force $`n_{x,hygrotherm}`$
 
@@ -1415,9 +1443,9 @@ HDF5_OUTPUT.h5
 
     * `deltac`: Relative moisture difference $`\Delta c`$
 
-16. Group of local layer results
+21. Group of local layer results
 
-17. Local stresses, strains and reserve factors on the lower side of each layer (rowwise), organized columnwise as:
+22. Local stresses, strains and reserve factors on the lower side of each layer (rowwise), organized columnwise as:
     
     * `s11`: local layerwise longitudinal stress $`\sigma_{11}`$,
     
@@ -1433,7 +1461,7 @@ HDF5_OUTPUT.h5
     
     * `RF`: layerwise reserve factor according to the failure criterion defined.
 
-18. Local stresses, strains and reserve factors on the upper side of each layer (rowwise), organized columnwise as:
+23. Local stresses, strains and reserve factors on the upper side of each layer (rowwise), organized columnwise as:
     
     * `s11`: local layerwise longitudinal stress $`\sigma_{11}`$,
     
@@ -1449,7 +1477,7 @@ HDF5_OUTPUT.h5
     
     * `RF`: layerwise reserve factor according to the failure criterion defined.
 
-19. Mechanical loads (see [Classical Laminate Theory section](Classical-Laminate-Theory#constitutive-equation)), organized columnwise:
+24. Mechanical loads (see [Classical Laminate Theory section](Classical-Laminate-Theory#constitutive-equation)), organized columnwise:
 
     * `nxx`: Section force $`n_{x}`$
 
@@ -1463,7 +1491,7 @@ HDF5_OUTPUT.h5
 
     * `mxy`: Section moment $`m_{xy}`$
 
-20. Information on mimimum total reserve factor over all CLT calculations of the laminate, organized columnwise:
+25. Information on mimimum total reserve factor over all CLT calculations of the laminate, organized columnwise:
 
     * `RF`: Value of minimum total reserve factor
 
@@ -1473,23 +1501,11 @@ HDF5_OUTPUT.h5
 
     * `position`: Position of minimum total reserve factor on layer (possible values: upper/lower)
 
-21. Group of effective stiffnesses (see [notes on engineering constants](Calculation-module#notes-on-the-engineering-constants)).
+26. Group of effective stiffnesses (see [notes on engineering constants](Calculation-module#notes-on-the-engineering-constants)).
 
-22. Effective stiffnesses with Poisson effect
+27. Effective stiffnesses with Poisson effect
 
-23. Flexural effective stiffnesses with Poisson effect, organized columnwise:
-
-    * `Exx`: Engineering constant $`E_{x}`$ with Poisson effect
-
-    * `Eyy`: Engineering constant $`E_{y}`$ with Poisson effect
-
-    * `Gxy`: Engineering constant $`G_{xy}`$ with Poisson effect
-
-    * `vxy`: Engineering constant $`\nu_{xy}`$ with Poisson effect
-
-    * `vyx`: Engineering constant $`\nu_{yx}`$ with Poisson effect
-
-24. Membrane effective stiffnesses with Poisson effect, organized columnwise:
+28. Flexural effective stiffnesses with Poisson effect, organized columnwise:
 
     * `Exx`: Engineering constant $`E_{x}`$ with Poisson effect
 
@@ -1501,9 +1517,21 @@ HDF5_OUTPUT.h5
 
     * `vyx`: Engineering constant $`\nu_{yx}`$ with Poisson effect
 
-25. Effective stiffnesses without Poisson effect
+29. Membrane effective stiffnesses with Poisson effect, organized columnwise:
 
-26. Flexural effective stiffnesses without Poisson effect, organized columnwise:
+    * `Exx`: Engineering constant $`E_{x}`$ with Poisson effect
+
+    * `Eyy`: Engineering constant $`E_{y}`$ with Poisson effect
+
+    * `Gxy`: Engineering constant $`G_{xy}`$ with Poisson effect
+
+    * `vxy`: Engineering constant $`\nu_{xy}`$ with Poisson effect
+
+    * `vyx`: Engineering constant $`\nu_{yx}`$ with Poisson effect
+
+30. Effective stiffnesses without Poisson effect
+
+31. Flexural effective stiffnesses without Poisson effect, organized columnwise:
 
     * `Exx`: Engineering constant $`E_{x}`$ without Poisson effect
 
@@ -1511,7 +1539,7 @@ HDF5_OUTPUT.h5
 
     * `Gxy`: Engineering constant $`G_{xy}`$ without Poisson effect
 
-27. Membrane effective stiffnesses without Poisson effect, organized columnwise:
+32. Membrane effective stiffnesses without Poisson effect, organized columnwise:
 
     * `Exx`: Engineering constant $`E_{x}`$ without Poisson effect
 
@@ -1519,41 +1547,41 @@ HDF5_OUTPUT.h5
 
     * `Gxy`: Engineering constant $`G_{xy}`$ without Poisson effect
 
-28. Group of last ply failure analysis results
+33. Group of last ply failure analysis results
 
-29. Name of first last ply failure analysis as defined in input
+34. Name of first last ply failure analysis as defined in input
 
-30. Results of total reserve factors
+35. Results of total reserve factors
 
-31. Flag if fiber failure occurde before inter-fiber failure (boolean value: false/true)
+36. Flag if fiber failure occurde before inter-fiber failure (boolean value: false/true)
 
-32. Information on reserve factor of first fiber failure, organized columnwise:
+37. Information on reserve factor of first fiber failure, organized columnwise:
 
     * `RF`: Value of reserve factor of first fiber failure
 
     * `iteration`: Number of iteration in which first fiber failure occured
 
-33. Information on reserve factor of first inter-fiber failure, organized columnwise:
+38. Information on reserve factor of first inter-fiber failure, organized columnwise:
 
     * `RF`: Value of reserve factor of first inter-fiber failure
 
     * `iteration`: Number of iteration in which first inter-fiber failure occured
 
-34. Information on exceedance factor, organized columnwise:
+39. Information on exceedance factor, organized columnwise:
 
     * `RF`: Value of exceedance factor
 
     * `iteration`: Number of iteration in which exceedance factor was set
 
-35. Group of input data for last ply failure analysis
+40. Group of input data for last ply failure analysis
 
-36. Value of degradation factor
+41. Value of degradation factor
 
-37. Boolean value (`true` or `false`) specifiying if all stiffness values are reduced in case of a fiber failure
+42. Boolean value (`true` or `false`) specifiying if all stiffness values are reduced in case of a fiber failure
 
-38. Maximum allowable strain $`\varepsilon_{Allow}`$
+43. Maximum allowable strain $`\varepsilon_{Allow}`$
 
-39. Mechanical loads, organized columnwise:
+44. Mechanical loads, organized columnwise:
 
     * `nxx`: Section force $`n_{x}`$
 
@@ -1569,11 +1597,11 @@ HDF5_OUTPUT.h5
 
     * `jA`: Ultimate load factor $`j_{A}`$
 
-40. Group of iteration results
+45. Group of iteration results
 
-41. Group of results of first iteration
+46. Group of results of first iteration
 
-42. Summary of results of iteration, organized columnwise:
+47. Summary of results of iteration, organized columnwise:
 
     * `layer of failure`: Number of layer with minimum reserve factor
 
@@ -1583,9 +1611,9 @@ HDF5_OUTPUT.h5
 
     * `failure type short`: Verbosed code of failure type (relevant for minimum reserve factor) in iteration (FF - fiber failure, IFF - inter-fiber failure)
 
-43. Group of local layer results
+48. Group of local layer results
 
-44. Local stresses, strains and reserve factors on the lower side of each layer (rowwise), organized columnwise as:
+49. Local stresses, strains and reserve factors on the lower side of each layer (rowwise), organized columnwise as:
 
     * `number`: Number of layer
 
@@ -1609,7 +1637,7 @@ HDF5_OUTPUT.h5
     
     * `IFF`: flag, if fiber failure occured (true) or not (false).
 
-45. Local stresses, strains and reserve factors on the upper side of each layer (rowwise), organized columnwise as:
+50. Local stresses, strains and reserve factors on the upper side of each layer (rowwise), organized columnwise as:
 
     * `number`: Number of layer
 
@@ -1633,19 +1661,19 @@ HDF5_OUTPUT.h5
     
     * `IFF`: flag, if fiber failure occured (true) or not (false).
 
-46. Group of stacking information of laminate
+51. Group of stacking information of laminate
 
-47. Angle in degrees of each layer (layers organized rowwise)
+52. Angle in degrees of each layer (layers organized rowwise)
 
-48. Defined failure criterion of each layer (layers organized rowwise)
+53. Defined failure criterion of each layer (layers organized rowwise)
 
-49. Material name of each layer (layers organized rowwise)
+54. Material name of each layer (layers organized rowwise)
 
-50. Names of each layer (layers organized rowwise)
+55. Names of each layer (layers organized rowwise)
 
-51. Thicknesses of each layer (layers organized rowwise)
+56. Thicknesses of each layer (layers organized rowwise)
 
-52. Non-dimensional parameters (see [non-dimensional parameters](Calculation-module#5---non-dimensional-parameters)), organized columnwise:
+57. Non-dimensional parameters (see [non-dimensional parameters](Calculation-module#5---non-dimensional-parameters)), organized columnwise:
 
     * `beta_D`: Seydel's orthotropy parameter $`\beta_{D}`$,
 
@@ -1655,11 +1683,11 @@ HDF5_OUTPUT.h5
 
     * `delta_D`: Anisotropy parameter $`\delta_{D}`$.
 
-52. Group of materials´
+58. Group of materials´
 
-53. Name of first material as defined in input
+59. Name of first material as defined in input
 
-54. Material properties, organized columnwise:
+60. Material properties, organized columnwise:
 
     * `E11`: Stiffness of the layer in fiber direction $`E_{\parallel}`$
 
@@ -1747,7 +1775,7 @@ HDF5_OUTPUT.h5
 
     * `sigma_biax (TsaiWu Abaqus)`: Additional value for Tsai-Wu Abaqus failure criterion $`\sigma_{biax}`$
 
-55. Timestamp of eLamX² execution generating this output file
+61. Timestamp of eLamX² execution generating this output file
 
 ## Running multiple instances in parallel
 
