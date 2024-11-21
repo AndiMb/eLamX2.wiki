@@ -22,7 +22,7 @@ In the current version of eLamX², point loads and constant surface loads can be
 
 The load is applied exclusively to the plate. Any stiffening elements applied have no influence on the load definition. The effective direction of the load corresponds to the orientation of the z-axis. A positive load acts in the positive z-direction, a negative load in the negative z-direction. It should be noted at this point that the underlying calculation approach is based on the assumptions of Kirchhoff's plate theory. Small deflections and corresponding loads are therefore assumed. A load position corresponding to the plate coordinate system must be specified for the point load.
 
-[[images/deformation_input_load_data.png.png|Input load data]]
+[[images/deformation_input_load_data.png|Input load data]]
 
 The position specification is absolute with its origin ($`x = 0`$, $`y = 0`$) at the center of the plate. Incorrect entries, for example load application positions outside the plate area, are not yet intercepted.
 
