@@ -1,6 +1,6 @@
 ## General
 
-This module can be used to compare different micromechanical models implemented in eLamX² [[1]](#1). The representation is based on the fiber volume content of the resulting single layer material. This serves as a visual representation of the model differences, so that it can also be discussed why some models only have a limited range of validity with regard to the fiber volume content, such as the puck model.
+This module can be used to compare different micromechanical models implemented in eLamX² [[1]](#1). The representation is based on the fiber volume content of the resulting single layer material. This serves as a visual representation of the model differences, so that it can also be discussed why some models only have a limited range of validity with regard to the fiber volume content, such as the Puck model.
 
 To use the module, the definition of at least one fiber material and at least one matrix material is mandatory.
 
