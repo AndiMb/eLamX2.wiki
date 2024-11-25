@@ -10,7 +10,7 @@ The following micromechanical models are currently implemented in eLamX²:
 * Chamis [[3]](#3),
 * HSB 37102-02,
 * HalpinTsai [[4]](#4), [[5]](#5),
-* Hopkins&Chamis [[6]](#6),
+* Hopkins & Chamis [[6]](#6),
 * Rule of mixture,
 * Puck [[7]](#7).
 
