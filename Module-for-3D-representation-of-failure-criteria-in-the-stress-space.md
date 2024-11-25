@@ -15,8 +15,8 @@ The strength criteria currently implemented are:
 * Edge criterion [[12]](#12),
 * Mayes criterion [[13]](#13).
 
-Note on the FMC criterion:
-From the source [[7]](#7), equation 10b is used instead of the preferred equation 11a in the source. Both equations are only identical for a reserve factor of 1, i.e. for the actual fracture condition. When using equation 11a, it is no longer possible to factor out the reserve factor when multiplying all voltage components by a reserve factor. This means that when using equation 11a, it is no longer possible to multiply all loads by a factor of 10 in the case of a reserve factor of 0.1 and thus achieve a reserve factor of 1. The behavior of the failure criterion becomes non-linear through the use of equation 11a. It is assumed that eLamX² users do not expect such behavior, which could lead to larger errors.
+Note on the [[FMC|Failure Mode Concept (FMC) criterion]]. criterion:
+From source [[7]](#7), equation 10b is used instead of the preferred equation 11a in the source. Both equations are only identical for a reserve factor of 1, i.e. for the actual fracture condition. When using equation 11a, it is no longer possible to factor out the reserve factor when multiplying all voltage components by a reserve factor. This means that when using equation 11a, it is no longer possible to multiply all loads by a factor of 10 in the case of a reserve factor of 0.1 and thus achieve a reserve factor of 1. The behavior of the failure criterion becomes non-linear through the use of equation 11a. It is assumed that eLamX² users do not expect such behavior, which could lead to significant errors.
 In addition, a check is introduced that the numerator must always remain positive in order to avoid mathematically impermissible operations during the exponentiation with m.
 
 ## Structure
