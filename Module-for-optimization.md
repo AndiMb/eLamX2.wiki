@@ -16,7 +16,7 @@ In this module, the layer data (e.g. material, failure criterion and thickness) 
 
 3 - Plate buckling and calculations are listed in the constraint list.
 
-4 - The properties of the consraint are defined in this area.
+4 - The properties of the constraint are defined in this area.
 
 [[images/constraint_definition.png|Constraint definition]]
 
@@ -44,8 +44,12 @@ By editing you can add new laminate.
 
 The button is used to cancel the optimization.
 
-5 - Results
+5 - Result summary
 
 This field shows the results (best laminate, reserve factor, number of layers, number of restriction evaluations).
 
-[[images/Optimierungen.png|Optimization]]
+6 - Optimization history
+
+The diagram gives information about the progress of the optimizaiton by plotting the number of layers and the minimum reserve factor over the number of constraint evaluations.
+
+[[images/optimization.png|Optimization]]
