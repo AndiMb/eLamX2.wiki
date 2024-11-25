@@ -1,8 +1,10 @@
 ## General
 
+This module allows to calculate the stress invcrease around holes in the laminate.
+
 ## Structure
 
-[[images/Berechnung_der_Spannung_um_Loecher.png|Calculation of the stress around holes]]
+[[images/cut-out_calculation.png|Calculation of the stress around holes]]
 
 ### 1 - Input variables
 
