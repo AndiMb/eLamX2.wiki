@@ -104,21 +104,21 @@ These buttons can be used to edit the result view of the rectangular plate. The 
 
 ## Definition of stiffening elements
 
-[[images/versteifungsassistent1.PNG|Stiffening assistant 1]]
+[[images/stiffener_assistant_1.png|Stiffener assistant 1]]
 
 The stiffening wizard is used to define stiffening elements. You must first select the cross-section of the stiffener. The following cross-sections are available for this:
 
-[[images/FreieEingabeVersteifung.png]] - Free stiffener cross-section by defining the modulus of elasticity E, the second-order moment of inertia I, shear modulus G and torsional area moment J
+[[images/FreieEingabeVersteifung.png]] - Free stiffener cross-section by defining the elastic modulus E, the second-order moment of inertia I, shear modulus G and torsional area moment J
 
-[[images/IVersteifung.png]] - I-cross-section defined by height, width, modulus of elasticity E and shear modulus G
+[[images/IVersteifung.png]] - I-cross-section defined by height, width, elastic modulus E and shear modulus G
 
-[[images/TVersteifung.png]] - T-cross-section defined by base height, base width, web height, web width, modulus of elasticity E and shear modulus G
+[[images/TVersteifung.png]] - T-cross-section defined by flange height, flange width, web height, web width, elastic modulus E and shear modulus G
 
 The further modeling of the stiffening elements depends on the respective type. 
 
-[[images/versteifungsassistent2.PNG|Stiffening assistant 2]]
+[[images/stiffener_assistant_2.png|Stiffener assistant 2]]
 
-[[images/versteifungsassistent3.PNG|Stiffening assistant 3]]
+[[images/stiffener_assistant_3.png|Stiffener assistant 3]]
 
 In general, the direction of the reinforcement must be specified. The orientation indicates the axis of the plate to which the stiffening element should run parallel. In addition to the mechanical and geometric characteristics of the stiffening elements, their position must also be specified. This value is absolute and therefore not linked to the size of the plate. They refer to the coordinate system shown in the 3D view. If the dimensions of the plate are changed, the position of the stiffening elements remains constant. Only arrangements of stiffening elements within the plate geometry make sense. If stringers are nevertheless defined outside the plate boundaries, these are initially displayed in the table of stiffening elements and in the 3D view, but are not taken into account during the calculation.
 
