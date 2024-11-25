@@ -9,7 +9,7 @@ The following models are currently implemented in eLamX²:
 
 ## Structure
 
-[[images/spring_in.png|SpringIn module]]
+[[images/spring-in_module.png|SpringIn module]]
 
 ### 1 - Input variables
 
@@ -17,17 +17,17 @@ In this area, the general inputs are made independently of the laminate.
 
 First, the model must be selected here and the corresponding model parameters specified. In addition, variables such as the initial angle, the initial radius, the coefficient of thermal expansion in the thickness direction $\alpha_{T,thickness}$, the base temperature or room temperature $T_{base}$ and the curing temperature $T_{curing}$ must be specified. During the calculation, it is assumed that the hardening temperature $T_{hardening}$ is cooled down to the base temperature $T_{base}$.
 
-Finally, the direction of the laminate must be specified as the circumferential direction of the radius. You can choose between the 0° and 90° direction. 
+Finally, the direction of the laminate must be specified as the circumferential direction of the radius. It is possible to choose between the 0° and 90° direction. 
 
 ### 2 - Calculate button
 
 Pressing the Calculate button provides the angle change and the new angle.
 
-If the laminate structure is asymmetrical, the following warning message is displayed.
+If the laminate is asymmetrical, the following warning message is displayed.
 
 [[images/warning_asymmetrical.png]]
 
-Despite the warning message, the Spring-In module of eLamX² can also be called up for asymmetrical laminates. In this case, the user is responsible for checking the meaningfulness of the results.
+Despite the warning message, the Spring-In module of eLamX² can also be called up for asymmetrical laminates. In this case, the user is responsible for checking the plausibility of the results.
 
 ### 3 - Result output
 
