@@ -8,14 +8,15 @@ The following micromechanical models are currently implemented in eLamX²:
 
 * Abolin'sh [[2]](#2),
 * Chamis [[3]](#3),
+* HSB 37102-02,
 * HalpinTsai [[4]](#4), [[5]](#5),
 * Hopkins&Chamis [[6]](#6),
-* Mixture rule,
+* Rule of mixture,
 * Puck [[7]](#7).
 
 ## Structure
 
-[[images/mikromechanik.png|Micromechanics module]]
+[[images/micromechanics.png|Micromechanics module]]
 
 ### 1 - Selection of the fiber and matrix material
 
@@ -28,13 +29,13 @@ This is done using the two combo boxes.
 The representation is always carried out for a stiffness property of the single layer material. The following properties are available for selection:
 
 * Young's modulus in fiber direction $E_{\parallel}$,
-* E-modulus transverse to the fiber direction $E_{\perp}$,
+* Young's modulus transverse to the fiber direction $E_{\perp}$,
 * Transverse contraction number $\nu_{\parallel \perp}$,
-* shear modulus $G_{\parallel \perp}$.
+* Shear modulus $G_{\parallel \perp}$.
 
 ### 3 - Selection of the micromechanical model
 
-This table lists all available micromechanical models. At this point, you can use the checkbox to select which models should ultimately be displayed. In order to be able to quickly assign the models to the graphs, the legend is located under the graph and the colors are also displayed in the table.
+This table lists all available micromechanical models. At this point, you can use the checkbox to select which models should be displayed. In order to be able to quickly assign the models to the graphs, the legend is located under the graph and the colors are also displayed in the table.
 
 ### 4 - Representation
 
