@@ -21,7 +21,7 @@ In addition, a check is introduced that the numerator must always remain positiv
 
 ## Structure
 
-[[images/versagensansicht3d.png|Failureview 3D]]
+[[images/failureview3d.png|Failureview 3D]]
 
 ### 1 - Selection of criteria
 
