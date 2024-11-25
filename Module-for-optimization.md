@@ -6,25 +6,25 @@
 
 In this module, the layer data (e.g. material, failure criterion and thickness) are specified first. 
 
-[[images/Lagendaten.png|Layer data]]
+[[images/layer_data.png|Layer data]]
 
-### 2nd restriction definition
+### 2nd constraint definition
 
 1 - In the first step, select between calculation and plate buckling.
 
-2 - Then confirm the restriction definition.
+2 - Then confirm the constraint definition.
 
-3 - Plate buckling and calculations are listed in the restriction list.
+3 - Plate buckling and calculations are listed in the constraint list.
 
-4 - The properties of the restriction are defined in this area.
+4 - The properties of the consraint are defined in this area.
 
-[[images/Restriktionsdefinition.png|Restrictiondefinition]]
+[[images/constraint_definition.png|Constraint definition]]
 
 ### 3rd algorithm
 
-This is where you define the optimization algorithm (branch-and-bound algorithm, genetic algorithm, sequential decision algorithm or Todoroki algorithm).
+This is where you define the optimization algorithm (Branch and Bound Algorithm, Genetic Algorithm, Sequential Decision Algorithm or Todoroki Algorithm).
 
-[[images/Algorithmus.png|Algorithm]]
+[[images/algorithm.png|Algorithm]]
 
 ### 4th optimization
 
