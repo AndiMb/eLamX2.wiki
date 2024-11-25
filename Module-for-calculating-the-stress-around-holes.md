@@ -1,6 +1,6 @@
 ## General
 
-This module allows to calculate the stress invcrease around holes in the laminate.
+This module allows to calculate the stress increase around holes in the laminate.
 
 ## Structure
 
