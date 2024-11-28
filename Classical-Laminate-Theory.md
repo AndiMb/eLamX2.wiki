@@ -59,7 +59,7 @@ In the next step, the laminate stiffness matrices $\mathbf{A}$, $\mathbf{B}$ and
 ```
 
 ```math
-\mathbf{B} = \sum_{i=1}^{N} \left(\mathbf{Q}_{glob,i} \cdot t_{i} \cdot z_{m,i} \right) \ ,
+\mathbf{B} = \sum_{i=1}^{N} \left(\mathbf{Q}_{glob,i} \cdot t_{i} \cdot \left( z_{m,i} + z_{offset} \right) \right) \ ,
 ```
 
 ```math
