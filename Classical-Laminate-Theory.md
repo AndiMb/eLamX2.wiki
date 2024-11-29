@@ -67,9 +67,9 @@ In the next step, the laminate stiffness matrices $\mathbf{A}$, $\mathbf{B}$ and
 ```
 where $`z_{m,i}`$ defines the through-thickness coordinate $`z`$ of the midplane of layer $`i`$ and $`z_{offset}`$ is an offset of the laminate in z-direction specified in the laminate editor ($`z_{offset} = 0`$ by default). Depending on the sorting of the laminate in the laminate editor of eLamX² (see [[laminate editor|The laminate editor]]), layer $i = 1$ is either on the top or bottom of the laminate, as detailed in the figure below.
 
-[[/images/layer_sorting_offset.png|Illustration of z-axis orientation depending on settings in laminate editor with offset]]
+[[/images/layer_sorting_offset_1.png|Illustration of z-axis orientation depending on settings in laminate editor with offset]]
 
-[[/images/layer_sorting.png|Illustration of z-axis orientation depending on settings in laminate editor without offset]]
+[[/images/layer_sorting_offset_2.png|Illustration of z-axis orientation depending on settings in laminate editor with offset]]
 
 ## Constitutive equation
 
