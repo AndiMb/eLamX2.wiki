@@ -28,7 +28,7 @@ In standard usage, a regular eLamX² file can be used as an input. In the easies
 
 For using the reduced input file, the additional argument `-b` has to be used. Ending convention of the reduced input file is `*.elamxb`. An exemplary call of eLamX² using a reduced input file is:
 
-    $ELAMX_EXEC -J-Dnetbeans.logger.console=false --nosplash --nogui -J-Djava.awt.headless=true -b -i"REDUCED_INPUT.elamx" -o"OUTPUT.txt"
+    $ELAMX_EXEC -J-Dnetbeans.logger.console=false --nosplash --nogui -J-Djava.awt.headless=true -b -i"REDUCED_INPUT.elamxb" -o"OUTPUT.txt"
 
 #### General file organization    
 
@@ -215,8 +215,6 @@ It is followed by the elements defining the material properties. In the followin
 
 * `<RShear>????</RShear>`: Shear strength (floating point number)
 
-* `<nue12>????</nue12>`: Poisson's ratio (floating point number)
-
 ###### Optional elements
 
 Optionally, a failure criterion can be defined for each material. In this case, the respective failure criterion is used as the default failure criterion for any layer of this material, unless another failure criterion is specified in the layer definition of the laminate. The failure criterion is defined by
@@ -251,11 +249,11 @@ can be specified. In this case, a copy of the material is created internally whi
 
 * `<G23>????</G23>`: Shear modulus 23 of the layer (floating point number - _currently not used_)
 
-Material properties which are not specified in the _buckling_ block are copied from the original material's definition. Naming of the material with properties set in the _buckling_ block is "_MAT_NAME_ Buckling" in the GUI and batch-output.
+Material properties which are not specified in the _buckling_ block are copied from the original material's definition. The naming of the material with properties set in the _buckling_ block is "_MAT_NAME_ Buckling" in the GUI and batch-output.
 
 ##### Laminates block
 
-The _laminates_ block is the first block of the reduced input file. It starts with `<laminates>` and is ended by `</laminates>`. In between, laminates and calculations can be specified.
+The _laminates_ block is the second block of the reduced input file. It starts with `<laminates>` and is ended by `</laminates>`. In between, laminates and calculations can be specified.
 
 Mandatory and optional elements are explained by the following example:
 
@@ -454,9 +452,9 @@ The boundary conditions specified by `bcx` and `bcy` are coded as:
 * `0`: SS (simply supported - simply supported)
 * `1`: CC (clamped - clamped)
 * `2`: CF (clamped - free)
-* `3`: CF (free - free)
-* `4`: CF (simply supported - clamped)
-* `5`: CF (simply supported - free)
+* `3`: FF (free - free)
+* `4`: SC (simply supported - clamped)
+* `5`: SF (simply supported - free)
 
 *Remark on dedicated buckling material properties*
 
@@ -464,7 +462,7 @@ In case of a [laminate](#laminates-block) using materials with dedicated [buckli
 
 *Remark on asymmetrical laminates*
 
-In case of an asymmetrical laminate, wo stability analyses will be created internally. Besides a [[stability analysis|Stability analysis]] with the [original D-matrix](stability-module#original), a second analysis using the [D-tilde approximation](stability-module#widetilded-approximation) for asymmetrical laminates will be performed. Naming of the latter is set as "_BUCKLING_NAME_ Dtilde-option" in the GUI and batch-output.
+In case of an asymmetrical laminate, two stability analyses will be created internally. Besides a [[stability analysis|Stability analysis]] with the [original D-matrix](stability-module#original), a second analysis using the [D-tilde approximation](stability-module#widetilded-approximation) for asymmetrical laminates will be performed. Naming of the latter is set as "_BUCKLING_NAME_ Dtilde-option" in the GUI and batch-output.
 
 ###### Last ply failure analysis definition
 
@@ -488,13 +486,13 @@ where `LAST_PLY_FAILURE_ANALYSIS_NAME` is an arbitrary name of the last ply fail
 
 * `degrade_all_on_fibre_failure`: Boolean value (`true` or `false`) specifiying if all stiffness values are reduced in case of a fiber failure
 
-The load is specified by a [loadcase](#load-case-defintion), which has to be defined before, by referring to its name:
+The load is specified by a [loadcase](#load-case-definition), which has to be defined before, by referring to its name:
 
 ```xml
                 <loadcase>LOAD_CASE_NAME</loadcase>
 ```
 
-If an ultimate load factor is specified in the [loadcase](#load-case-defintion), it is used as the load factor $`j_{A}`$ in the last ply failure analysis. Otherwise, $`j_{A} = 1.0`$ is assumed.
+If an ultimate load factor is specified in the [loadcase](#load-case-definition), it is used as the load factor $`j_{A}`$ in the last ply failure analysis. Otherwise, $`j_{A} = 1.0`$ is assumed.
 
 Furthermore, the following elements define the last ply failure analysis:
 
@@ -817,7 +815,7 @@ For each [calculation](#calculation-definition) defined, an output is given as s
 
 First, the specified mechanical and hygrothermal loads are given.
 
-As results, the global strains ae followed by the local layer results. With reference to the [Classical Laminate Theory section](Classical-Laminate-Theory#layerwise-strains-and-stresses), the columns of the local layer results are:
+As results, the global strains are followed by the local layer results. With reference to the [Classical Laminate Theory section](Classical-Laminate-Theory#layerwise-strains-and-stresses), the columns of the local layer results are:
 
 * `zmi`: z-coordinate of the midsurface of the layer,
 * `s11`: local layerwise longitudinal stress $`\sigma_{11}`$,
@@ -1421,7 +1419,7 @@ HDF5_OUTPUT.h5
 
     * `kxx`: Global curvature $\kappa_{x}$,
 
-    * `kxx`: Global curvature $\kappa_{y}$,
+    * `kyy`: Global curvature $\kappa_{y}$,
 
     * `kxy`: Global curvature $\kappa_{xy}$.
 
@@ -1569,7 +1567,7 @@ HDF5_OUTPUT.h5
 
 39. Information on exceedance factor, organized columnwise:
 
-    * `RF`: Value of exceedance factor
+    * `EF`: Value of exceedance factor
 
     * `iteration`: Number of iteration in which exceedance factor was set
 
@@ -1683,7 +1681,7 @@ HDF5_OUTPUT.h5
 
     * `delta_D`: Anisotropy parameter $`\delta_{D}`$.
 
-58. Group of materials´
+58. Group of materials
 
 59. Name of first material as defined in input
 
@@ -1695,7 +1693,7 @@ HDF5_OUTPUT.h5
 
     * `v12`: Poisson's ratio $`\nu_{\parallel\perp}`$
 
-    * `G12`: Shear modulus $`\G_{\parallel\perp}`$
+    * `G12`: Shear modulus $`G_{\parallel\perp}`$
 
     * `rho`: Density $`\rho`$
 
