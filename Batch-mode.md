@@ -14,7 +14,7 @@ Generally, eLamX² is called in batch mode by executing the command
 
 where `INPUT.elamx` is the filename of a regular eLamX² file (ending `*.elamx`) to be processed and `OUTPUT.txt` the filename of the output file to which the reults are written.
 
-If the argument `-i` is omitted, the results are directly written to the standard output.
+If the argument `-o` is omitted, the results are directly written to the standard output.
 
 ## Input files
 
