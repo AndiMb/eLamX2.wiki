@@ -19,13 +19,13 @@ as well as
 Based on the input data, the local layer stiffness matrix $\mathbf{Q}_{loc,i}$ is calculated for each layer:
 
 ```math
-\mathbf{Q}_{loc,i} = \frac{1}{1 - \nu_{\parallel \perp,i} \cdot \nu_{\perp \parallel,i}} \cdot \left[\begin{array}
-\ E_{\parallel,i} & E_{\parallel,i} \cdot \nu_{\perp \parallel,i} & 0 \\
+\mathbf{Q}_{loc,i} = \frac{1}{1 - \nu_{\parallel \perp,i} \cdot \nu_{\perp \parallel,i}} \cdot \left[\begin{array}{ccc}
+E_{\parallel,i} & E_{\parallel,i} \cdot \nu_{\perp \parallel,i} & 0 \\
 E_{\perp,i} \cdot \nu_{\parallel \perp,i} & E_{\perp,i} & 0 \\
 0 & 0 & G_{\parallel \perp,i}
 \end{array}\right]
-= \frac{1}{1 - \nu_{\parallel \perp,i} \cdot \nu_{\perp \parallel,i}} \cdot \left[\begin{array}
-\ E_{\parallel,i} & E_{\parallel,i} \cdot \nu_{\perp \parallel,i} & 0 \\
+= \frac{1}{1 - \nu_{\parallel \perp,i} \cdot \nu_{\perp \parallel,i}} \cdot \left[\begin{array}{ccc}
+E_{\parallel,i} & E_{\parallel,i} \cdot \nu_{\perp \parallel,i} & 0 \\
 E_{\parallel,i} \cdot \nu_{\perp \parallel,i} & E_{\perp,i} & 0 \\
 0 & 0 & G_{\parallel \perp,i}
 \end{array}\right] \ .
