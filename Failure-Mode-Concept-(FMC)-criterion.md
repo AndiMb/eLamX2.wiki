@@ -1,3 +1,4 @@
+
 This article describes the implementation of the Failure Mode Concept (FMC) criterion developed by Cuntze [[1]](#1), [[2]](#2) in eLamX².
 
 ## Input values
@@ -14,13 +15,13 @@ As input values, the following laminate properties have to be set:
 
 ## Failure criterion
 
-The failure criterion is evaluated for each laminate layer $i$ individually. Basis are the layer stress in longitudinal direction $\sigma_{1,i}$ and transverse direction $\sigma_{2,i}$, as well as the shear stress $\tau_{i}$. These are obtained by the [[Classical Laminate Theory]]:
+The failure criterion is evaluated for each laminate layer $i$ individually. Basis are the layer stress in longitudinal direction $\sigma_{\parallel,i}$ and transverse direction $\sigma_{\perp,i}$, as well as the shear stress $\tau_{i}$. These are obtained by the [[Classical Laminate Theory]]:
 
 ```math
 \vec{\sigma}_{loc,i} =
 \left[\begin{array}{c}
-\sigma_{1,i} \\
-\sigma_{2,i} \\
+\sigma_{\parallel,i} \\
+\sigma_{\perp,i} \\
 \tau_{i}
 \end{array}\right] \ .
 ```
@@ -30,8 +31,8 @@ First, the failure functions are calculated for fiber failure
 ```math
 F_{\parallel,i} =
 \begin{cases}
-    \left(\frac{\sigma_{1,i}}{X_{t,i}}\right)^m & \text{if } \sigma_{1,i} \geq 0 \\
-    \left(\frac{-\sigma_{1,i}}{X_{c,i}}\right)^m & \text{otherwise}
+    \left(\frac{\sigma_{\parallel,i}}{X_{t,i}}\right)^m & \text{if } \sigma_{\parallel,i} \geq 0 \\
+    \left(\frac{-\sigma_{\parallel,i}}{X_{c,i}}\right)^m & \text{otherwise}
 \end{cases}
 ```
 
@@ -40,8 +41,8 @@ and inter-fiber failure
 ```math
 F_{\perp,i} =
 \begin{cases}
-    \left(\frac{\sigma_{2,i}}{Y_{t,i}}\right)^m & \text{if } \sigma_{2,i} \geq 0 \\
-    \left(\frac{-\sigma_{2,i}}{Y_{c,i}}\right)^m & \text{otherwise}
+    \left(\frac{\sigma_{\perp,i}}{Y_{t,i}}\right)^m & \text{if } \sigma_{\perp,i} \geq 0 \\
+    \left(\frac{-\sigma_{\perp,i}}{Y_{c,i}}\right)^m & \text{otherwise}
 \end{cases} \ .
 ```
 
@@ -50,18 +51,18 @@ In the next step, the matrix shear failure function is applied. Hereby, the impl
 ```math
 F_{\perp\parallel,i} =
 \begin{cases}
-    \left(\frac{\left\vert \sigma_{2,i} \right\vert + \mu_{\perp\parallel}\cdot\sigma_{1,i}}{SC}\right)^m & \text{if } \left\vert \sigma_{2,i} \right\vert \neq 0 \text{ and } \left(\left\vert \sigma_{2,i} \right\vert + \mu_{\perp\parallel}\cdot\sigma_{1,i}\right) > 0 \\
+    \left(\frac{\left\vert \sigma_{\perp,i} \right\vert + \mu_{\perp\parallel}\cdot\sigma_{\parallel,i}}{SC}\right)^m & \text{if } \left\vert \sigma_{\perp,i} \right\vert \neq 0 \text{ and } \left(\left\vert \sigma_{\perp,i} \right\vert + \mu_{\perp\parallel}\cdot\sigma_{\parallel,i}\right) > 0 \\
     0 & \text{otherwise}
 \end{cases} \ .
 ```
 
 Then, the failure mode for layer $i$ is determined as follows:
 
-* if $`F_{\parallel,i} > F_{\perp,i}`$ and $`F_{\parallel,i} > F_{\perp\parallel,i}`$ with $`\sigma_{1,i} \geq 0`$: _fiber failure tension_,
-* if $`F_{\parallel,i} > F_{\perp,i}`$ and $`F_{\parallel,i} > F_{\perp\parallel,i}`$ with $`\sigma_{1,i} < 0`$: _fiber failure compression_,
+* if $`F_{\parallel,i} > F_{\perp,i}`$ and $`F_{\parallel,i} > F_{\perp\parallel,i}`$ with $`\sigma_{\parallel,i} \geq 0`$: _fiber failure tension_,
+* if $`F_{\parallel,i} > F_{\perp,i}`$ and $`F_{\parallel,i} > F_{\perp\parallel,i}`$ with $`\sigma_{\parallel,i} < 0`$: _fiber failure compression_,
 * if $`F_{\parallel,i} > F_{\perp,i}`$ and $`F_{\parallel,i} \leq F_{\perp\parallel,i}`$: _matrix failure shear_,
-* if $`F_{\parallel,i} \leq F_{\perp,i}`$ and $`F_{\perp,i} > F_{\perp\parallel,i}`$ with $`\sigma_{2,i} \geq 0`$: _matrix failure tension_,
-* if $`F_{\parallel,i} \leq F_{\perp,i}`$ and $`F_{\perp,i} > F_{\perp\parallel,i}`$ with $`\sigma_{2,i} < 0`$: _matrix failure compression_,
+* if $`F_{\parallel,i} \leq F_{\perp,i}`$ and $`F_{\perp,i} > F_{\perp\parallel,i}`$ with $`\sigma_{\perp,i} \geq 0`$: _matrix failure tension_,
+* if $`F_{\parallel,i} \leq F_{\perp,i}`$ and $`F_{\perp,i} > F_{\perp\parallel,i}`$ with $`\sigma_{\perp,i} < 0`$: _matrix failure compression_,
 * if $`F_{\parallel,i} \leq F_{\perp,i}`$ and $`F_{\perp,i} \leq F_{\perp\parallel,i}`$: _matrix failure shear_.
 
 The total reserve factor for layer $i$ is finally determined as:
