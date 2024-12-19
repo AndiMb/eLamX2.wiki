@@ -51,7 +51,7 @@ In the next step, the matrix shear failure function is applied. Hereby, the impl
 ```math
 F_{\perp\parallel,i} =
 \begin{cases}
-    \left(\frac{\left\vert \sigma_{\perp,i} \right\vert + \mu_{\perp\parallel}\cdot\sigma_{\parallel,i}}{SC}\right)^m & \text{if } \left\vert \sigma_{\perp,i} \right\vert \neq 0 \text{ and } \left(\left\vert \sigma_{\perp,i} \right\vert + \mu_{\perp\parallel}\cdot\sigma_{\parallel,i}\right) > 0 \\
+    \left(\frac{\left\vert \tau_{i} \right\vert + \mu_{\perp\parallel}\cdot\sigma_{\perp,i}}{SC}\right)^m & \text{if } \left\vert \tau_{i} \right\vert \neq 0 \text{ and } \left(\left\vert \tau_{i} \right\vert + \mu_{\perp\parallel}\cdot\sigma_{\perp,i}\right) > 0 \\
     0 & \text{otherwise}
 \end{cases} \ .
 ```
