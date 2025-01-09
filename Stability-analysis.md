@@ -2,6 +2,27 @@ eLamX² allows the calculation of eigenvalues and eigenmodes of buckling for pla
 
 The theory implemented in eLamX² is outlined in the following article.
 
+## General remark
+
+In eLamX², the origin of the coordinate system is in the center of the plate. Therefore, the coordinate's ranges are
+
+```math
+\begin{array}{c}
+-\frac{L}{2} \leq x \leq \frac{L}{2} \ , \\
+-\frac{W}{2} \leq y \leq \frac{W}{2} \ ,
+\end{array}
+```
+with $`L`$ being the length and $`W`$ being the width of the plate.
+
+For simplification, in the following a coordinate system with its origin at the lower left corner of the plate is used instead:
+
+```math
+\begin{array}{c}
+0 \leq x \leq a \ , \\
+0 \leq y \leq b \ .
+\end{array}
+```
+
 ## Basics
 
 Basis is the weak form according to the principle of the minimum virtual energy of a rectangular composite plate with symmetric layup [[1]](#1). For the stability analysis, the basic equation is formed by the Eigenvalue problem
