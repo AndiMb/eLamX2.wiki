@@ -215,7 +215,7 @@ On this basis, the local stresses at position $z$ in each layer $i$ are determin
 
 ```
 
-taking the [local layer stiffness matrix](#local-layer-stiffness-matrix) $`\mathbf{Q}_{loc,i}`$ into account.
+taking the [local layer stiffness matrix](#local-layer-stiffness-matrix) $`\mathbf{Q}_{loc,i}`$ into account. In eLamX², the stresses and strains are evaluated at the top and bottom of each layer.
 
 ### Global layerwise stresses
 
