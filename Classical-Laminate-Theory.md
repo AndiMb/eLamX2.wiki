@@ -65,7 +65,8 @@ In the next step, the laminate stiffness matrices $\mathbf{A}$, $\mathbf{B}$ and
 ```math
 \mathbf{D} = \sum_{i=1}^{N} \left[\mathbf{Q}_{glob,i} \cdot t_{i} \cdot \left(\frac{t_{i}^2}{12} + \left(z_{m,i} + z_{offset}\right)^2 \right) \right] \ ,
 ```
-where $`z_{m,i}`$ defines the through-thickness coordinate $`z`$ of the midplane of layer $`i`$ and $`z_{offset}`$ is an offset of the laminate in z-direction specified in the laminate editor ($`z_{offset} = 0`$ by default). Depending on the sorting of the laminate in the laminate editor of eLamX² (see [[laminate editor|The laminate editor]]), layer $i = 1$ is either on the top or bottom of the laminate, as detailed in the figure below.
+
+where $`z_{m,i}`$ defines the through-thickness coordinate $`z`$ of the midplane of layer $`i`$ with reference to the midsurface. Transformation to the reference surface is done by the offset $`z_{offset}`$, representing an offset of the laminate in the z-direction as specified in the laminate editor ($`z_{offset} = 0`$ by default). For $`z_{offset} = 0 `$, the reference surface is at the midsurface of the laminate. Depending on the sorting of the laminate in the laminate editor of eLamX² (see [[laminate editor|The laminate editor]]), layer $i = 1$ is either on the top or bottom of the laminate, as detailed in the figure below.
 
 [[/images/layer_sorting_offset_1.png|Illustration of z-axis orientation depending on settings in laminate editor with offset]]
 
