@@ -15,7 +15,7 @@ As input values, the following laminate properties have to be set:
 
 ## Failure criterion
 
-The failure criterion is evaluated for each laminate layer $i$ individually. Basis are the layer stress in longitudinal direction $\sigma_{\parallel,i}$ and transverse direction $\sigma_{\perp,i}$, as well as the shear stress $\tau_{i}$. These are obtained by the [[Classical Laminate Theory]]:
+The failure criterion is evaluated for each laminate layer $i$ individually. Basis are the layer stress in longitudinal direction $\sigma_{\parallel,i}$ and transverse direction $\sigma_{\perp,i}$, as well as the shear stress $\tau_{i}$. These are obtained by the [[Classical Laminate Theory]]
 
 ```math
 \vec{\sigma}_{loc,i} =
@@ -23,8 +23,10 @@ The failure criterion is evaluated for each laminate layer $i$ individually. Bas
 \sigma_{\parallel,i} \\
 \sigma_{\perp,i} \\
 \tau_{i}
-\end{array}\right] \ .
+\end{array}\right]
 ```
+
+at the top and bottom surface of the laminate. In the following, evaluation of the failure criterion is done at the top and bottom of each layer.
 
 First, the failure functions are calculated for fiber failure
 
