@@ -35,7 +35,7 @@ In the following table, the units of eLamX² input and output values are exempli
 | Humidity difference           | $\Delta c$ | [%]                            |
 | A-matrix entries              | $A_{ij}$   | [N]/[mm]                       |
 | B-matrix entries              | $B_{ij}$   | [N]                            |
-| D-matrix entries              | $C_{ij}$   | [N][mm]                        |
+| D-matrix entries              | $D_{ij}$   | [N][mm]                        |
 
 ## Coordinate systems
 
