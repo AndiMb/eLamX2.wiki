@@ -88,7 +88,7 @@ Wird ein Element, z.B. ein Werkstoff, im Projektexplorer oder in einem anderen U
 
 ### 10 - Editorbereich
 
-In diesem Bereich des Hauptfensters werden alle anderen Unterfenster angezeigt, wie z.B. der Laminat-Editor.
+In diesem Bereich des Hauptfensters werden alle anderen Unterfenster angezeigt, wie z.B. der Laminateditor.
 
 ### 11 - Fortschrittsbalken
 
