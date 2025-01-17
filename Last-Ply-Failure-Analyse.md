@@ -6,7 +6,7 @@ Die Analyse des Versagens der letzten Lage ermöglicht eine Degradationsanalyse 
 
 Das allgemeine Verfahren ist in dem nachstehenden Flussdiagramm dargestellt.
 
-Darauf aufbauend wird im Folgenden der iterative Analyseprozess erläutert. Dabei wird das Flussdiagramm durch römische Ziffern in Form von grünen Punkten gekennzeichnet.
+Darauf aufbauend wird im Folgenden der iterative Analyseprozess erläutert. Dabei wird das Flussdiagramm durch römische Ziffern in grünen Punkten gekennzeichnet.
 
 [[images/Last_Ply_Failure_Analysis_Flowchart.png|Last ply failure analysis flowchart]]
 
