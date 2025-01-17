@@ -16,7 +16,7 @@ Die Nummerierung/Auflistung der Einzellagen und das globale Koordinatensystem h√
 7. Lage
 8. Lage
 
-Wie in Abschnitt [4 - Orientierung der z-Achse] (#4---orientierung-der-z-achse) beschrieben, kann die Nummerierung umgekehrt werden, um sicherzustellen, dass sich Schicht 1 an der negativsten z-Koordinate befindet:
+Wie in Abschnitt [4 - Orientierung der z-Achse](#4---orientierung-der-z-achse) beschrieben, kann die Nummerierung umgekehrt werden, um sicherzustellen, dass sich Schicht 1 an der negativsten z-Koordinate befindet:
 
 1. Lage
 2. Lage
