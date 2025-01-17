@@ -77,7 +77,7 @@ The laminate structure entered can be modified using these buttons. The buttons 
 
 [[images/bottom.png]] - Add selected layers: Adds all selected layers in the desired number again at the end of the laminate or at the symmetry plane.
 
-### 5 - Laminate information
+### 6 - Laminate information
 
 This section of the window provides some information about the laminate:
 
