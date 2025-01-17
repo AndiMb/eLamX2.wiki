@@ -1,10 +1,10 @@
 ## Aufbau
 
-[[/images/hauptfenster.png|Das Hauptfenster]]
+[[/images/main_window.png|Das Hauptfenster]]
 
-### 1 - Dateimanagement
+### 1 - Dateiverwaltung
 
-Die Dateimanagementoptionen umfassen die Erstellung eines neuen, die Öffnung eines existierenden und das Speichern eines erstellten Projektes. Die Projekte werden als Dateien mit der Endung ".elamx" an einem beliebigen Ort auf dem Nutzer-PC gespeichert. In der Datei werden ausschließlich alle Eingabegrößen aber keine Ergebnisse abgespeichert. Ergebnisse können separat exportiert werden. Bei den eLamX²-Dateien handelt es sich um XML-Dateien, welche bei Bedarf mit einem beliebigen Text- bzw. XML-Editor bearbeitet werden können. Zur Ausführung von Berechnungen ist eine Speicherung des Projektes nicht notwendig.
+Die Dateiverwaltung bietet die Möglichkeit, ein neues Projekt zu erstellen, ein bestehendes Projekt zu öffnen und ein erstelltes Projekt zu speichern. Die Projekte werden als Dateien mit der Endung „.elamx“ an einem beliebigen Ort auf dem Rechner des Benutzers gespeichert. In der Datei werden nur alle Eingabevariablen, aber keine Ergebnisse gespeichert. Die Ergebnisse können separat exportiert werden. Die eLamX²-Dateien sind XML-Dateien, die bei Bedarf mit einem beliebigen Text- oder XML-Editor bearbeitet werden können. Es ist nicht notwendig, das Projekt zu speichern, um die Berechnungen durchzuführen.
 
 [[/images/filenew24.png]] - Neues Projekt
 
@@ -14,27 +14,27 @@ Die Dateimanagementoptionen umfassen die Erstellung eines neuen, die Öffnung ei
 
 ### 2 - Export
 
-Mit diesen Funktionen ist es möglich, die mit eLamX² erzeugten Daten oder Bilder zu exportieren. So können sämtliche Diagramme und 3D-Ansichten als PNG-Datei gespeichert und die Zahlenwerte der Diagramme als Textdatei herausgeschrieben werden. Auf diese Weise können die Daten für andere Programme oder Schriftstücke weiter verwenden werden.
+Mit diesen Funktionen ist es möglich, die mit eLamX² erstellten Daten oder Bilder zu exportieren. Alle Diagramme und 3D-Ansichten können als PNG-Datei gespeichert werden und die Zahlenwerte der Diagramme können als Textdatei ausgegeben werden. Auf diese Weise können die Daten für andere Programme oder Dokumente verwendet werden.
 
 [[/images/snapshot24.png]] - Bildschirmfoto
 
-[[/images/export24.png]] - Rohdatenexport
+[[/Bilder/Export24.png]] - Rohdatenexport
 
-### 3 - Materialmanagement
+### 3 - Materialverwaltung
 
-Über diesen Button können neue Materialien angelegt werden. Diese Materialien sind anschließend für die Definition von Laminatschichten oder mikromechanische Materialien notwendig.
+Mit dieser Schaltfläche können Sie neue Materialien erstellen. Diese Materialien werden dann für die Definition von Laminatschichten oder mikromechanischen Materialien benötigt.
 
 [[/images/addfibre24.png]] - Fasermaterial hinzufügen
 
 [[/images/addmatrix24.png]] - Matrixmaterial hinzufügen
 
-[[/images/addmicromechanicmaterial24.png]] - mikromechanischen Material hinzufügen (definiert über Matrix-, Fasermaterial und Faservolumengehalt)
+[[/images/addmicromechanicmaterial24.png]] - Mikromechanisches Material hinzufügen (definiert über Matrix, Fasermaterial und Faservolumengehalt)
 
 [[/images/addmaterial24.png]] - Material hinzufügen
 
-### 4 - Laminatmanagement
+### 4 - Laminatverwaltung
 
-Über diesen Button können neue Laminate angelegt oder gelöscht werden.
+Mit dieser Schaltfläche können Sie neue Laminate erstellen oder löschen.
 
 [[/images/addlaminate24.png]] - Laminat hinzufügen
 
@@ -42,52 +42,60 @@ Mit diesen Funktionen ist es möglich, die mit eLamX² erzeugten Daten oder Bild
 
 ### 5 - Allgemeine Module
 
-In der Menüleiste können für das erstellte Laminat die gewünschten Module angewählt werden. Diese werden durch Symbole repräsentiert. Von links nach rechts handelt es sich dabei um
+In der Menüleiste können die gewünschten Module für das erstellte Laminat ausgewählt werden. Diese werden durch Symbole dargestellt. Von links nach rechts sind dies
 
 [[/images/puck24.png]] - Modul zur 3D-Darstellung von Versagenskriterien im Spannungsraum,
 
-[[/images/micromechanics24.png]] - Modul zum Vergleich der mikromechanischen Modelle,
+[[/images/micromechanics24.png]] - Modul für den Vergleich mikromechanischer Modelle,
 
-[[/images/optimization24.png]] - Modul zur Optimierung.
+[[/images/optimization24.png]] - Modul für die Optimierung.
 
-Je nach Modulart wird durch Betätigung des entsprechenden Buttons ein neuer Unterpunkt im Laminat hinzugefügt (z.B. Berechnung) oder es öffnet sich ein neues Fenster (z.B. Versagenskriterien).
+Je nach Modultyp wird durch Drücken der entsprechenden Schaltfläche ein neuer Unterpunkt im Laminat hinzugefügt (z.B. Berechnung) oder ein neues Fenster geöffnet (z.B. Versagenskriterien).
 
 ### 6 - Module für Materialien
 
-[[/images/carpetplot24.png]] - Modul zum Erzeugen von Carpet-Plots (nur bei markiertem Material auswählbar)
+[[/images/carpetplot24.png]] - Modul zur Erstellung von Teppichplots (kann nur ausgewählt werden, wenn das Material ausgewählt ist)
 
 ### 7 - Module für Laminate
 
-[[/images/kcalc24.png]] - Modul Berechnung,
+[[/images/kcalc24.png]] - Berechnungsmodul,
 
-[[/images/buckling24.png]] - Modul Stabilität,
+[[/images/LastPlyFailureAnalysis24.png]] - Modul zur Analyse des Versagens der letzten Lage,
 
-[[/images/deformation24.png]] - Modul Deformation,
+[[/images/buckling24.png]] - Stabilitätsmodul,
+
+[[/Bilder/Verformung24.png]] - Modul Verformung,
 
 [[/images/vibration24.png]] - Modul Eigenfrequenzanalyse,
 
 [[/images/cutout24.png]] - Modul zur Berechnung der Spannung um Löcher,
 
-[[/images/pressurevessel24.png]] - Modul zur Berechnung von zylinderförmigen Drucktanks
+[[/images/pressurevessel24.png]] - Modul zur Berechnung von zylindrischen Druckbehältern
 
-[[/images/springin24.png]] - Modul zur Berechnung der Spring-Ins von Winkeln,
+[[/images/springin24.png]] - Modul zur Berechnung der Einfederung von Winkeln,
 
-[[/images/laminatversagenskoerper24.png]] - Modul zum Erstellen eines Versagenkörpers,
+[[/images/laminatversagenskoerper24.png]] - Modul zur Erstellung eines Versagenskörpers,
 
-[[/images/polarchart24.png]] - Modul zum Erstellen eines Polardiagrammes.
+[[/images/polarchart24.png]] - Modul zur Erstellung eines Polardiagramms.
 
 ### 8 - Projektexplorer
 
-In diesem Unterfenster werden alle erstellten Materialien und Laminate aufgelistet.
+Alle erstellten Materialien und Laminate werden in diesem Unterfenster aufgelistet.
 
-### 9 - Eigenschaftsfenster
+### 9 - Eigenschaftensfenster
 
-Wenn im Projektexplorer oder in einem anderen Unterfenster ein Element z.B. ein Material ausgewählt wird, werden in diesem Fenster alle Eingabegrößen, die für dieses Element definiert sind angezeigt und lassen sich editieren.
+Wird ein Element, z.B. ein Werkstoff, im Projektexplorer oder in einem anderen Unterfenster ausgewählt, werden alle für dieses Element definierten Eingabevariablen in diesem Fenster angezeigt und können bearbeitet werden.
 
 ### 10 - Editorbereich
 
-In diesem Bereich des Hauptfensters werden alle weiteren Unterfenster angezeigt, wie zum Beispiel der Laminateditor.
+In diesem Bereich des Hauptfensters werden alle anderen Unterfenster angezeigt, wie z.B. der Laminat-Editor.
 
 ### 11 - Fortschrittsbalken
 
-In diesem Bereich wird der Fortschritt einiger aufwändigerer Berechnungen dargestellt.
+Der Fortschritt einiger komplexerer Berechnungen wird in diesem Bereich angezeigt.
+
+## Allgemeine Anmerkungen
+
+Die Eingabe eines negativen Wertes für den Elastizitätsmodul, Schubmodul oder die Querkontraktionszahl eines Materials führt zu einer Benutzerwarnung (siehe unten). Die Berechnungen werden trotzdem durchgeführt, können aber zu fragwürdigen oder physikalisch unplausiblen Ergebnissen führen. In diesem Fall wird der Benutzer daher dringend gebeten, sowohl die Eingaben als auch die Ergebnisse auf Plausibilität zu überprüfen.
+
+[[/images/warning_negative_elastic_modulus.png|Warnung negativer E-Modul]]
