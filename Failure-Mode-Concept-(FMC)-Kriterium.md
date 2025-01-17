@@ -1,0 +1,1 @@
+Dieser Artikel beschreibt die Implementierung des von Cuntze [[1]](#1), [[2]](#2) entwickelten Failure Mode Concept (FMC) Kriteriums in eLamX².
