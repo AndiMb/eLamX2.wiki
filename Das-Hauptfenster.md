@@ -64,7 +64,7 @@ Je nach Modultyp wird durch Drücken der entsprechenden Schaltfläche ein neuer 
 
 [[/images/buckling24.png]] - Stabilitätsmodul,
 
-[[/Bilder/Verformung24.png]] - Modul Verformung,
+[[/images/deformation24.png]] - Modul Verformung,
 
 [[/images/vibration24.png]] - Modul Eigenfrequenzanalyse,
 
