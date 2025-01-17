@@ -1,6 +1,6 @@
 ## Einheiten
 
-Für die Anwendung von eLamX² werden Eingabedaten, zum Beispiel Schichtsteifigkeiten, Festigkeiten oder Lasten, benötigt. eLamX² arbeitet dabei grundsätzlich unabhängig von Einheitensystemen. Es ist durch den Anwender sicherzustellen, dass die eingegebenen Daten einem gemeinsamen, konsistenten Einheitensystem, wie beispielsweise dem SI- oder dem imperialen Einheitensystem, entstammen. In der nachfolgenden Tabelle sind einige gängige konsistente Einheitensysteme angegeben.
+Für die Anwendung von eLamX² werden Eingabedaten, zum Beispiel Schichtsteifigkeiten, Festigkeiten oder Lasten, benötigt. eLamX² arbeitet unabhängig von Einheitensystemen. Es ist durch den Anwender sicherzustellen, dass die eingegebenen Daten einem gemeinsamen, konsistenten Einheitensystem, wie beispielsweise dem SI- oder dem imperialen Einheitensystem, entstammen. In der nachfolgenden Tabelle sind einige gängige konsistente Einheitensysteme angegeben.
 
 |   Größe         |   SI      |   CGS      |   MPA         |   BFT        |   BIN                   |
 | --------------- | --------- | ---------- | ------------- | ------------ | ----------------------- |
@@ -35,7 +35,7 @@ In der folgenden Tabelle sind die Einheiten der Ein- und Ausgabewerte von eLamX�
 | Feuchtigkeitsänderung       | $\Delta c$ | [%]                            |
 | A Matrix Einträge           | $A_{ij}$   | [N]/[mm]                       |
 | B Matrix Einträge           | $B_{ij}$   | [N]                            |
-| D Matrix Einträge           | $C_{ij}$   | [N][mm]                        |
+| D Matrix Einträge           | $D_{ij}$   | [N][mm]                        |
 
 ## Koordinatensysteme
 
@@ -43,7 +43,7 @@ Die richtungsabhängigen Eigenschaften von Faserverbundwerkstoffen machen die De
 
 ## Querkontraktionszahlen
 
-In welcher Reihenfolge (deutsch o. angelsächsisch) ist die Querkontraktionszahl indiziert?
+In welcher Reihenfolge (deutsch oder angelsächsisch) ist die Querkontraktionszahl indiziert?
 
 Der erste Index der Querkontraktionszahl gibt die Belastungsrichtung an, der zweite Index zeigt in welche Richtung die Querkontraktion wirkt. Somit ist $\nu_{\parallel \perp}$ die größere der beiden Querkontraktionszahlen und es gilt:
 

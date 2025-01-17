@@ -1,4 +1,4 @@
-eLamX² (expandable Laminate eXplorer) ist ein frei nutzbares, in Java geschriebenes Laminatberechnungsprogramm, das am Lehrstuhl für Luftfahrzeugtechnik der Technischen Universität Dresden entwickelt wird. Die Berechnungen basieren auf der klassischen Laminattheorie. Die Software ist modular aufgebaut und wird ständig erweitert. Derzeit sind Module zur Laminatberechnung inklusive Festigkeitsanalyse, hygrothermaler Effekte und Ingenieurskonstanten, zur Stabilitätsuntersuchung, zur Deformations- und Schwingungsanalyse und zum Vergleich verschiedener Festigkeitskriterien (3D-Darstellung der Bruchkörper) vorhanden. Zudem können die erstellten Laminate zur Verwendung in verschiedenen Finite Elementprogrammen exportiert werden. Erweiterungen auf dem Gebiet der Stabilitätsbetrachtungen sowie neue Module bezüglich der Mikromechanik von Faserverbundschichten und der nichtlinearen Berechnung mit Hilfe der VDI-Vorschrift 2014 befinden sich in der Entwicklung.
+eLamX² (expandable Laminate eXplorer) ist ein in Java geschriebenes Open-Source-Laminatberechnungsprogramm, das an der Technischen Universität Dresden entwickelt wird. Die Berechnungen basieren auf der Klassischen Laminattheorie. Die Software ist modular aufgebaut und wird ständig erweitert. Derzeit stehen Module zur Laminatberechnung inklusive Festigkeitsanalyse, hygrothermaler Effekte und Ingenieurskonstanten, zur Stabilitätsanalyse, zur Deformations- und Schwingungsanalyse, zum Vergleich verschiedener Festigkeitskriterien (3D-Darstellung der Bruchkörper) und zur Analyse des Versagens der letzten Lage zur Verfügung. Darüber hinaus können die erstellten Laminate zur Verwendung in verschiedenen Finite-Elemente-Programmen exportiert werden. Seit der Version 3.0.0 ist eine Batch-Modus-Fähigkeit gegeben. Erweiterungen im Bereich der Stabilitätsbetrachtung und neue Module zur Mikromechanik von Faserverbundschichten und zur nichtlinearen Berechnung nach VDI 2014 sind in der Entwicklung.
 
 Die aktuelle Version von eLamX² kann unter
 
@@ -6,11 +6,11 @@ Die aktuelle Version von eLamX² kann unter
 
 oder
 
-> http://tu-dresden.de/die_tu_dresden/fakultaeten/fakultaet_maschinenwesen/ilr/aero/download/laminatetheory/index_html
+> https://tu-dresden.de/ing/maschinenwesen/ilr/lft/elamx2/elamx
 
-heruntergeladen werden. 
+heruntergeladen werden.
 
-Dieses Benutzerhandbuch beschreibt im Folgenden kurz die Installation von eLamX² sowie die einzelnen Module und verdeutlicht deren Nutzung. Zusätzlich zu diesem Handbuch existieren Videos zur Erläuterung der Benutzung von eLamX². Diese können unter
+Das vorliegende Benutzerhandbuch beschreibt kurz die Installation von eLamX² sowie die einzelnen Module und erläutert deren Bedienung. Zusätzlich zu diesem Handbuch gibt es Videos, die den Umgang mit eLamX² erklären. Diese können unter
 
 > https://bugs.elamx.de/projects/expandable-laminate-explorer-elamx/wiki/Tutorialvideos
 

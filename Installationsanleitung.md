@@ -1,54 +1,54 @@
-eLamX² wird auf zwei Arten für Windows 64bit und Linux 64bit zum Download angeboten. Zum einen als Installer und zum zweiten als ZIP-Datei. 
+eLamX² wird in zwei Varianten für Windows 64bit und Linux 64bit zum Download angeboten. Zum einen als Installer und zum anderen als ZIP-Datei. 
 
-Durch die Installer wird eLamX² auf dem System inklusive aller notwendigen Abhängigkeiten installiert. Die ZIP-Dateien enthalten eine direkt lauffähige Version von eLamX², sodass keine Installation und auch keine Administratorrechte notwendig sind. Die ZIP-Dateien müssen einfach in einem belieben Ordner entpackt werden und anschließend die ausführbare Datei im Ordner "bin" gestartet werden.
+Der Installer installiert eLamX² auf dem System inklusive aller notwendigen Abhängigkeiten. Die ZIP-Dateien enthalten eine direkt ausführbare Version von eLamX², sodass keine Installation und keine Administratorrechte erforderlich sind. Die ZIP-Dateien müssen lediglich in einem beliebigen Ordner entpackt werden und dann die ausführbare Datei im "bin"-Ordner gestartet werden.
 
-Zur Installation laden sie den entsprechenden Installer für ihr Betriebssystem (Windows 64bit, Linux 64bit) von der eLamX²-Internetseite 
+Zur Installation laden Sie den passenden Installer für Ihr Betriebssystem (Windows 64bit, Linux 64bit) von der eLamX²-Internetseite
 
 > http://www.elamx.de
 
 herunter.
 
-Des Weiteren wird eine betriebssystemunabhängige Version als ZIP-Datei angeboten. Auch in diesem Fall ist keine direkte Installation notwendig und Sie kann auch für Systeme abseits von Windows und Linux verwendet werden. Für die Nutzung ist allerdings die Installation des JRE (Java Runtime Environment) notwendig.
+Des Weiteren wird eine betriebssystemunabhängige Version als ZIP-Datei angeboten. Auch in diesem Fall ist keine direkte Installation notwendig und sie kann auch für andere Systeme als Windows und Linux verwendet werden. Allerdings ist für die Nutzung die Installation der JRE (Java Runtime Environment) erforderlich.
 
 ## Windows
 
-1. Download des Installers (endet auf: .exe) 
-2. Starten der Installation mit einem Doppelklick auf die heruntergeladene Datei 
-3. Folgen der Anweisungen.
+1. Laden Sie das Installationsprogramm herunter (endet mit: .exe) 
+2. Starten Sie die Installation durch Doppelklick auf die heruntergeladene Datei 
+3. Folgen Sie den Anweisungen.
 
 ## Linux
 
-1. Download des Installers (endet auf: .sh)
-2. Öffnen eines Terminals
-3. In das Downloadverzeichnis wechseln `cd $DOWNLOAD_FOLDER`
-4. Installer ausführbar machen `chmod +x elamx2-linux.sh`
-5. Starten der Installation `./elamx2-linux.sh`
-6. Folgen der Anweisungen.
+1. Laden Sie das Installationsprogramm herunter (endet mit: .sh)
+2. Öffnen Sie ein Terminal
+3. Wechseln Sie in das Download-Verzeichnis `cd $DOWNLOAD_ORDNER`
+4. Machen Sie das Installationsprogramm ausführbar `chmod +x elamx2-linux.sh`
+5. Starten Sie die Installation `./elamx2-linux.sh`
+6. Folgen Sie den Anweisungen.
 
 ## ZIP-Datei
 
 1. Installation des Java Runtime Environments (https://www.java.com)
-2. Nach dem Download der betriebssystemunabhängigen ZIP-Datei muss diese in einen beliebigen Ordner entpackt werden.
-3. Im nun vorhandenen eLamX²-Ordner muss die ausführbare Datei im Unterordner "bin" mit Doppelklick ausgeführt werden. Dabei gilt folgende Zuordnung:
+2. Nach dem Herunterladen der betriebssystemunabhängigen ZIP-Datei muss diese in ein beliebiges Verzeichnis entpackt werden.
+3. In dem nun vorhandenen eLamX²-Ordner muss die ausführbare Datei im Unterordner "bin" durch Doppelklick ausgeführt werden. Es gilt die folgende Zuordnung:
 > Windows: elamx2.exe
 > Linux: elamx2
-4. Anpassen des Pfad der JRE in der Datei $INSTALLATIONSVERZEICHNIS$/etc/elamx2.conf
+4. Anpassen des Pfades des Java Runtime Environments in der Datei $INSTALLATIONSVERZEICHNIS$/etc/elamx2.conf
 
 # Sprache von eLamX² einstellen
 
-Grundsätzlich passt sich das Programm an die Spracheinstellungen des Betriebssystems an. Die Standardsprache ist Englisch. Nur wenn die Betriebssystemssprache Deutsch ist, startet auch das Programm mit deutscher GUI. 
+Grundsätzlich passt sich das Programm an die Spracheinstellungen des Betriebssystems an. Die Standardsprache ist Englisch. Das Programm startet nur dann mit einer deutschen Benutzeroberfläche, wenn die Sprache des Betriebssystems Deutsch ist. 
 
-Die Änderung dieses Verhaltens ist bisher nur über Optionen beim Starten des Programms möglich. Dafür gibt es zwei Möglichkeiten.
+Eine Änderung dieses Verhaltens ist derzeit nur über die Optionen beim Programmstart möglich. Hierfür gibt es zwei Möglichkeiten.
 
 ## temporäre Lösung
 
-Beim Aufruf des Programms in der Komandozeile/Eingabeaufforderung muss "--locale en" hinzugefügt werden.
+Beim Aufruf des Programms in der Kommandozeile/Befehlszeile muss "--locale en" hinzugefügt werden.
 
 Beispiel Windows
 
-	"C:\\$INSTALLATIONSVERZEICHNIS$\\bin\\elamx2.exe” --locale en
+	"C:\\$INSTALLATIONSVERZEICHNIS$\\bin\\elamx2.exe" --locale en
 
-Beipspiel Linux
+Beispiel Linux
 
 	$INSTALLATIONSVERZEICHNIS$/eLamX2 --locale en
 
@@ -58,11 +58,11 @@ Es muss "--locale en" in der Konfigurationsdatei von eLamX² hinzugefügt werden
 
 Windows
 
-	C:\\$INSTALLATIONSVERZEICHNIS$\\etc\\elamx2.conf
+	C:\\$INSTALLATIONDIRECTORY$\\etc\\elamx2.conf
 
 Linux
 
-	$INSTALLATIONSVERZEICHNIS$/etc/elamx2.conf
+	$INSTALLATIONSDIREKTOR$/etc/elamx2.conf
 
 In der elamx2.conf wird der Eintrag default_options um "--locale en" ergänzt, sodass dieser wie folgt aussieht:
 
