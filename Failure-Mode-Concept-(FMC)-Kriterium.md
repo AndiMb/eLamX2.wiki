@@ -32,8 +32,8 @@ Zunächst werden die Versagensfunktionen für Faserbruch berechnet
 ```math
 F_{\parallel,i} =
 \begin{cases}
-    \left(\frac{\sigma_{\parallel,i}}{X_{t,i}}\right)^m & \text{if } \sigma_{\parallel,i} \geq 0 \\
-    \left(\frac{-\sigma_{\parallel,i}}{X_{c,i}}\right)^m & \text{otherwise}
+    \left(\frac{\sigma_{\parallel,i}}{X_{t,i}}\right)^m & \text{wenn } \sigma_{\parallel,i} \geq 0 \\
+    \left(\frac{-\sigma_{\parallel,i}}{X_{c,i}}\right)^m & \text{sonst}
 \end{cases}
 ```
 
@@ -42,8 +42,8 @@ und Zwischenfaserbruch
 ```math
 F_{\perp,i} =
 \begin{cases}
-    \left(\frac{\sigma_{\perp,i}}{Y_{t,i}}\right)^m & \text{if } \sigma_{\perp,i} \geq 0 \\
-    \left(\frac{-\sigma_{\perp,i}}{Y_{c,i}}\right)^m & \text{otherwise}
+    \left(\frac{\sigma_{\perp,i}}{Y_{t,i}}\right)^m & \text{wenn } \sigma_{\perp,i} \geq 0 \\
+    \left(\frac{-\sigma_{\perp,i}}{Y_{c,i}}\right)^m & \text{sonst}
 \end{cases} \ .
 ```
 
@@ -52,8 +52,8 @@ Im nächsten Schritt wird die Funktion für Matrixschubversagen angewendet. Dabe
 ```math
 F_{\perp\parallel,i} =
 \begin{cases}
-    \left(\frac{\left\vert \tau_{i} \right\vert + \mu_{\perp\parallel}\cdot\sigma_{\perp,i}}{SC}\right)^m & \text{if } \left\vert \tau_{i} \right\vert \neq 0 \text{ and } \left(\left\vert \tau_{i} \right\vert + \mu_{\perp\parallel}\cdot\sigma_{\perp,i}\right) > 0 \\
-    0 & \text{otherwise}
+    \left(\frac{\left\vert \tau_{i} \right\vert + \mu_{\perp\parallel}\cdot\sigma_{\perp,i}}{SC}\right)^m & \text{wenn } \left\vert \tau_{i} \right\vert \neq 0 \text{ und } \left(\left\vert \tau_{i} \right\vert + \mu_{\perp\parallel}\cdot\sigma_{\perp,i}\right) > 0 \\
+    0 & \text{sonst}
 \end{cases} \ .
 ```
 
