@@ -18,7 +18,7 @@ Mit diesen Funktionen ist es möglich, die mit eLamX² erstellten Daten oder Bil
 
 [[/images/snapshot24.png]] - Bildschirmfoto
 
-[[/Bilder/Export24.png]] - Rohdatenexport
+[[/images/export24.png]] - Rohdatenexport
 
 ### 3 - Materialverwaltung
 
