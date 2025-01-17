@@ -1,4 +1,4 @@
-<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36 Edg/131.0.0.0" version="24.8.6">
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36 Edg/131.0.0.0" version="26.0.6">
   <diagram name="last-ply-failure-analysis" id="TY6kwnzcxwbirIzXg_6L">
     <mxGraphModel dx="1426" dy="759" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
@@ -20,7 +20,7 @@
         <mxCell id="wRwJIBhKMSQqLy47uOc2-5" value="&lt;div&gt;Benötigte Eingabedaten&lt;/div&gt;&lt;ul&gt;&lt;li&gt;Laminat&lt;/li&gt;&lt;li&gt;Lastfall (&lt;i&gt;n&lt;sub&gt;x&lt;/sub&gt;&lt;/i&gt;, &lt;i&gt;n&lt;sub&gt;y&lt;/sub&gt;&lt;/i&gt;, &lt;i&gt;n&lt;sub&gt;xy&lt;/sub&gt;&lt;/i&gt;, &lt;i&gt;m&lt;sub&gt;x&lt;/sub&gt;&lt;/i&gt;, &lt;i&gt;m&lt;sub&gt;y&lt;/sub&gt;&lt;/i&gt;, &lt;i&gt;m&lt;sub&gt;xy&lt;/sub&gt;&lt;/i&gt;) als Ultimate Load&lt;/li&gt;&lt;/ul&gt;&lt;div&gt;Optionale (Experten) Eingabedaten&lt;/div&gt;&lt;div&gt;&lt;ul&gt;&lt;li&gt;Ultimate Load Lastfaktor&amp;nbsp;&lt;i&gt;j&lt;sub&gt;A&lt;/sub&gt;&lt;/i&gt; (Standard: 1,0)&lt;/li&gt;&lt;li&gt;Degradationsfaktor&amp;nbsp;&lt;i&gt;f&lt;/i&gt;&lt;sub style=&quot;font-style: italic;&quot;&gt;deg&lt;/sub&gt;&amp;nbsp;(Standard: 1,0E-6)&lt;/li&gt;&lt;li&gt;Maximal zulässige Dehnung&amp;nbsp;&lt;i style=&quot;color: rgb(31, 31, 31); text-wrap-mode: wrap;&quot;&gt;ε&lt;sub&gt;Allow&lt;/sub&gt;&lt;/i&gt;&amp;nbsp;(Standard: 0,003)&lt;/li&gt;&lt;li&gt;Degradierung aller Steifigkeiten bei Faserbruch (Standard: true)&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="wRwJIBhKMSQqLy47uOc2-4" vertex="1">
           <mxGeometry x="5" y="20" width="400" height="190" as="geometry" />
         </mxCell>
-        <mxCell id="8zb2yVa1XArW2XB9kIgs-0" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="wRwJIBhKMSQqLy47uOc2-4" source="wRwJIBhKMSQqLy47uOc2-4">
+        <mxCell id="8zb2yVa1XArW2XB9kIgs-0" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="wRwJIBhKMSQqLy47uOc2-4" source="wRwJIBhKMSQqLy47uOc2-4" edge="1">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="202.5" y="210" as="targetPoint" />
           </mxGeometry>
@@ -38,7 +38,7 @@
             <Array as="points">
               <mxPoint x="320" y="760" />
               <mxPoint x="320" y="650" />
-              <mxPoint x="180" y="650" />
+              <mxPoint x="195" y="650" />
             </Array>
           </mxGeometry>
         </mxCell>
