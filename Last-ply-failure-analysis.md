@@ -94,7 +94,7 @@ Once set, $`RF_{first\_FF}`$ is not updated in subsequent iterations.
 
 ### VIII - Reserve factor on first inter-fiber failure
 
-At the first occurence of fiber failure, the reserve factor on first fiber failure is set
+At the first occurence of inter-fiber failure, the reserve factor on first inter-fiber failure is set
 
 ```math
 RF_{first\_IFF} = RF_{min,i} \cdot j_{A} \ ,

@@ -12,6 +12,7 @@ In eLamX², the origin of the coordinate system is in the center of the plate. T
 -\frac{W}{2} \leq y \leq \frac{W}{2} \ ,
 \end{array}
 ```
+
 with $`L`$ being the length and $`W`$ being the width of the plate.
 
 For simplification, in the following a coordinate system with its origin at the lower left corner of the plate is used instead:
