@@ -27,7 +27,7 @@ Das Versagenskriterium wird für jede Laminatlage $i$ einzeln bewertet. Grundlag
 
 an der Ober- und Unterseite des Laminats. Im Folgenden wird die Bewertung des Versagenskriteriums an der Ober- und Unterseite jeder Schicht vorgenommen.
 
-Zunächst werden die Versagensfunktionen fü Faserbruch berechnet
+Zunächst werden die Versagensfunktionen für Faserbruch berechnet
 
 ```math
 F_{\parallel,i} =
