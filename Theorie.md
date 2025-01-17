@@ -1,0 +1,1 @@
+eLamX² basiert in erster Linie auf der Klassischen Laminattheorie, um die Steifigkeit einer ebenen Verbundplatte zu berechnen. Die zugrunde liegende Theorie wird im Folgenden kurz erläutert.
