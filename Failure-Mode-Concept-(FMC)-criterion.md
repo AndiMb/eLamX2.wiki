@@ -1,4 +1,3 @@
-
 This article describes the implementation of the Failure Mode Concept (FMC) criterion developed by Cuntze [[1]](#1), [[2]](#2) in eLamX².
 
 ## Input values
