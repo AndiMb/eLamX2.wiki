@@ -8,6 +8,8 @@
 
 [[Grundlagen]]
 
+[[Theorie]]
+
 [[Das Hauptfenster]]
 
 [[Der Laminateditor]]
