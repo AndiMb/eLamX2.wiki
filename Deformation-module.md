@@ -56,7 +56,7 @@ This option allows to treat asymmetrical laminates with an approximate solution.
 
 ### 3 - Calculate button
 
-Pressing the Calculate button starts the calculation within the deformation module. Before the calculation, the ABD matrix of the defined laminate is automatically calculated and checked to see whether the laminate is symmetrical with respect to the center plane. If this is not the case, a warning message is displayed.
+Pressing the Calculate button starts the calculation within the deformation module. Before the calculation, the ABD matrix of the defined laminate is automatically calculated and checked to see whether the laminate is symmetrical with respect to the center plane. In the case of an asymmetrical laminate structure, the following warning message is displayed, unless the option for using the $\widetilde{D}$ approximation has been chosen.
 
 [[images/warning_asymmetrical.png]]
 

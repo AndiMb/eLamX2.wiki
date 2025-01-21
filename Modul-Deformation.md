@@ -1,12 +1,12 @@
 ## Allgemein
 
-Das Modul Deformation dient zur Berechnung der Verformungen und der daraus resultierenden Spannungen ebener Platten infolge Belastung senkrecht zur Plattenebene ([^Redd2003], [^Henn2009], [^Hau2009]). Die Berechnungen liefern dabei, wie beim Stabilitätsmodul aufgrund der verwendeten Ansätze, lediglich für symmetrische Laminate korrekte Ergebnisse. Das mechanische Verhalten der Platte unter Nutzung derselben Ansatzfunktionen wie bei der Betrachtung des Stabilitätsverhaltens abgebildet. Es ist möglich die Platte mit Versteifungselementen zu versehen. Als wirkende Last kann in der aktuellen Version eine konstante Flächenlast auf das Gesamtgebiet der Platte oder Punktlasten auf die Platte aufgebracht werden. Diese Lasten können auch kombiniert werden.
+Das Modul Deformation dient zur Berechnung der Verformungen und der daraus resultierenden Spannungen ebener Platten infolge Belastung senkrecht zur Plattenebene ([[1]](#1), [[2]](#2), [[3]](#3)). Die Berechnungen liefern dabei, wie beim Stabilitätsmodul aufgrund der verwendeten Ansätze, lediglich für symmetrische Laminate korrekte Ergebnisse. Das mechanische Verhalten der Platte unter Nutzung derselben Ansatzfunktionen wie bei der Betrachtung des Stabilitätsverhaltens abgebildet. Es ist möglich die Platte mit Versteifungselementen zu versehen. Als wirkende Last kann in der aktuellen Version eine konstante Flächenlast auf das Gesamtgebiet der Platte oder Punktlasten auf die Platte aufgebracht werden. Diese Lasten können auch kombiniert werden.
 
 Aufgrund der vorausgesetzten Symmetrie des Laminats beruhen die Berechnungen im Deformationsmodul von eLamX² ausschließlich auf der Biegesteifigkeitsmatrix $D$ des Verbunds.
 
 ## Aufbau
 
-[[images/deformation.png|Deformationsfenster]]
+[[images/deformation_window.png|Deformation window]]
 
 ### 1 - Eingabegrößen
 
@@ -24,7 +24,7 @@ Die Lastaufbringung erfolgt ausschließlich auf die Platte. Eventuell aufgebrach
 
 [[images/deformation_eingabe_lastdaten.png|Eingabe Lastdaten]]
 
-Dieses hat seinen Ursprung in der Plattenmitte. Die Positionsangabe erfolgt absolut. Fehleingaben, beispielsweise Lastangriffspositionen außerhalb des Plattengebietes, werden zurzeit noch nicht abgefangen.
+Dieses hat seinen Ursprung in der Plattenmitte ($`x = 0`$, $`y = 0`$). Die Positionsangabe erfolgt absolut. Fehleingaben, beispielsweise Lastangriffspositionen außerhalb des Plattengebietes, werden zurzeit noch nicht abgefangen.
 
 Die Flächenlast wirkt konstant auf das gesamte Plattengebiet. Die anzugebende Kraft entspricht der Kraft pro Flächeneinheit. Zur Berechnung der Verformung der Platte wird wie im Stabilitätsmodul das Ritzverfahren unter Nutzung globaler Ansatzfunktionen genutzt. Mit Erhöhung der anzugebenden Termanzahl für die Ansatzfunktionen erhöht sich die Genauigkeit, jedoch auch die Berechnungsdauer. Zur Gewährleistung einer ausreichenden Rechengenauigkeit sollte die Termanzahl nicht zu gering gewählt werden. Die Anzahl der verwendeten Terme sollte so gewählt werden, dass diese größer ist als der größere Wert des Seitenverhältnis Länge/Breite bzw. Breite/Länge.
 
@@ -32,15 +32,37 @@ Die Berechnungen erfolgen mit Betrachtung der Biege-Drill-Kopplung innerhalb des
 
 Die Lasten können über einen Rechtsklick auf die entsprechende Last bearbeitet, kopiert oder gelöscht werden.
 
-### 2 - Button Berechnen
+### 2 - D-Matrix-Optionen
 
-Die Betätigung des Buttons Berechnen startet die Berechnung innerhalb des Deformationsmoduls. Vor der Berechnung wird automatisch die ABD-Matrix des definierten Laminats berechnet und überprüft, ob das Laminat symmetrisch bezüglich der Mittelebene ist. Ist dies nicht der Fall erfolgt eine Warnmeldung.
+Die Dropbox _D-Matrix Optionen_ erlaubt es, verschiedene Optionen bezüglich der Biegesteifigkeitsmatrix $`\mathbf{D}`$ des in der numerischen Stabilitätsanalyse verwendeten Verbundwerkstoffs einzustellen. Derzeit sind drei Optionen implementiert. Die tatsächlich verwendete Matrix kann durch Drücken der Schaltfläche _Matrix anzeigen_ angezeigt werden.
+
+#### Original
+
+Mit der Option _Original_ wird die ursprüngliche Biegesteifigkeitsmatrix $`\mathbf{D}`$ ohne weitere Modifikationen verwendet. In diesem Fall erscheint eine Warnmeldung im Falle eines asymmetrischen Laminats.
+
+#### Vernachlässige $D_{16}$, $D_{26}$
+
+Zur Gewährleistung geschlossen-analytischer Lösungen wird in vielen Berechnungsmethoden und der Literatur von orthotropem oder quasiorthotropem Materialverhalten ausgegangen. In diesen Methoden wird somit der Einfluss der Biege-Drill-Kopplung durch die Terme $D_{16}$ und $D_{26}$ der Biegesteifigkeitsmatrix $\mathbf{D}$ nicht beachtet. Um die Ergebnisse von eLamX² mit denen der einschlägigen Literatur vergleichbar zu machen, erlaubt diese Option die Vernachlässigung der oben genannten Komponenten in eLamX². Dadurch ergibt sich auch die Möglichkeit einer Abschätzung des Einfluss der anisotropen Eigenschaften eines Laminats und eine Aussage über die Sinnhaftigkeit der Vernachlässigung der genannten Terme. Mit dieser Option wird im Falle eines unsymmetrischen Laminats eine Warnmeldung ausgegeben.
+
+#### $\widetilde{D}$-Approximation
+
+Mit dieser Option wird die Biegesteifigkeitsmatrix $\mathbf{D}$ durch die Approximation $\widetilde{\mathbf{D}}$ ersetzt:
+
+```math
+\widetilde{\mathbf{D}} = \mathbf{D} - \mathbf{B} \mathbf{A}^{-1} \mathbf{B} \ .
+```
+
+Diese Option ermöglicht es, asymmetrische Laminate mit einer Näherungslösung zu behandeln. Für symmetrische Laminate hat die Option im Vergleich zur Option _Original_ keine Auswirkung, da $`\widetilde{\mathbf{D}} = \mathbf{D}`$ aufgrund von $`\mathbf{B} = 0`$.
+
+### 3 - Button Berechnen
+
+Die Betätigung des Buttons Berechnen startet die Berechnung innerhalb des Deformationsmoduls. Vor der Berechnung wird automatisch die ABD-Matrix des definierten Laminats berechnet und überprüft, ob das Laminat symmetrisch bezüglich der Mittelebene ist. Im Falle eines unsymmetrischen Laminataufbaus wird folgende Warnmeldung angezeigt, es sei denn, die Option zur Verwendung der $\widetilde{D}$-Approximation wurde gewählt.
 
 [[images/warnung_unsymmetrisch.PNG]]
 
 Trotz der Warnmeldung kann auch bei unsymmetrischen Laminaten das Deformationsmodul von eLamX² aufgerufen werden. Die Kontrolle der Sinnhaftigkeit der Ergebnisse obliegt in diesem Fall dem Nutzer.
 
-### 3 - Ergebnisausgabe
+### 4 - Ergebnisausgabe
 
 Als Ergebnis der Berechnungen mit dem Deformationsmodul von eLamX² werden standardmäßig die minimale und maximale Durchbiegung der Platte angegeben. Über die dargestellte Auswahlliste
 werden in zukünftigen eLamX²-Versionen weitere Ergebnisse zur Darstellung bereitgestellt.
@@ -48,7 +70,7 @@ werden in zukünftigen eLamX²-Versionen weitere Ergebnisse zur Darstellung bere
 Zusätzlich ist die Angabe eines Skalierungsfaktors der Durchbiegung in der grafischen Ausgabe möglich. Standardmäßig beträgt dieser Wert eins. Dies entspricht der Normierung auf den
 maximal in der Platte auftretenden Wert.
 
-### 4 - grafische Ergebnisausgabe
+### 5 - grafische Ergebnisausgabe
 
 Neben der zahlenmäßigen Ausgabe wird das gewählte Ergebnis grafisch dargestellt. Die Darstellung erfolgt dreidimensional entsprechend des dargestellten kartesischen Koordinatensystems.
 Hierbei bezeichnen x und y die Achsen der Plattenebene. Die z-Achse zeigt in Dickenrichtung des Laminats. Die Versteifungselemente werden grau angezeigt. Die Versteifungen sind in der grafischen Ausgabe so positioniert, wie es der Modellvorstellung entspricht. Ihr Schwerpunkt liegt in der Plattenmittelebene.
@@ -62,7 +84,7 @@ Das Modell kann mit Hilfe der gedrückten Maustasten in jede Position verschoben
 
 [[images/maus_rechts.png]] - Verschieben
 
-### 5 - Ansichtsoptionen
+### 6 - Ansichtsoptionen
 
 Über diese Buttons kann die Ergebnisansicht der Rechteckplatte bearbeitet werden. So ist es mittels der oberen drei Buttons möglich die drei Ebenen des dreidimensionalen kartesischen Koordinatensystems anzuzeigen. Zusätzlich sind eine isometrische Darstellung und eine Anpassung der Darstellung an die vorhandene Fenstergröße möglich.
 
@@ -104,14 +126,14 @@ Eine nachträgliche Änderung der Position, Richtung oder der eingegebenen Daten
 
 Soll eine Versteifung ohne Torsionssteifigkeit modelliert werden, erfolgt dies, indem G, J oder beide zu Null gesetzt werden. Jedes Versteifungselement kann unterschiedliche Material- und Geometriekennwerte besitzen.
 
-[^Redd2003]: J.N. Reddy.
-Mechanics of Laminated Composite Plates and Shells- Theory and Analysis.
+<a id="1">[1]</a> *J.N. Reddy*.
+**Mechanics of Laminated Composite Plates and Shells- Theory and Analysis**.
 CRC Press, Boca Raton, 2. auflage edition, 2003.
 
-[^Henn2009]: O. Hennig.
-Umsetzung eines Moduls zur Beschreibung des mechanischen Verhaltens von Compositeplatten für das Programm eLamX.
+<a id="2">[2]</a> *O. Hennig*.
+**Umsetzung eines Moduls zur Beschreibung des mechanischen Verhaltens von Compositeplatten für das Programm eLamX**.
 ILR –LFT G 08-07, Technische Universität Dresden, Mai 2009.
 
-[^Hau2009]: A. Hauffe.
-Neue Methode zur schnellen Beulberechnung von geschichteten Platten.
+<a id="3">[3]</a> *A. Hauffe*.
+**Neue Methode zur schnellen Beulberechnung von geschichteten Platten**.
 ILR-LFT 09-13IR, Technische Universität Dresden, July 2009.
