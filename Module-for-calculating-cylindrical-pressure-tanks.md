@@ -8,15 +8,19 @@ All calculations are based on classical laminate theory and the boiler formula. 
 
 The mean radius required for this can be determined from the specified radius and the thickness of the laminate under consideration. For example, if the outer radius $r_a$ is specified, the mean radius is calculated using the laminate thickness $t_{laminate}$ by
 
-$$\bar r = r_a - \frac{t_{laminate}}{2} \ .$$
+```math
+\bar r = r_a - \frac{t_{laminate}}{2} \ .
+```
 
 For the calculation using classical laminate theory, the curvatures are set to zero due to the rotational symmetry
 
-$$\kappa_{x} = \kappa_{y} = \kappa_{xy} = 0 \ .$$
+```math
+\kappa_{x} = \kappa_{y} = \kappa_{xy} = 0 \ .
+```
 
 Thus, the strains $\epsilon_x$, $\epsilon_y$ and $\epsilon_{xy}$ and the moment fluxes $m_x$, $m_y$ and $m_{xy}$ of the laminate center surface are calculated.
 
-$$
+```math
 \begin{equation}
  \left(
   \begin{array}{c}
@@ -49,16 +53,16 @@ $$
   \end{array}
  \right) \ .
 \end{equation}
-$$
+```
 
 To calculate the ply strains, a correction is made to calculate the strain in the circumferential direction so that even small ratios of radius to laminate thickness can be taken into account.
 
-$$
+```math
 \begin{align}
   w & = \epsilon_y \bar r \\
   \epsilon^*_y & = \frac{w}{\bar r + z}
 \end{align}
-$$
+```
 
 Note that the $ABD$ matrix of the plane laminate is used. This means that a higher proportion of outer layers of a curved laminate in the overall stiffness in the axial direction is not taken into account.
 

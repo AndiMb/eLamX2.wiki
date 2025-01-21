@@ -8,15 +8,19 @@ Alle Berechnung basieren auf der klassischen Laminattheorie und der Kesselformel
 
 Der dafür notwendige mittlere Radius kann aus dem vorgegebenen Radius und der Dicke des zu betrachtenden Laminats bestimmt werden. Wenn beispielsweise der Außenradius $r_a$ vorgegeben ist berechnet sich der mittlere Radius mittels der Laminatdicke $t_{Laminat}$ durch
 
-$$\bar r = r_a - \frac{t_{Laminat}}{2} \ .$$
+```math
+\bar r = r_a - \frac{t_{Laminat}}{2} \ .
+```
 
 Für die Berechnung mittels Klassischer Laminattheorie werden die Krümmungen aufgrund der Rotationssymmetrie zu null gesetzt
 
-$$\kappa_{x} = \kappa_{y} = \kappa_{xy} = 0 \ .$$
+```math
+\kappa_{x} = \kappa_{y} = \kappa_{xy} = 0 \ .
+```
 
 Somit werden die Dehnungen $\epsilon_x$, $\epsilon_y$ und $\epsilon_{xy}$ und die Momentenflüsse $m_x$, $m_y$ und $m_{xy}$ der Laminatmittelfläche berechnet.
 
-$$
+```math
 \begin{equation}
  \left(
   \begin{array}{c}
@@ -49,16 +53,16 @@ $$
   \end{array}
  \right) \ .
 \end{equation}
-$$
+```
 
 Zur Berechnung der Lagendehnungen wird eine Korrektur zur Berechnung der Dehnung in Umfangsrichtung vorgenommen, sodass auch kleine Verhältnisse von Radius zu Laminatdicke berücksichtigt werden können.
 
-$$
+```math
 \begin{align}
   w & = \epsilon_y \bar r \\
   \epsilon^*_y & = \frac{w}{\bar r + z}
 \end{align}
-$$
+```
 
 Zu Beachten ist, dass die $ABD$-Matrix des ebenen Laminats verwendet wird. Dadurch wird ein höherer Anteil außenliegender Lagen eines gekrümmten Laminates an der Gesamtsteifigkeit in axialer Richtung nicht berücksichtigt.
 
