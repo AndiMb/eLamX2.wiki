@@ -4,8 +4,8 @@ Mit dem Spring-In-Modul kann die Winkeländerung beim Aushärten von Faserverbun
 
 Derzeit sind folgende Modelle in eLamX² implementiert:
 
-* einfaches Radford-Modell (Gleichung (1) aus [^radford2000])
-* erweitertes Radford-Modell (Gleichung (3) aus [^radford2000])
+* einfaches Radford-Modell (Gleichung (1) aus [[1]](#1))
+* erweitertes Radford-Modell (Gleichung (3) aus [[1]](#1))
 
 ## Aufbau
 
@@ -37,6 +37,6 @@ An dieser Stelle werden die Zahlenwerte der Winkeländerung und des neuen Winkle
 
 In diesem Bereich wird die neue verformte Geometrie und die Ausgangsgeometrie dargestellt. Bei der Darstellung handelt es sich um die reale Verformung.
 
-[^radford2000] D. W. Radford and T. S. Rennick.
-Separating sources of manufacturing distortion in laminated composites.
-Journal of Reinforced Plastics and Composites, 19(8):621-641, may 2000.
+<a id="1">[1]</a> *D. W. Radford and T. S. Rennick*.
+**Separating sources of manufacturing distortion in laminated composites**.
+Journal of Reinforced Plastics and Composites, 19(8):621-641, 2000. [![DOI:10.1177/073168440001900802](https://zenodo.org/badge/DOI/10.1177/073168440001900802.svg)](https://doi.org/10.1177/073168440001900802)
