@@ -1,7 +1,6 @@
-
 ## General
 
-With the help of the stability module of eLamX² it is possible to model plane plates from given laminates and to determine their eigenvalues and eigenmodes of buckling by means of the “linearized prebuckling” method,as described in the [[theory section|Stability analysis]]. Due to the approaches used, the calculations only provide correct results for symmetrical laminates. They are based on the principle of virtual displacements using global trial functions by means of a Ritz approach. It is also possible to add stiffening elements to the panel. Based on the laminate defined in the main menu of eLamX², the $\mathbf{ABD}$ matrix of the composite is automatically calculated when the stability module is called up. During this process, the system checks whether the transferred laminate is a symmetrical laminate. In this case, the coupling stiffness matrix $\mathbf{B}$ is filled with zeros. If this is not the case, a warning message is issued.
+With the help of the stability module of eLamX² it is possible to model plane plates from given laminates and to determine their eigenvalues and eigenmodes of buckling by means of the “linearized prebuckling” method, as described in the [[theory section|Stability analysis]]. Due to the approaches used, the calculations only provide correct results for symmetrical laminates. They are based on the principle of virtual displacements using global trial functions by means of a Ritz approach. It is also possible to add stiffening elements to the panel. Based on the laminate defined in the main menu of eLamX², the $`\mathbf{ABD}`$ matrix of the composite is automatically calculated when the stability module is called up. During this process, the system checks whether the transferred laminate is a symmetrical laminate. In this case, the coupling stiffness matrix $`\mathbf{B}`$ is filled with zeros. If this is not the case, a warning message is issued.
 
 Due to the assumed symmetry of the laminate, the calculations in the stability module of eLamX² are based exclusively on the bending stiffness matrix $\mathbf{D}$ of the composite.
 
@@ -38,7 +37,7 @@ With the option _Original_, the original bending stiffness matrix $\mathbf{D}$ i
 
 ##### neglect $D_{16}$, $D_{26}$
 
-To ensure closed-form analytical solutions, orthotropic or quasiorthotropic material behavior is assumed in many calculation methods and literature. In these methods, the influence of the bending-drilling coupling through the terms $D_{16}$ and $D_{26}$ of the bending stiffness matrix $\mathbf{D}$ is therefore not taken into account. In order to make the results of eLamX² comparable with those of the relevant literature, this option allows to neglect the aforementioned components in eLamX². This also makes it possible to estimate the influence of the anisotropic properties of a laminate and to make a statement about the usefulness of neglecting the terms mentioned. With this option, a warning message will occur in case of an asymmetrical laminate.
+To ensure closed-form analytical solutions, orthotropic or quasiorthotropic material behavior is assumed in many calculation methods and literature. In these methods, the influence of the bending-torsion coupling through the terms $D_{16}$ and $D_{26}$ of the bending stiffness matrix $\mathbf{D}$ is therefore not taken into account. In order to make the results of eLamX² comparable with those of the relevant literature, this option allows to neglect the aforementioned components in eLamX². This also makes it possible to estimate the influence of the anisotropic properties of a laminate and to make a statement about the usefulness of neglecting the terms mentioned. With this option, a warning message will occur in case of an asymmetrical laminate.
 
 ##### $\widetilde{D}$ approximation
 
@@ -92,7 +91,7 @@ The representation is three-dimensional according to the Cartesian coordinate sy
 
 [[images/maus_rechts.png]] - Move
 
-### 5 - View options
+### 6 - View options
 
 These buttons can be used to edit the view of the rectangular plate's inherent shapes. The top three buttons can be used to display the three planes of the three-dimensional Cartesian coordinate system. In addition, an isometric display and an adaptation of the display of the bulge shapes to the existing window size are possible.
 

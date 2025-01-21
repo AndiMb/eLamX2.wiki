@@ -1,18 +1,18 @@
 ## Allgemein
 
-Mit Hilfe des Stabilitätsmoduls von eLamX² ist es möglich aus vorgegebenen Laminaten ebene Platten zu modellieren und diese mittels der Methode des "linearized prebuckling" auf ihre Eigenwerte und Eigenformen des Beulens zu untersuchen ([^Redd2003], [^Raed2009], [^Hau2009]). Die Berechnungen liefern dabei, aufgrund der verwendeten Ansätze, lediglich für symmetrische Laminate korrekte Ergebnisse. Sie beruhen auf dem Prinzip der virtuellen Verrückungen unter Nutzung globaler Ansatzfunktionen mittels eines Ritzansatzes. Zusätzlich ist es möglich die Platte mit Versteifungselementen zu versehen. Basierend auf dem im Hauptmenü von eLamX² festgelegten Laminat wird bei Aufruf des Stabilitätsmoduls automatisch die ABD-Matrix des Verbundes berechnet. Innerhalb dieses Vorgangs wird geprüft, ob es sich bei dem übergebenen um ein symmetrisches Laminat handelt. Bei diesen ist die Koppelsteifigkeitsmatrix B mit Nullen besetzt. Ist dies nicht der Fall erfolgt eine Warnmeldung.
+Mit Hilfe des Stabilitätsmoduls von eLamX² ist es möglich aus vorgegebenen Laminaten ebene Platten zu modellieren und diese mittels der Methode des "linearized prebuckling" auf ihre Eigenwerte und Eigenformen des Beulens zu untersuchen, wie im Kapitel [[Stabilitätsanalyse]] beschrieben. Die Berechnungen liefern dabei, aufgrund der verwendeten Ansätze, lediglich für symmetrische Laminate korrekte Ergebnisse. Sie beruhen auf dem Prinzip der virtuellen Verrückungen unter Nutzung globaler Ansatzfunktionen mittels eines Ritzansatzes. Zusätzlich ist es möglich die Platte mit Versteifungselementen zu versehen. Basierend auf dem im Hauptmenü von eLamX² festgelegten Laminat wird bei Aufruf des Stabilitätsmoduls automatisch die $`\mathbf{ABD}`$-Matrix des Verbundes berechnet. Innerhalb dieses Vorgangs wird geprüft, ob es sich bei dem übergebenen um ein symmetrisches Laminat handelt. Bei diesen ist die Koppelsteifigkeitsmatrix $`\mathbf{B}`$ mit Nullen besetzt. Ist dies nicht der Fall erfolgt eine Warnmeldung.
 
-Aufgrund der vorausgesetzten Symmetrie des Laminats beruhen die Berechnungen im Stabilitätsmodul von eLamX² ausschließlich auf der Biegesteifigkeitsmatrix $\mathbf{D}$ des Verbunds.
+Aufgrund der vorausgesetzten Symmetrie des Laminats beruhen die Berechnungen im Stabilitätsmodul von eLamX² ausschließlich auf der Biegesteifigkeitsmatrix $`\mathbf{D}`$ des Verbunds.
 
 ## Aufbau
 
-[[images/stabilitaet.png|Modul Stabilität]]
+[[images/stability_module.png|Stability module]]
 
 ### 1 - Eingabegrößen
 
 Die Eingabe der Modellgrößen erfolgt getrennt für die Platte aus dem definierten Laminat und den zusätzlich aufgebrachten Versteifungselementen.
 
-[[images/stabilitaet_eingabe_allgemein.png|Eingabe allgemein]] [[images/stabilitaet_eingabe_versteifung.png|Eingabe Versteifung]]
+[[images/stability_input_general.png|Eingabe allgemein]] [[images/stability_input_stiffener.png|Eingabe Versteifung]]
 
 Zunächst wird über die Angabe von Länge und Breite aus dem vorgegebenen Laminat eine ebene Rechteckplatte modelliert. Nachfolgend ist die Angabe der gewünschten Randbedingungen nötig. Standardmäßig ist die allseitig gelenkige Lagerung der Platte voreingestellt. Daneben können über die Betätigung der Dropdownauswahl weitere Randbedingungen ausgewählt werden, welche durch entsprechende Symbole verdeutlicht werden.
 
@@ -23,22 +23,41 @@ Zunächst wird über die Angabe von Länge und Breite aus dem vorgegebenen Lamin
 * SC - einseitig gelenkige Lagerung und einseitig feste Einspannung
 * SF - einseitig gelenkige Lagerung und einseitig freie Lagerung
 
-Prinzipiell ist jede Kombination von Randbedingungen mit dem Stabilitätsmodul von eLamX² berechenbar. Des Weiteren sind die Membranschnittlasten auf die Platte in Form von biaxialem Druck und Schub vorzugeben. Vereinbarungsgemäß sind positive Lasten im Stabilitätsmodul von eLamX² als Zug- und negative aufgebrachte Belastungen als Drucklasten definiert. Die Definition der kritischen Beullast erfolgt über das Vorzeichen des berechneten Eigenwerts. Die anzugebende Termanzahl bezieht sich auf den verwendeten Ritzansatz. Zur Gewährleistung einer ausreichenden Rechengenauigkeit sollte sie nicht zu gering gewählt werden, beeinflusst jedoch für höhere Werte maßgeblich die Rechenzeit. Über die eingestellte Termanzahl ist zusätzlich die Anzahl der berechneten Eigenwerte und -formen gekoppelt. Die Anzahl der verwendeten Terme sollte so gewählt werden, dass diese größer ist als der größere Wert des Seitenverhältnis Länge/Breite bzw. Breite/Länge.
-
-Zur Gewährleistung geschlossen-analytischer Lösungen wird in vielen Berechnungsmethoden und der Literatur von orthotropem oder quasiorthotropem Materialverhalten ausgegangen. In diesen Methoden wird somit der Einfluss der Biege-Drill-Kopplung durch die Terme $D_{16}$ und $D_{26}$ der Biegesteifigkeitsmatrix $\mathbf{D}$ nicht beachtet. Um die Ergebnisse von eLamX² mit denen der einschlägigen Literatur vergleichbar zu machen, existiert über eine Checkbox die Option die genannten Anteile auch in eLamX² zu vernachlässigen. Dadurch ergibt sich auch die Möglichkeit einer Abschätzung des Einfluss der anisotropen Eigenschaften eines Laminats und eine Aussage über die Sinnhaftigkeit der Vernachlässigung der genannten Terme.
+Prinzipiell kann jede beliebige Kombination von Randbedingungen (auch FC, CS und FS) mit dem Stabilitätsmodul von eLamX² berechnet werden (gegebenenfalls muss der Laminataufbau rotiert und die Schublast invertiert werden). Weiterhin müssen die Schnittlasten auf der Platte in Form von $`n_x`$, $`n_y`$ und Schub ($`n_{xy}`$) angegeben werden. Positive Lasten werden im Stabilitätsmodul von eLamX² als Zuglasten und negativ wirkende Lasten als Drucklasten definiert (der positive Lastfall ist dargestellt und entspricht der [[Klassischen Laminattheorie|Klassische Laminattheorie]]. Die kritische Knicklast wird durch das Vorzeichen des berechneten Eigenwertes definiert. Die Anzahl der Terme, die in den Versuchsfunktionen verwendet werden, kann für $x$- und $y$-Richtung individuell festgelegt werden, um Platten mit hohem Seitenverhältnis zu berücksichtigen. Um eine ausreichende Rechengenauigkeit zu gewährleisten, sollte sie nicht zu niedrig gewählt werden, hat aber bei höheren Werten einen erheblichen Einfluss auf die Rechenzeit. Die Anzahl der berechneten Eigenwerte und Eigenmoden hängt auch mit der eingestellten Anzahl der Terme zusammen. Die Anzahl der verwendeten Terme sollte so gewählt werden, dass sie größer ist als der größere Wert des Seitenverhältnisses Länge/Breite oder Breite/Länge. Für Hintergrundinformationen wird der Leser auf den [[Theorieteil|Stabilitätsanalyse]] verwiesen.
 
 Zur Erhöhung der Beullasten der Platte kann diese mit Versteifungselementen versehen werden. Diese werden als eindimensionale isotrope Bernoulli-Balken modelliert, berücksichtigen demnach Biege- und Torsionssteifigkeit. Der abstützende Einfluss eventueller Stringerflansche wird nicht berücksichtigt. Die Schwerpunkte der Stringerquerschnitte befinden sich nach der verwendeten Modellvorstellung in der Mittel- beziehungsweise Symmetrieebene der Platte. Es wird davon ausgegangen, dass es nicht vor dem Stabilitätsversagen der Platte zum lokalen Beulen der Stringersegmente kommt.
+
+#### D-Matrix-Optionen
+
+Die Dropbox _D-Matrix Optionen_ erlaubt es, verschiedene Optionen bezüglich der Biegesteifigkeitsmatrix $`\mathbf{D}`$ des in der numerischen Stabilitätsanalyse verwendeten Verbundwerkstoffs einzustellen. Derzeit sind drei Optionen implementiert. Die tatsächlich verwendete Matrix kann durch Drücken der Schaltfläche _Matrix anzeigen_ angezeigt werden.
+
+##### Original
+
+Mit der Option _Original_ wird die ursprüngliche Biegesteifigkeitsmatrix $`\mathbf{D}`$ ohne weitere Modifikationen verwendet. In diesem Fall erscheint eine Warnmeldung im Falle eines asymmetrischen Laminats.
+
+##### Vernachlässige $D_{16}$, $D_{26}$
+
+Zur Gewährleistung geschlossen-analytischer Lösungen wird in vielen Berechnungsmethoden und der Literatur von orthotropem oder quasiorthotropem Materialverhalten ausgegangen. In diesen Methoden wird somit der Einfluss der Biege-Drill-Kopplung durch die Terme $D_{16}$ und $D_{26}$ der Biegesteifigkeitsmatrix $\mathbf{D}$ nicht beachtet. Um die Ergebnisse von eLamX² mit denen der einschlägigen Literatur vergleichbar zu machen, erlaubt diese Option die Vernachlässigung der oben genannten Komponenten in eLamX². Dadurch ergibt sich auch die Möglichkeit einer Abschätzung des Einfluss der anisotropen Eigenschaften eines Laminats und eine Aussage über die Sinnhaftigkeit der Vernachlässigung der genannten Terme. Mit dieser Option wird im Falle eines unsymmetrischen Laminats eine Warnmeldung ausgegeben.
+
+##### $\widetilde{D}$-Approximation
+
+Mit dieser Option wird die Biegesteifigkeitsmatrix $\mathbf{D}$ durch die Approximation $\widetilde{\mathbf{D}}$ ersetzt:
+
+```math
+\widetilde{\mathbf{D}} = \mathbf{D} - \mathbf{B} \mathbf{A}^{-1} \mathbf{B} \ .
+```
+
+Diese Option ermöglicht es, asymmetrische Laminate mit einer Näherungslösung zu behandeln. Für symmetrische Laminate hat die Option im Vergleich zur Option _Original_ keine Auswirkung, da $`\widetilde{\mathbf{D}} = \mathbf{D}`$ aufgrund von $`\mathbf{B} = 0`$.
 
 ### 2 - Button Berechnen
 
 Die Betätigung des Buttons Berechnen liefert die Eigenwerte und Eigenformen des Modells.
 
-Im Falle eines unsymmetrischen Laminataufbaus wird folgenden Warnmeldung angezeigt.
+Im Falle eines unsymmetrischen Laminataufbaus wird folgende Warnmeldung angezeigt, es sei denn, die Option zur Verwendung der $\widetilde{D}$-Approximation wurde gewählt.
 
 [[images/warnung_unsymmetrisch.PNG]]
 
-Trotz der Warnmeldung kann auch bei unsymmetrischen Laminaten das Stabilitätsmodul von eLamX² aufgerufen werden. Die Kontrolle der Sinnhaftigkeit der Ergebnisse obliegt in diesem Fall dem Nutzer. Das grafische Nutzer Interface hat das nachfolgend dargestellte Aussehen.
-
+Trotz der Warnmeldung kann auch bei unsymmetrischen Laminaten das Stabilitätsmodul von eLamX² aufgerufen werden. Die Kontrolle der Sinnhaftigkeit der Ergebnisse obliegt in diesem Fall dem Nutzer.
 
 ### 3 - Ergebnisausgabe
 
@@ -50,7 +69,17 @@ Neben der Angabe der kritischen Beullasten erfolgt die betragsmäßig sortierte 
 
 Zusätzlich ist die Angabe zur Skalierung der resultierenden Durchbiegung der Eigenformen in deren grafischer Ausgabe möglich. Standardmäßig beträgt dieser Wert eins. Dies entspricht der Normierung der Durchbiegung auf den maximal in der Platte auftretenden Wert.
 
-### 4 - grafische Eigenformausgabe
+### 4 - Info
+
+Im Abschnitt Info wird das effektive Seitenverhältnis
+
+```math
+\bar{\alpha} = \frac{l}{w} \cdot \sqrt[4]{\frac{D_{22}}{D_{11}}}
+```
+
+angegeben, mit der Länge $`l`$ und der Breite $`w`$ der Platte.
+
+### 5 - grafische Eigenformausgabe
 
 Neben der zahlenmäßigen Ausgabe der Eigenwerte wird die resultierende Eigenform für den gewählten Eigenwert grafisch wiedergegeben.
 
@@ -62,7 +91,7 @@ Die Darstellung erfolgt dreidimensional entsprechend des dargestellten kartesisc
 
 [[images/maus_rechts.png]] - Verschieben
 
-### 5 - Ansichtsoptionen
+### 6 - Ansichtsoptionen
 
 Über diese Buttons kann die Ansicht der Eigenformen des Beulens der Rechteckplatte bearbeitet werden. So ist es mittels der oberen drei Buttons möglich die drei Ebenen des dreidimensionalen kartesischen Koordinatensystems anzuzeigen. Zusätzlich sind eine isometrische Darstellung und eine Anpassung der Darstellung der Beulformen an die vorhandene Fenstergröße möglich.
 
@@ -86,7 +115,7 @@ Die Darstellung erfolgt dreidimensional entsprechend des dargestellten kartesisc
 
 Zur Definition von Versteifungselementen wird der Versteifungsassistent verwendet. Zunächst muss ausgewählt werden, was für einen Querschnitt die Versteifung haben soll. Hierfür stehen folgende Querschnitte zur Verfügung:
 
-!FreieEingabeVersteifung.png! - Freier Versteifungsquerschnitt durch die Definition von des Elastizitätsmoduls E, des Flächenträgheitsmoments zweiter Ordnung I, Schubmoduls G und Torsionsflächenmoment J
+[[images/FreieEingabeVersteifung.png]] - Freier Versteifungsquerschnitt durch die Definition von des Elastizitätsmoduls E, des Flächenträgheitsmoments zweiter Ordnung I, Schubmoduls G und Torsionsflächenmoment J
 
 [[images/IVersteifung.png]] - I-Querschnitt definiert durch Höhe, Breite, Elastizitätsmoduls E und Schubmoduls G
 
@@ -103,15 +132,3 @@ Generell muss die Richtung der Versteifung angegeben werden. Die Orientierung gi
 Eine nachträgliche Änderung der Position, Richtung oder der eingegebenen Daten ist innerhalb der Tabellendarstellung oder des Eigenschaftsfensters im Hauptfenster möglich. Über einen Rechtsklick auf die Versteifung kann diese bearbeitet, kopiert oder  gelöscht werden.
 
 Soll eine Versteifung ohne Torsionssteifigkeit modelliert werden, erfolgt dies, indem G, J oder beide zu Null gesetzt werden. Jedes Versteifungselement kann unterschiedliche Material- und Geometriekennwerte besitzen.
-
-[^Redd2003]: J.N. Reddy.
-Mechanics of Laminated Composite Plates and Shells- Theory and Analysis.
-CRC Press, Boca Raton, 2. auflage edition, 2003.
-
-[^Raed2009]: M. Rädel.
-Erweiterung des Moduls zur Stabilitätsbetrachtung von Faser-Kunststoff-Verbunden des Programms eLamX.
-ILR –LFT G 09-10, Technische Universität Dresden, Juni 2009.
-
-[^Hau2009]: A. Hauffe.
-Neue Methode zur schnellen Beulberechnung von geschichteten Platten.
-ILR-LFT 09-13IR, Technische Universität Dresden, July 2009.

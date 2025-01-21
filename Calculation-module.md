@@ -142,6 +142,7 @@ the transverse contraction parameter
 ```math
 \nu_{D} = \frac{D_{12}}{\sqrt{D_{11} \cdot D_{22}}} \ ,
 ```
+
 and the anisotropy parameters
 
 ```math
