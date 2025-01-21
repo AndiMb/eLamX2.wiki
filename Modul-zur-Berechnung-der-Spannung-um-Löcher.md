@@ -1,5 +1,7 @@
 ## Allgemein
 
+Dieses Modul ermöglicht die Berechnung der Spannungserhöhung um Löcher im Laminat.
+
 ## Aufbau
 
 [[images/Berechnung_der_Spannung_um_Loecher.png|Berechnung der Spannung um Löcher]]
