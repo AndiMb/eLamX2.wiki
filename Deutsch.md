@@ -40,4 +40,6 @@
 
 [[Module zum Export von Laminaten für FEM-Progamme]]
 
+[[Modul für Last-Ply-Failure-Analyse]]
+
 [[Tutorialvideos|https://bugs.elamx.de/projects/expandable-laminate-explorer-elamx/wiki/Tutorialvideos]]
