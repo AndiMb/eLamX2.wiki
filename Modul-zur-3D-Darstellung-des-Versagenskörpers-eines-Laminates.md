@@ -6,7 +6,7 @@ Im, in eLamX² implementierten, Modul zur Darstellung der Versagenskörper von L
 
 ## Aufbau
 
-[[images/versagenskoerper_laminat.png|Versagenskörper des Laminates]]
+[[images/failure_body_laminate.png|Failure body of the laminate]]
 
 ### 1 - Auswahl des Versagenstyps
 
@@ -16,9 +16,9 @@ Im Falle des Zwischenfaserbruchs wird für jede Kombination von $n_x$, $n_y$ und
 
 Im Falle des Faserbruchs erfolgt die Berechnung iterativ. Es wird zunächst wie im Falle des Zwischenfaserbruchs vorgegangen. Wenn das Versagenskriterium nun eine Unterscheidung nach Faserbruch und Zwischenfaserbruch zulässt, werden im Falle eines Zwischenfaserbruchs für die betroffenen Schichten folgende Steifigkeitseigenschaften wie folgt angepasst:
 
-* $E_{\perp} = 0.0$,
-* $\nu_{\parallel \perp} = 0.0$,
-* $G_{\parallel \perp} = 0.0$.
+* $`E_{\perp} = 0.0`$,
+* $`\nu_{\parallel \perp} = 0.0`$,
+* $`G_{\parallel \perp} = 0.0`$.
 
 Anschließend wird die ABD-Matrix neu berechnet und der Prozess beginnt von vorn, bis der erste Faserbruch auftritt. Zusätzlich wird die Iteration auch abgebrochen, wenn ein Nullelement auf der Hauptdiagonalen der ABD-Matrix auftritt.
 
