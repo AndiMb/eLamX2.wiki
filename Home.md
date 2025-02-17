@@ -1,4 +1,4 @@
-Welcome to the eLamX2 wiki!
+Welcome to the eLamX² wiki!
 
 [[Deutsch]]
 
