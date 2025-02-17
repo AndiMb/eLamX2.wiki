@@ -47,7 +47,7 @@ ILR –LFT G 10-06, Technische Universität Dresden, März 2010.
 
 <a id="2">[2]</a> *D.S. Abolin'sh*.
 **Compliance tensor for an elastic material reinforced in one direction**.
-Polymer Mechanics, 1(4):28-32, 1965.
+Polymer Mechanics, 1(4):28-32, 1965. [![DOI:10.1007/BF00858888](https://zenodo.org/badge/DOI/10.1007/BF00858888.svg)](https://doi.org/10.1007/BF00858888)
 
 <a id="3">[3]</a> *C.C. Chamis*.
 **Simplified composite micromechanics equations for strength, fracture toughness and environmental effects**.
