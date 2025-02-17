@@ -16,12 +16,12 @@ Bei den zurzeit implementierten Festigkeitskriterien handelt es sich um:
 * Mayes-Kriterium [[13]](#13).
 
 Hinweis zum [[FMC|Failure Mode Concept (FMC) Kriterium]]-Kriterium:
-Aus der Quelle [[7]](#7) wird Gleichung 10b statt der in der Quelle bevorzugten Gleichung 11a verwendet. Beide Gleichungen sind nur für einen Reservefaktor von 1, also für die eigentliche Bruchbedingung identisch. Bei der Verwendung von Gleichung 11a lässt sich bei einer Multiplikation aller Spannungsanteile mit einem Reservefaktor, dieser nicht mehr ausklammern. Dies führt dazu, dass es bei Verwendung von Gleichung 11a nicht mehr möglich ist, im Falle eines Reservefaktors von 0,1 alle Lasten mit einem Faktor 10 zu multiplizieren und damit einen Reservefaktor von 1 zu erreichen. Das Verhalten des Versagenskriteriums wird durch die Verwendung von Gleichung 11a nicht-linear. Es wird angenommen, dass eLamX²-Nutzende ein solches Verhalten nicht erwarten, was zu größeren Fehlern führen könnte.
+Aus der Quelle [[7]](#7) wird Gleichung 10b statt der in der Quelle bevorzugten Gleichung 11a verwendet. Beide Gleichungen sind nur für einen Reservefaktor von 1, also für die eigentliche Bruchbedingung identisch. Bei der Verwendung von Gleichung 11a lässt sich bei einer Multiplikation aller Spannungsanteile mit einem Reservefaktor, dieser nicht mehr ausklammern. Dies führt dazu, dass es bei Verwendung von Gleichung 11a nicht mehr möglich ist, im Falle eines Reservefaktors von 0,1 alle Lasten mit einem Faktor 10 zu multiplizieren und damit einen Reservefaktor von 1 zu erreichen. Das Verhalten des Versagenskriteriums wird durch die Verwendung von Gleichung 11a nichtlinear. Es wird angenommen, dass eLamX²-Nutzende ein solches Verhalten nicht erwarten, was zu größeren Fehlern führen könnte.
 Zudem wird eine Prüfung eingeführt, dass der Zähler grundsätzlich positiv bleiben muss, um mathematisch unzulässige Operationen während der Potenzbildung mit m zu vermeiden.
 
 ## Aufbau
 
-[[images/versagensansicht3d.png|Versagensansicht 3D]]
+[[images/failureview3d.png|Failureview 3D]]
 
 ### 1 - Kriterienauswahl
 
