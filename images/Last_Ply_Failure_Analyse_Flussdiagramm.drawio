@@ -1,6 +1,6 @@
-<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36 Edg/131.0.0.0" version="26.0.6">
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 Edg/133.0.0.0" version="26.0.13">
   <diagram name="last-ply-failure-analysis" id="TY6kwnzcxwbirIzXg_6L">
-    <mxGraphModel dx="1426" dy="759" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="1426" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="wRwJIBhKMSQqLy47uOc2-0" />
         <mxCell id="wRwJIBhKMSQqLy47uOc2-1" parent="wRwJIBhKMSQqLy47uOc2-0" />
@@ -57,7 +57,7 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="wRwJIBhKMSQqLy47uOc2-13" value="Faser-&lt;br&gt;bruch&lt;br&gt;(FF)" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="wRwJIBhKMSQqLy47uOc2-12" vertex="1" connectable="0">
+        <mxCell id="wRwJIBhKMSQqLy47uOc2-13" value="Faser-&lt;br&gt;bruch&lt;br&gt;(FB)" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="wRwJIBhKMSQqLy47uOc2-12" vertex="1" connectable="0">
           <mxGeometry x="-0.8255" y="-3" relative="1" as="geometry">
             <mxPoint x="-7" y="3" as="offset" />
           </mxGeometry>
@@ -65,7 +65,7 @@
         <mxCell id="wRwJIBhKMSQqLy47uOc2-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="wRwJIBhKMSQqLy47uOc2-1" source="wRwJIBhKMSQqLy47uOc2-16" target="wRwJIBhKMSQqLy47uOc2-18" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="wRwJIBhKMSQqLy47uOc2-15" value="Zwischen-&lt;br&gt;faserbruch&lt;br&gt;(IFF)" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="wRwJIBhKMSQqLy47uOc2-14" vertex="1" connectable="0">
+        <mxCell id="wRwJIBhKMSQqLy47uOc2-15" value="Zwischen-&lt;br&gt;faserbruch&lt;br&gt;(ZFB)" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="wRwJIBhKMSQqLy47uOc2-14" vertex="1" connectable="0">
           <mxGeometry x="-0.5692" y="-1" relative="1" as="geometry">
             <mxPoint as="offset" />
           </mxGeometry>
@@ -242,7 +242,7 @@
             <Array as="points" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="RbwmBWsTRb5r7ORwUiCr-6" value="Allgemeines&lt;br&gt;Materialversagen" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="RbwmBWsTRb5r7ORwUiCr-5" vertex="1" connectable="0">
+        <mxCell id="RbwmBWsTRb5r7ORwUiCr-6" value="Allgemeines&lt;br&gt;Materialversagen (AMV)" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="RbwmBWsTRb5r7ORwUiCr-5" vertex="1" connectable="0">
           <mxGeometry x="-0.0311" relative="1" as="geometry">
             <mxPoint y="-17" as="offset" />
           </mxGeometry>
