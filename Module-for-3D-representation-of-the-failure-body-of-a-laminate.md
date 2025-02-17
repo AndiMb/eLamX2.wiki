@@ -16,9 +16,9 @@ In the case of the inter-fiber failure, the point at which the first reserve fac
 
 In the case of fiber failure, the calculation is iterative. The first step is the same as in the case of inter-fiber failure. If the failure criterion now allows a distinction to be made between fiber failure and inter-fiber failure, the following stiffness properties are adjusted as follows for the affected layers in the case of inter-fiber failure:
 
-* $E_{\perp} = 0.0$,
-* $\nu_{\parallel \perp} = 0.0$,
-* $G_{\parallel \perp} = 0.0$.
+* $`E_{\perp} = 0.0`$,
+* $`\nu_{\parallel \perp} = 0.0`$,
+* $`G_{\parallel \perp} = 0.0`$.
 
 The $\mathbf{ABD}$ matrix is then recalculated and the process starts again until the first fiber failure occurs. In addition, the iteration is also aborted if a zero element occurs on the main diagonal of the $\mathbf{ABD}$ matrix.
 
