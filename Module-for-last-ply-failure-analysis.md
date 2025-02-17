@@ -100,8 +100,18 @@ _Layer 1, 4 and 5 failed due to fiber failure; layer 2 failed due to matrix fail
 
 [[images/last-ply-failure-analysis_fiber_failure+matrix_failure_2.png|Table coloring: fiber failure of layer 1, 4 and 5; matrix failure of layer 2]]
 
+_All layers failed: layer 1, 4, 5 and 8 due to fiber failure; layer 2, 3, 6 and 7 due to matrix failure (first failure mode)_
+_Layer 1 failed due to fiber failure_
+
+[[images/last-ply-failure-analysis_fiber_failure_1.png|Table coloring: fiber failure of layer 1]]
+
+_Layer 1, 4 and 5 failed due to fiber failure; layer 2 failed due to matrix failure_
+
+[[images/last-ply-failure-analysis_fiber_failure+matrix_failure_2.png|Table coloring: fiber failure of layer 1, 4 and 5; matrix failure of layer 2]]
+
 _All fibers failed: layer 1, 4, 5 and 8 due to fiber failure; layer 2, 3, 6 and 7 due to matrix failure (first failure mode)_
 
+[[images/last-ply-failure-analysis_fiber_failure+matrix_failure_3.png|Table coloring: fiber failure of layer 1, 4, 5 and 8; matrix failure of layer 2, 3, 6 and 7]]
 [[images/last-ply-failure-analysis_fiber_failure+matrix_failure_3.png|Table coloring: fiber failure of layer 1, 4, 5 and 8; matrix failure of layer 2, 3, 6 and 7]]
 
 #### 4d - Button for previous iteration number
