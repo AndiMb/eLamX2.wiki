@@ -4,7 +4,15 @@ The module for calculating cylindrical pressure tanks is used to estimate the st
 
 ## Theory
 
-All calculations are based on classical laminate theory and the boiler formula. The following equations are used to calculate the loads $$n_x = \frac{p \bar r}{2} \\ n_y = p \bar r \\ n_{xy} = 0 \ .$$
+All calculations are based on classical laminate theory and the boiler formula. The following equations are used to calculate the loads $$$$
+
+```math
+\begin{align}
+  n_x & = \frac{p \bar r}{2} \\ 
+  n_y & = p \bar r \\ 
+  n_{xy} & = 0 \ .
+\end{align}
+```
 
 The mean radius required for this can be determined from the specified radius and the thickness of the laminate under consideration. For example, if the outer radius $r_a$ is specified, the mean radius is calculated using the laminate thickness $t_{laminate}$ by
 
