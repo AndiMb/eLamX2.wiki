@@ -4,7 +4,7 @@ The module for calculating cylindrical pressure tanks is used to estimate the st
 
 ## Theory
 
-All calculations are based on classical laminate theory and the boiler formula. The following equations are used to calculate the loads $$$$
+All calculations are based on classical laminate theory and the boiler formula. The following equations are used to calculate the loads
 
 ```math
 \begin{align}
